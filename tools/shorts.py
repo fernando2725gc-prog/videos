@@ -119,5 +119,7 @@ if __name__ == "__main__":
     SLUG = sys.argv[1]
     specs = [(SLUG, s) for s in load(SLUG, "shorts").SHORTS]
     os.makedirs(out_dir(SLUG) + "/shorts/build", exist_ok=True)
+    cta = out_dir(SLUG) + "/shorts/build/cta.mp3"
+    if not (os.path.exists(cta) and os.path.getsize(cta) > 1000): asyncio.run(tts(CTA, cta))
     with Pool(min(4, len(specs))) as p:
         for r in p.imap_unordered(render_short, specs): print("listo", r, flush=True)
