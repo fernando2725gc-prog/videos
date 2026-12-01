@@ -7,7 +7,7 @@ SLUG = sys.argv[1]
 def job(sid):
     d = os.path.join(out_dir(SLUG), "escenas"); os.makedirs(d, exist_ok=True)
     out = os.path.join(d, sid + ".mp4")
-    if os.path.exists(out): return sid + " (ya estaba)"
+    if os.path.exists(out) and abs(dur(out) - seg_dur(SLUG, sid)) < 0.05: return sid + " (ya estaba)"  # se rehace si cambió la voz
     E = load(SLUG, "escenas"); import papel as P
     P.render(E.wrap(sid), seg_dur(SLUG, sid), out + ".tmp.mp4", size=(1920, 1080)); os.rename(out + ".tmp.mp4", out); return sid
 if __name__ == "__main__":

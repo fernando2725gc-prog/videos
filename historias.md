@@ -24,3 +24,26 @@ Estados: `pendiente`, `hecha (fecha)`. La sesión automática toma la primera `p
 | 18 | Ernest Hemingway y sus dos accidentes aéreos (1954) | Leyó su propio obituario | pendiente |
 | 19 | Steven Callahan (1982) | 76 días a la deriva en el Atlántico | pendiente |
 | 20 | Henri Charrière, "Papillon" | ¿Cuánto fue real? (verificar mucho: historia muy discutida) | pendiente |
+
+## Cómo funcionan las cosas (formato explicativo, `kit/explicar.py`)
+
+Se alterna con las historias reales: si el último video hecho fue una historia, toca uno de esta lista, y al revés.
+
+| # | Tema | Gancho | Estado |
+|---|---|---|---|
+| C1 | El refrigerador | No produce frío: saca el calor de adentro y lo tira afuera | demo (2026-12-01) |
+| C2 | El aire acondicionado | Por qué afuera sale aire caliente | pendiente |
+| C3 | Un avión de 400 toneladas | Cómo se sostiene en el aire | pendiente |
+| C4 | El microondas | Cómo calienta la comida sin fuego | pendiente |
+| C5 | Una central nuclear | Al final, todo es para hervir agua | pendiente |
+| C6 | Internet bajo el mar | Los cables submarinos que cruzan océanos | pendiente |
+| C7 | El GPS | Relojes en el espacio que saben dónde estás | pendiente |
+| C8 | La pantalla táctil | Cómo sabe dónde está tu dedo | pendiente |
+| C9 | El motor de un auto | Miles de explosiones por minuto | pendiente |
+| C10 | Las vacunas | Cómo entrenan a tu cuerpo | pendiente |
+| C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | pendiente |
+| C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | pendiente |
+| C13 | El inodoro | El sifón que funciona sin ninguna pieza móvil | pendiente |
+| C14 | Un submarino | Cómo baja y sube a voluntad | pendiente |
+| C15 | El ascensor | Por qué es casi imposible que caiga | pendiente |
+| C16 | La batería del celular | Iones que viajan de un lado a otro | pendiente |

@@ -1,6 +1,6 @@
 # Canal de historias reales: manual de producción
 
-Este repositorio produce videos de YouTube de **historias reales** en estilo **papel recortado**
+Este repositorio produce videos de YouTube de **historias reales** y de **cómo funcionan las cosas**, en estilo **papel recortado**
 (objetos planos con grano y sombra, etiquetas con chincheta, pegatinas rasgadas, franjas de colores).
 Idioma: español latino neutro. Público: hispanohablante (México, Colombia, España, Argentina…).
 
@@ -14,6 +14,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 - `kit/props.py` objetos (computadora, puertas, calendario, corcho, notas, lupa, avión, nubes, rayo, árboles, asientos, cabaña, personas…).
 - `kit/chars.py` personajes articulados (`Char`): expresiones `neutral happy sad hurt scared surprised shout determined eyes_closed swollen`, brazos `arm_l/arm_r` en grados, `walk`, `look`, `tilt`; opciones `hair style beard hat cap scarf glasses skirt`.
 - `kit/comun.py` piezas comunes: selva por capas, río, lluvia, destellos, tablero, tarjetas `card`, globos `bubble_sprite`, altímetro, calendario de días, `make_wrap`.
+- `kit/explicar.py` gráficos explicativos (formato "cómo funciona"): personaje guía `Explicador` (blanco con contorno, moods `neutral happy surprised scared think angry`), fondos planos cálidos `bg_warm`, `callout` (punto + línea guía + etiqueta), `flow` (tubería con partículas, color por tramo), `heat_waves`, `cold_flakes`, corte transversal `reveal`, despiece `exploded`, `measure` y `human_silhouette` para escala, `thermometer`, `gauge`, `step_cards`. Ejemplo: `historias/demo-refrigerador/`.
 - `kit/tico.py` mascota guía (Tico) para los Shorts.
 - `kit/miniatura.py` `big_text`, `arrow`, `glow`, `save` para miniaturas.
 - `historias/<slug>/` una carpeta por video: `guion.py`, `escenas.py`, `shorts.py`, `miniatura.py`, `youtube_metadata.md`.
@@ -21,7 +22,8 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 - `tools/` comandos. Todo lo generado va a `salida/<slug>/` (no se sube a git).
 
 ## Flujo para un video nuevo
-1. **Elegir** la primera historia con estado `pendiente` en `historias.md`.
+1. **Elegir** en `historias.md`, alternando formatos: si el último video hecho fue una historia real, toma el primer tema `pendiente` de "Cómo funcionan las cosas"; si no, la primera historia `pendiente`.
+   - Para "cómo funciona" la estructura del guion cambia: s01-s02 dato sorprendente o mito que se rompe; s03 adelanto; s04 "Esto es lo que pasa realmente dentro de…"; luego pieza por pieza (una escena por componente, con corte transversal, flechas de flujo y etiquetas), comparaciones de escala, un error común, un dato curioso final, pregunta a la audiencia y el cierre fijo ("Si te gustó este video…"). Gráficos con `kit/explicar.py`.
 2. **Investigar y verificar** los hechos (fechas, cifras, nombres) con fuentes fiables. Si algo es dudoso o solo lo cuenta una persona, dilo así en el guion ("según contó…") o déjalo fuera. **Nunca inventes cifras ni citas.**
 3. **Guion** (`historias/<slug>/guion.py`): lista `ESCENAS = [("s01", "texto"), ...]`, 25-30 escenas. Números escritos en letra para la voz ("mil novecientos quince"). Estructura obligatoria:
    - s01-s02: empezar en el momento más intenso, con fecha y lugar.
@@ -30,7 +32,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
    - desarrollo cronológico con detalles concretos y algún giro;
    - lección o paradoja; regreso a la escena inicial; pregunta a la audiencia que divida opiniones;
    - cierre fijo: "Si te gustó esta historia, dale like, suscríbete, y compártela con alguien que… Nos vemos en la próxima historia."
-4. **Voz**: `python3 tools/tts.py <slug>`. La DURACIÓN TOTAL debe pasar de **8:00** (anuncios a mitad de video). Si no llega, añade escenas con **hechos reales** (no rellenes con pausas) y vuelve a ejecutar.
+4. **Voz**: primero `python3 tools/tts.py <slug>` (edge-tts, borrador rápido para medir la duración). Luego la voz final con **Chatterbox** (más natural, gratis, local): `bash tools/instalar_chatterbox.sh` y `/home/user/venv-chatterbox/bin/python tools/tts_chatterbox.py <slug>` en segundo plano (tarda unas 5 veces la duración del audio; sobrescribe los mp3). Mientras corre, escribe las escenas; **renderiza solo cuando Chatterbox termine**, porque la duración de cada escena sale del audio. Si Chatterbox falla, quédate con la voz de edge-tts y dilo en el resumen. La DURACIÓN TOTAL debe pasar de **8:00** (anuncios a mitad de video). Si no llega, añade escenas con **hechos reales** (no rellenes con pausas) y vuelve a ejecutar.
 5. **Escenas** (`historias/<slug>/escenas.py`): una función por escena `def sNN(ctx, t, T)` dibujando en 1920x1080; al final `SCENES`, `ORDER` y `wrap = make_wrap(SCENES, ORDER)`. Reglas:
    - siempre algo en movimiento (personajes que parpadean, entradas con rebote, cámara, partículas);
    - 1 o 2 pegatinas (`sticker`) por escena con palabras clave, nunca subtítulos completos;
