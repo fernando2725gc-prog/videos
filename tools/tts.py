@@ -1,0 +1,30 @@
+# Genera la narracion de cada escena: python3 tools/tts.py <slug> [velocidad, ej. -5%]
+import sys, os, ssl, asyncio
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _base import *
+import edge_tts, edge_tts.communicate as ec
+ca = "/root/.ccr/ca-bundle.crt"
+if os.path.exists(ca): ec._SSL_CTX = ssl.create_default_context(cafile=ca)
+VOZ = "es-MX-JorgeNeural"
+
+async def one(text, out, rate):
+    for a in range(5):
+        try:
+            await edge_tts.Communicate(text, VOZ, rate=rate, pitch="-3Hz", proxy=os.environ.get("HTTPS_PROXY")).save(out)
+            if os.path.getsize(out) > 1000: return
+        except Exception as e:
+            print("reintento", os.path.basename(out), e)
+        await asyncio.sleep(5)
+    raise SystemExit(f"no se pudo generar {out}")
+
+async def main(slug, rate):
+    g = load(slug, "guion"); d = audio_dir(slug)
+    for sid, text in g.ESCENAS:
+        f = os.path.join(d, sid + ".mp3")
+        if os.path.exists(f) and os.path.getsize(f) > 1000: continue
+        await one(text, f, rate); print("voz", sid, flush=True)
+    tot = sum(dur(os.path.join(d, s + ".mp3")) + pad(slug) for s, _ in g.ESCENAS)
+    print(f"DURACION TOTAL: {tot/60:.2f} min ({int(tot//60)}:{int(tot%60):02d})")
+
+if __name__ == "__main__":
+    asyncio.run(main(sys.argv[1], sys.argv[2] if len(sys.argv) > 2 else "-5%"))

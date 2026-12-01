@@ -1,0 +1,123 @@
+# Shorts verticales (1080x1920) de una historia: python3 tools/shorts.py <slug>
+# Lee historias/<slug>/shorts.py -> SHORTS = [(nombre, ["LINEA 1", "LINEA 2"], "gancho hablado", ["s09","s10"], "escena_visual_del_gancho"), ...]
+import sys, os, math, subprocess, asyncio, ssl
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _base import *
+import cairo
+import papel as P
+
+VW, VH = 1080, 1920
+CTA = "La historia completa está en mi canal."
+TEMPO = 1.05
+SLUG = None
+async def tts(text, out):
+    import edge_tts, edge_tts.communicate as ec
+    ec._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
+    for a in range(4):
+        try:
+            await edge_tts.Communicate(text, "es-MX-JorgeNeural", rate="+4%", pitch="-3Hz", proxy=os.environ.get("HTTPS_PROXY")).save(out); return
+        except Exception as e:
+            print("reintento tts", e); await asyncio.sleep(4)
+
+def make_audio(name, hook, ids, aud, hookvis):
+    OUT = out_dir(SLUG) + "/shorts"; d = f"{OUT}/build/{name}"; os.makedirs(d, exist_ok=True)
+    if not os.path.exists(f"{d}/hook.mp3"): asyncio.run(tts(hook, f"{d}/hook.mp3"))
+    if not os.path.exists(f"{OUT}/build/cta.mp3"): asyncio.run(tts(CTA, f"{OUT}/build/cta.mp3"))
+    segs = [("hook", f"{d}/hook.mp3", hookvis)] + [(s, f"{aud}/{s}.mp3", s) for s in ids] + [("cta", f"{OUT}/build/cta.mp3", ids[-1])]
+    return [(k, f, vis, round((dur(f) / TEMPO + 0.25) * FPS) / FPS) for k, f, vis in segs]
+
+_BGV = None
+def bg_vertical(ctx, t):
+    global _BGV
+    if _BGV is None: _BGV = P._dots_surface(VW + 200, VH + 200, P.NAVY, P.NAVY_L)
+    ctx.set_source_surface(_BGV, -100 - (t * 8) % 26, -100); ctx.paint()
+
+def vwipe(ctx, t, T, enter, leave, d=0.45):
+    n = len(P.STRIPES); bh = VH / n
+    for i, c in enumerate(P.STRIPES):
+        if leave:
+            p = P.ease_io(P.prog(t, T - d + i * 0.04, T - 0.04 * (n - 1 - i)))
+            if p > 0: ctx.rectangle(VW * (1 - p), i * bh, VW * p + 2, bh + 1); P.rgb(ctx, c); ctx.fill()
+        if enter:
+            p = P.ease_io(P.prog(t, i * 0.04, d - 0.04 * (n - 1 - i)))
+            if p < 1: ctx.rectangle(-2, i * bh, VW * (1 - p) + 2, bh + 1); P.rgb(ctx, c); ctx.fill()
+
+def render_short(spec):
+    global SLUG
+    slug, (name, title, hook, ids, hookvis) = spec
+    SLUG = slug; OUT = out_dir(SLUG) + "/shorts"; aud = audio_dir(SLUG)
+    M = load(SLUG, "escenas")
+    import tico as A
+    segs = make_audio(name, hook, ids, aud, hookvis)
+    total = sum(s[3] for s in segs)
+    hsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080)
+    vsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, VW, VH)
+    vid = f"{OUT}/build/{name}/video.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{VW}x{VH}", "-r", str(FPS), "-i", "-",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
+    CW, CH = 1200, 1080            # ventana recortada de la escena
+    sc = (VW - 60) / CW            # escala de la tarjeta
+    cardw, cardh = CW * sc, CH * sc
+    cx0, cy0 = 30, 450
+    gt = 0.0
+    for si, (key, f, vis, T) in enumerate(segs):
+        fn = M.SCENES[vis]
+        for i in range(round(T * FPS)):
+            t = i / FPS
+            # escena horizontal
+            h = cairo.Context(hsurf)
+            h.save(); M.push(h, t, T, 0.05); fn(h, t, T); h.restore()
+            P.vignette(h, 0.30)
+            hsurf.flush()
+            # composicion vertical
+            v = cairo.Context(vsurf)
+            bg_vertical(v, gt)
+            P.spotlight(v, VW / 2, 0, width=1000, length=1500, alpha=0.10)
+            v.save(); v.translate(cx0 + cardw / 2, cy0 + cardh / 2); v.rotate(-0.012)
+            P.rrect(v, -cardw / 2 - 16 + 12, -cardh / 2 - 16 + 18, cardw + 32, cardh + 32, 10); P.rgb(v, (0, 0, 0), 0.45); v.fill()
+            P.rrect(v, -cardw / 2 - 16, -cardh / 2 - 16, cardw + 32, cardh + 32, 10); P.rgb(v, P.PAPER); v.fill()
+            v.rectangle(-cardw / 2, -cardh / 2, cardw, cardh); v.clip()
+            v.scale(sc, sc); v.set_source_surface(hsurf, -CW / 2 - (1920 - CW) / 2, -CH / 2); v.paint()
+            v.restore()
+            # titulo fijo arriba
+            P.sticker(v, title[0], VW / 2, 170, gt, 0.0, style="paper", size=118, rot=-0.03)
+            P.sticker(v, title[1], VW / 2, 330, gt, 0.25, style="orange", size=108, rot=0.02)
+            # guia abajo
+            v.save(); v.translate(160, 1660); v.scale(0.72, 0.72)
+            A.mascot(v, 0, 0, 1.0, gt, mood="smile", look=(1, -0.4), pose="wave" if key == "cta" else "idle")
+            v.restore()
+            P.sound_bars(v, 280, 1705, gt, n=11, talking=True)
+            if key == "cta":
+                P.sticker(v, "historia completa", 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
+                P.sticker(v, "en mi canal", 690, 1735, t, 0.4, size=66, rot=0.02)
+            else:
+                P.tag(v, "historia real", 720, 1690, gt, 0.5, size=40, rot=0.03)
+            # barra de progreso
+            v.rectangle(0, VH - 14, VW * (gt / total), 14); P.rgb(v, P.ORANGE); v.fill()
+            vwipe(v, t, T, enter=0 < si, leave=si < len(segs) - 1)
+            P.film_grain(v, gt, 0.05)
+            vsurf.flush(); ff.stdin.write(vsurf.get_data())
+            gt += 1 / FPS
+    ff.stdin.close(); ff.wait()
+    # audio
+    inp, flt = [], []
+    for i, (key, f, vis, T) in enumerate(segs):
+        inp += ["-i", f]
+        flt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atempo={TEMPO},adelay=100|100,apad,atrim=0:{T:.4f}[a{i}]")
+    flt.append("".join(f"[a{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=0:a=1,loudnorm=I=-14:TP=-1.5[voz]")
+    voz = f"{OUT}/build/{name}/voz.wav"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", *inp, "-filter_complex", ";".join(flt), "-map", "[voz]", voz], check=True)
+    final = f"{OUT}/{name}.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", vid, "-i", voz, "-stream_loop", "-1", "-i", os.path.join(ROOT, "assets", "musica.mp3"), "-filter_complex",
+                    f"[2:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total:.3f},volume=0.22,afade=t=out:st={total - 1.5:.2f}:d=1.5[m];"
+                    f"[1:a]asplit[v1][v2];[m][v2]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=500[md];[v1][md]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]",
+                    "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", final], check=True)
+    return f"{name} {total:.1f}s"
+
+if __name__ == "__main__":
+    from multiprocessing import Pool
+    SLUG = sys.argv[1]
+    specs = [(SLUG, s) for s in load(SLUG, "shorts").SHORTS]
+    os.makedirs(out_dir(SLUG) + "/shorts/build", exist_ok=True)
+    with Pool(min(4, len(specs))) as p:
+        for r in p.imap_unordered(render_short, specs): print("listo", r, flush=True)
