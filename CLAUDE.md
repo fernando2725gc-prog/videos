@@ -42,22 +42,24 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 6. **Vista previa**: `python3 tools/preview.py <slug> 0.7` y mira `salida/<slug>/preview.jpg`. Corrige solapes, textos cortados, elementos tapados. Repite con 0.3 si hace falta.
 7. **Render**: `python3 tools/render.py <slug>`, luego `python3 tools/ensamblar.py <slug>` (crea el video y `capitulos.txt`).
 8. **Miniatura** (`historias/<slug>/miniatura.py`): cara grande con emoción, 2-4 palabras gigantes, flecha, mucho contraste. `python3 historias/<slug>/miniatura.py`. Revisa la imagen.
-9. **Shorts** (`historias/<slug>/shorts.py`): 3 mini historias de 2-3 escenas seguidas con gancho propio y escena visual distinta para el gancho; < 60 s cada uno. `python3 tools/shorts.py <slug>`.
+9. **Shorts** (`historias/<slug>/shorts.py`): 2 mini historias de 2-3 escenas seguidas con gancho propio y escena visual distinta para el gancho; < 60 s cada uno. `python3 tools/shorts.py <slug>`.
 10. **Metadatos optimizados para crecer** (`historias/<slug>/youtube_metadata.md`):
     - Título de 60-90 caracteres: la emoción o cifra más fuerte al principio ("Cayó 3.000 metros…"), la palabra clave principal y, al final, "| Historia real".
     - Descripción: las 2 primeras líneas repiten el gancho (se ven sin abrir la descripción); luego resumen con palabras clave naturales, capítulos de `capitulos.txt` (empezando en 0:00), una pregunta para comentarios, "🔔 Suscríbete", fuentes y "Narración con voz sintética (IA)". Solo 3 hashtags al final.
     - 12-16 etiquetas: nombre propio, tema, "historias reales", "historia real", "supervivencia" o el género que toque.
     - Categoría Educación (27). Shorts: título corto con #shorts, descripción de 3 líneas que remite al video completo.
     - Miniatura: una sola idea, cara grande con emoción, máximo 4 palabras.
-11. **Subir a YouTube en PRIVADO** (solo si las herramientas de vidIQ están disponibles en la sesión): canal "Mente en sistema", `platformAccountId` `UCPYZLpeAJSx7rZg1_F7K9_A`.
-    - Por cada archivo: `vidiq_video_upload` con `localFile` (ruta absoluta, bytes exactos de `wc -c`, `video/mp4`), luego `tools/vidiq_subir.sh <ruta> <bytes> <url_firmada> video/mp4 <uploadId>` con la URL firmada y el uploadId que devuelve, y `vidiq_video_upload` con el `uploadId` hasta `ready`.
+11. **Programar en YouTube** (con vidIQ; canal "Mente en sistema", `platformAccountId` `UCPYZLpeAJSx7rZg1_F7K9_A`). Sigue `cola_publicacion.md`: **1 largo + 2 Shorts al día**.
+    - Subir cada archivo a la biblioteca: `vidiq_video_upload` con `localFile` (ruta absoluta, bytes exactos de `wc -c`, `video/mp4`), luego `tools/vidiq_subir.sh <ruta> <bytes> <url_firmada> video/mp4 <uploadId>`, y `vidiq_video_upload` con el `uploadId` hasta `ready`.
     - Miniatura: `vidiq_upload_image` sin imagen, `curl -X PUT --data-binary @miniatura.jpg <uploadUrl>`, y otra vez con el `transferId`.
-    - `vidiq_social_post_draft_create` con destino YOUTUBE, `privacyStatus` "private", `categoryId` 27, título, descripción, etiquetas y `thumbnailImageId` (solo el video largo). El usuario ya autorizó de forma permanente subir en privado, así que publica el borrador con `vidiq_social_post_publish` y comprueba con `vidiq_social_post_status`. **Nunca uses "public" ni "unlisted"**: el usuario revisa y publica él.
-    - Si vidIQ no está disponible, sáltate este paso y dilo en el resumen.
-12. **Entregar**: envía al usuario el video, la miniatura, los 3 Shorts y los metadatos con `SendUserFile` (status `proactive`) y un aviso push si está disponible. Resume en 5 líneas qué historia es, si quedó subido en privado a YouTube y cualquier dato que conviene revisar.
+    - Video largo: `vidiq_social_post_draft_create` (YOUTUBE, `privacyStatus` "public", `publishAt` = mañana 08:00 America/Mexico_City, p. ej. `2026-12-03T08:00:00-06:00`, `categoryId` 27, título, descripción, etiquetas, `thumbnailImageId`) y `vidiq_social_post_publish` (queda programado). El usuario autorizó de forma permanente esta publicación programada en público.
+    - Shorts: crea los borradores de los Shorts nuevos (sin publicar) y añade sus postId al final de la cola. Luego programa los 2 primeros de la cola: `vidiq_social_post_draft_update` con `publishAt` 13:00 y 19:00 de mañana (`privacyStatus` "public"), `vidiq_social_post_draft_get` para la revisión, `vidiq_social_post_publish`. Bórralos de la cola y apunta la fila en "Programado".
+    - Comprueba con `vidiq_social_post_status`. Si YouTube rechaza por límite (`limitReached`), deja lo que falte en la cola y dilo en el resumen.
+    - Nunca uses "unlisted". Si vidIQ no está disponible, sáltate este paso y dilo en el resumen.
+12. **Entregar**: envía al usuario el video, la miniatura, los 2 Shorts y los metadatos con `SendUserFile` (status `proactive`) y un aviso push si está disponible. Resume en 5 líneas qué historia es, qué quedó programado en YouTube (fecha y hora) y cualquier dato que conviene revisar.
 13. **Guardar**: marca la historia como `hecha (fecha)` en `historias.md` y haz commit y push de la carpeta de la historia (sin `salida/`).
 
 ## Reglas
-- El usuario revisa antes de publicar: en YouTube todo se sube **en privado**, nunca público.
+- Publicación: el usuario aprobó de forma permanente programar en público 1 largo (08:00) + 2 Shorts (13:00 y 19:00) al día, hora de México, según `cola_publicacion.md`. Nada fuera de ese plan.
 - No uses créditos de vidIQ salvo que sea imprescindible (la voz, las animaciones y el render son gratuitos).
 - Formato largo 1920x1080; Shorts 1080x1920.
