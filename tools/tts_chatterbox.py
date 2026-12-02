@@ -19,9 +19,38 @@ def frases(text):
         else: out.append(p)
     return out
 
+def post(tmp, f):
+    """recorta silencios y normaliza (en dos pasadas: areverse+loudnorm juntos cuelgan ffmpeg)"""
+    mid = tmp + ".trim.wav"
+    run = lambda *a: subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", *a], check=True, timeout=120)
+    run("-i", tmp, "-af", "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.15,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.2,areverse", mid)
+    run("-i", mid, "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "160k", f)
+    os.remove(mid)
+
+def speak(m, text, f):
+    wavs = []
+    for fr in frases(text):
+        w = m.generate(fr, language_id="es", audio_prompt_path=REF, exaggeration=0.5, cfg_weight=0.5, temperature=0.7)
+        wavs += [w, torch.zeros(1, int(m.sr * 0.25))]
+    tmp = tempfile.mktemp(suffix=".wav"); ta.save(tmp, torch.cat(wavs[:-1], dim=1), m.sr)
+    post(tmp, f)
+    os.remove(tmp)
+
+def shorts_audio(slug, m):
+    """ganchos y cierre de los Shorts con la misma voz (tools/shorts.py los reutiliza)"""
+    p = os.path.join(story_dir(slug), "shorts.py")
+    if not os.path.exists(p): return
+    S = load(slug, "shorts"); base = os.path.join(out_dir(slug), "shorts", "build")
+    os.makedirs(base, exist_ok=True)
+    speak(m, "La historia completa está en mi canal.", os.path.join(base, "cta.mp3"))
+    for name, _t, hook, _ids, _v in S.SHORTS:
+        os.makedirs(os.path.join(base, name), exist_ok=True)
+        speak(m, hook, os.path.join(base, name, "hook.mp3")); print("gancho", name, flush=True)
+
 def main(slug, only):
     g = load(slug, "guion"); d = audio_dir(slug)
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
+    if only == ["--shorts"]: shorts_audio(slug, m); return
     for sid, text in g.ESCENAS:
         if only and sid not in only: continue
         f = os.path.join(d, sid + ".mp3")
@@ -31,10 +60,9 @@ def main(slug, only):
             w = m.generate(fr, language_id="es", audio_prompt_path=REF, exaggeration=0.5, cfg_weight=0.5, temperature=0.7)
             wavs += [w, torch.zeros(1, int(m.sr * 0.25))]
         tmp = tempfile.mktemp(suffix=".wav"); ta.save(tmp, torch.cat(wavs[:-1], dim=1), m.sr)
-        subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-i", tmp, "-af",
-                        "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.15,areverse,silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.2,areverse,loudnorm=I=-16:TP=-1.5",
-                        "-ar", "44100", "-b:a", "160k", f], check=True)
+        post(tmp, f)
         os.remove(tmp); open(f + ".cb", "w").close(); print("voz", sid, f"{dur(f):.1f}s", flush=True)
+    if not only: shorts_audio(slug, m)
     tot = sum(dur(os.path.join(d, s + ".mp3")) + pad(slug) for s, _ in g.ESCENAS)
     print(f"DURACION TOTAL: {tot/60:.2f} min ({int(tot//60)}:{int(tot%60):02d})")
 

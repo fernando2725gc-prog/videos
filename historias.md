@@ -6,7 +6,7 @@ Estados: `pendiente`, `hecha (fecha)`. La sesión automática toma la primera `p
 |---|---|---|---|
 | 1 | Juliane Koepcke (1971) | Cayó 3.000 m sobre el Amazonas y sobrevivió 11 días sola | hecha (2026-12-01) |
 | 2 | Shackleton y el Endurance (1914-1916) | 28 hombres atrapados en la Antártida y volvieron todos | hecha (2026-12-01) |
-| 3 | Violet Jessop | Sobrevivió al Titanic, al Britannic y al choque del Olympic | pendiente |
+| 3 | Violet Jessop | Sobrevivió al Titanic, al Britannic y al choque del Olympic | hecha (2026-12-02) |
 | 4 | Apolo 13 (1970) | "Houston, tenemos un problema": volver a casa en un módulo para dos | pendiente |
 | 5 | Hiroo Onoda | Siguió luchando 29 años en una guerra que ya había terminado (tratar con sobriedad: hubo víctimas civiles) | pendiente |
 | 6 | Los mineros de Atacama (2010) | 33 mineros bajo tierra durante 69 días | pendiente |
