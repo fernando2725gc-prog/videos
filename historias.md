@@ -32,7 +32,7 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | # | Tema | Gancho | Estado |
 |---|---|---|---|
 | C1 | El refrigerador | No produce frío: saca el calor de adentro y lo tira afuera | demo (2026-12-01) |
-| C2 | El aire acondicionado | Por qué afuera sale aire caliente | pendiente |
+| C2 | El aire acondicionado | Por qué afuera sale aire caliente | hecha (2026-12-03) |
 | C3 | Un avión de 400 toneladas | Cómo se sostiene en el aire | pendiente |
 | C4 | El microondas | Cómo calienta la comida sin fuego | pendiente |
 | C5 | Una central nuclear | Al final, todo es para hervir agua | pendiente |
