@@ -1,0 +1,43 @@
+# -*- coding: utf-8 -*-
+# "Cómo funciona el aire acondicionado: por qué afuera sale aire caliente"
+# Fuentes: IEA, "The Future of Cooling" (2018); Carrier Global, historia de Willis Carrier (1902, Sackett-Wilhelms, Brooklyn; cine Rivoli 1925);
+# hojas técnicas de refrigerantes R-32 y R-410A (Bitzer, Arkema); definición de tonelada de refrigeración (12.000 BTU/h);
+# Departamento de Energía de EE. UU. (energy.gov) sobre bombas de calor y uso del termostato.
+ESCENAS = [
+ ("s01", "Pon la mano frente a la caja de afuera de un aire acondicionado, en pleno verano. Sale aire caliente. Muy caliente. Y no es una falla: es exactamente lo que tiene que pasar."),
+ ("s02", "Porque el aire acondicionado no fabrica frío. Nadie puede fabricar frío. Lo que hace es algo mucho más ingenioso: atrapa el calor de tu cuarto, y lo saca a la calle."),
+ ("s03", "Y quédate hasta el final, porque te voy a contar para qué se inventó de verdad el primer aire acondicionado. Spoiler: no fue para que la gente estuviera cómoda."),
+ ("s04", "Esto es lo que pasa realmente dentro de un aire acondicionado. Pieza por pieza."),
+ ("s05", "Primero, una idea clave. El frío no existe como cosa. Lo que existe es el calor, que es energía, y el calor siempre viaja de lo caliente a lo frío. Nunca al revés, por sí solo."),
+ ("s06", "Por eso tu café se enfría y tu helado se derrite. Para que el calor vaya en contra de esa corriente, de un cuarto fresco a una calle caliente, hay que empujarlo. Y empujar cuesta energía."),
+ ("s07", "La mayoría de los aires de casa son de tipo dividido, o minisplit: una parte adentro, colgada en la pared, y otra afuera, la caja con el ventilador grande. Las une un par de tubos de cobre."),
+ ("s08", "Por esos tubos circula, en un circuito cerrado, el verdadero protagonista: el refrigerante. Un líquido con un superpoder muy raro."),
+ ("s09", "A presión normal, el refrigerante hierve a unos cincuenta grados bajo cero. O sea, que en tu cuarto, aunque haga frío, para él siempre es un horno."),
+ ("s10", "Y cuando un líquido hierve y se convierte en gas, necesita energía. Esa energía la roba de lo que tenga alrededor, en forma de calor. Es lo mismo que sientes cuando sales de la piscina y el agua se evapora en tu piel."),
+ ("s11", "Primera pieza: el evaporador. Es el radiador lleno de aletas que está dentro de la unidad de tu pared. Por ahí pasa el refrigerante, frío y a baja presión."),
+ ("s12", "Un ventilador sopla el aire de tu cuarto a través de esas aletas. El refrigerante hierve, se roba el calor del aire, y el aire sale del otro lado más fresco. Ese es el chorro que te llega a la cara."),
+ ("s13", "Pero ojo: el calor no desapareció. Ahora viaja dentro del refrigerante, convertido en gas, rumbo a la calle por el tubo de cobre."),
+ ("s14", "Segunda pieza: el compresor, el corazón del aparato. Está en la caja de afuera, y es lo que hace ese zumbido grave que escuchas cuando arranca."),
+ ("s15", "El compresor aprieta el gas con fuerza. Al comprimirlo, el gas se calienta muchísimo, hasta quedar más caliente que el aire de la calle, incluso en un día de mucho calor."),
+ ("s16", "Ese es el truco de todo el sistema. Solo cuando el gas está más caliente que la calle, el calor puede salir de él por sí solo. El compresor le da la vuelta a la corriente."),
+ ("s17", "Tercera pieza: el condensador. Otro radiador de aletas, en la caja de afuera. El ventilador grande le sopla aire de la calle, el gas suelta su calor, y vuelve a ser líquido."),
+ ("s18", "Y aquí está la respuesta: ese aire caliente que sale de la caja es el calor de tu cuarto, más la energía que gastó el compresor. Todo junto, tirado a la calle."),
+ ("s19", "Cuarta pieza: la válvula de expansión. Un paso muy estrecho. El líquido caliente y a alta presión pasa por ahí, la presión cae de golpe, y el refrigerante se enfría en un instante."),
+ ("s20", "Vuelve al evaporador, frío y listo para robar más calor. Evaporador, compresor, condensador, válvula. Una vuelta tras otra, mientras el aparato esté encendido."),
+ ("s21", "Y hay un regalo extra: el agua. Cuando el aire de tu cuarto toca las aletas frías, su humedad se condensa en gotas, como en un vaso de agua helada. Por eso el aire gotea por una manguerita."),
+ ("s22", "Ahora, la escala. La potencia de muchos aparatos se mide en toneladas de refrigeración. Una tonelada equivale a doce mil unidades térmicas por hora."),
+ ("s23", "¿Y por qué toneladas? Porque es el calor necesario para derretir una tonelada corta de hielo, unos novecientos kilos, en un día. Es una medida de la época en que se enfriaba con bloques de hielo."),
+ ("s24", "Y lo más sorprendente: un buen aparato mueve tres veces más calor, o incluso más, que la energía eléctrica que consume. No crea ese calor: solo lo transporta. Mover calor es mucho más barato que producirlo."),
+ ("s25", "Tu propio cuerpo, en reposo, suelta más o menos el calor de un foco de cien vatios. Por eso un cuarto lleno de gente se calienta tan rápido, y el aire tiene que trabajar más."),
+ ("s26", "Ahora, el error más común. Llegar acalorado y poner el aire en dieciséis grados, para que enfríe más rápido. No funciona así."),
+ ("s27", "El aparato saca calor a su ritmo, lo pongas en dieciséis o en veinticuatro. Ponerlo más bajo no lo acelera: solo hace que trabaje más tiempo, gaste más luz, y que al final el cuarto quede helado."),
+ ("s28", "Y un dato curioso: si inviertes el ciclo, el mismo aparato calienta. Con una válvula que cambia el sentido del refrigerante, el radiador de adentro se vuelve el caliente. Eso es una bomba de calor."),
+ ("s29", "Según la Agencia Internacional de Energía, en el mundo hay unos mil seiscientos millones de aires acondicionados, y podrían llegar a cinco mil seiscientos millones en el año dos mil cincuenta."),
+ ("s30", "El aire acondicionado y los ventiladores ya consumen alrededor del diez por ciento de toda la electricidad del planeta. Por eso cada grado y cada aparato eficiente importan."),
+ ("s31", "Y ahora, lo prometido. En mil novecientos dos, en Brooklyn, Nueva York, una imprenta tenía un problema: la humedad del verano hacía que el papel se hinchara y los colores no coincidían."),
+ ("s32", "Un ingeniero de veinticinco años, Willis Carrier, diseñó un sistema que enfriaba el aire para quitarle la humedad. El primer aire acondicionado moderno se inventó para cuidar papel, no personas."),
+ ("s33", "La comodidad llegó después. En mil novecientos veinticinco, un cine de Nueva York, el Rivoli, estrenó un sistema de Carrier, y la gente empezó a ir al cine también para escapar del calor."),
+ ("s34", "Así que la próxima vez que pases junto a esa caja que sopla aire caliente, ya sabes lo que es. Es el calor de alguien que, adentro, está fresco."),
+ ("s35", "Y te pregunto: en un día de calor, ¿tú a cuántos grados pones el aire? ¿Entre veinticuatro y veintiséis, como recomiendan muchas guías de ahorro, o lo más frío posible? Te leo en los comentarios."),
+ ("s36", "Si te gustó este video, dale like, suscríbete, y compártelo con alguien que siempre pone el aire en dieciséis. Nos vemos en el próximo video."),
+]
