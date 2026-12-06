@@ -8,7 +8,7 @@ Estados: `pendiente`, `hecha (fecha)`. La sesión automática toma la primera `p
 | 2 | Shackleton y el Endurance (1914-1916) | 28 hombres atrapados en la Antártida y volvieron todos | hecha (2026-12-01) |
 | 3 | Violet Jessop | Sobrevivió al Titanic, al Britannic y al choque del Olympic | hecha (2026-12-02) |
 | 4 | Apolo 13 (1970) | "Houston, tenemos un problema": volver a casa en un módulo para dos | hecha (2026-12-04) |
-| 5 | Hiroo Onoda | Siguió luchando 29 años en una guerra que ya había terminado (tratar con sobriedad: hubo víctimas civiles) | pendiente |
+| 5 | Hiroo Onoda | Siguió luchando 29 años en una guerra que ya había terminado (tratar con sobriedad: hubo víctimas civiles) | hecha (2026-12-06) |
 | 6 | Los mineros de Atacama (2010) | 33 mineros bajo tierra durante 69 días | pendiente |
 | 7 | Los niños de la cueva de Tailandia (2018) | 12 niños y su entrenador atrapados en una cueva inundada | pendiente |
 | 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |

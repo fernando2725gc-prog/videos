@@ -19,6 +19,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 02a7e66e-4004-487a-8e9d-c806bb8446f2 | Apolo 13: la frase que nunca se dijo | |
 | 7b3ae020-c3f8-41e9-bda0-74ea1056e7af | Avión: el mito del mismo tiempo | |
 | ae1aa347-3085-4839-8921-1308888fdaae | Avión: el planeador de Gimli | |
+| 5b9f2d03-8fec-453b-97eb-644ca3ee31bf | Onoda: la guerra terminó y él no lo creyó | |
+| 2b83782e-ef1c-4f11-87b5-92307b19e052 | Onoda: la orden que lo detuvo | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -27,3 +29,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-04 | Aire acondicionado (Jpapbb5asYU) | Juliane: la frase (gWQnIgF_VQc) | — (Shackleton no se publicó; sigue en cola) |
 | 2026-12-05 | Apolo 13 (i7Y-oUOy2lQ) | Shackleton: 1.300 km bote (0U7rd-yHn_8) | Juliane: 11 días (b5DcqjlcPBc) |
 | 2026-12-06 | Cómo vuela un avión (XEvXf1SIH-c), a las 09:00 por un reinicio de la sesión | Shackleton: 100 años después (MikhhQTyrd4) | Violet: el bebé del bote 16 (UVjt6Bbff1Q) |
+| 2026-12-07 | Hiroo Onoda (borrador d015ad9f, se publica tras reiniciar el límite a las 02:00) | fb366ea4 (pendiente) | 390473f7 (pendiente) |
