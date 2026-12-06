@@ -1,0 +1,41 @@
+# -*- coding: utf-8 -*-
+# "Siguió en guerra 29 años después de que terminara" (historia real de Hiroo Onoda)
+# Fuentes: Hiroo Onoda, "No Surrender: My Thirty-Year War" (memorias, 1974); Nippon.com; History Hit; Tokyo Weekender;
+# National Archives (EE. UU.), "Onoda of the Jungle"; obituarios de AP y The Guardian (enero de 2014);
+# sobre las víctimas civiles: testimonios de habitantes de Lubang recogidos por la prensa filipina (las cifras varían).
+ESCENAS = [
+ ("s01", "Veinte de febrero de mil novecientos setenta y cuatro. Isla de Lubang, Filipinas. Un joven japonés acampa solo en la selva. De pronto, entre los árboles, aparece un soldado con un uniforme remendado, un rifle cargado y la mirada fija en él."),
+ ("s02", "El soldado es el teniente Hiroo Onoda. Para él, la Segunda Guerra Mundial no ha terminado. Lleva casi treinta años escondido en esa selva, cumpliendo una orden. Y la guerra había acabado en mil novecientos cuarenta y cinco."),
+ ("s03", "Quédate hasta el final, porque lo que por fin lo hizo bajar el arma no fue un ejército ni una búsqueda gigantesca. Fue una sola frase, dicha por la única persona a la que él estaba dispuesto a obedecer."),
+ ("s04", "Esta es la historia real de Hiroo Onoda. Una historia de lealtad extrema, y también de un costo terrible que pagaron otras personas."),
+ ("s05", "Onoda nació en mil novecientos veintidós, en la prefectura de Wakayama, en Japón. De joven trabajó en una empresa comercial en China. Cuando estalló la guerra en el Pacífico, fue llamado al ejército."),
+ ("s06", "No fue un soldado común. Lo enviaron a la escuela de Nakano, donde se formaban oficiales de inteligencia. Allí le enseñaron a espiar, a sobrevivir sin apoyo, y a hacer guerra de guerrillas detrás de las líneas enemigas."),
+ ("s07", "A finales de diciembre de mil novecientos cuarenta y cuatro, con veintidós años, Onoda llegó a la isla de Lubang, al suroeste de Manila. Su misión: sabotear la isla y estorbar al enemigo todo lo posible."),
+ ("s08", "Según contó en sus memorias, su comandante, el mayor Yoshimi Taniguchi, le dio una orden muy clara: estaba prohibido rendirse y estaba prohibido quitarse la vida. Tal vez tardemos tres años, tal vez cinco, le dijo, pero pase lo que pase, volveremos por ti."),
+ ("s09", "El veintiocho de febrero de mil novecientos cuarenta y cinco, tropas estadounidenses desembarcaron en Lubang. Los soldados japoneses de la isla murieron o se rindieron. Pero Onoda y tres compañeros se internaron en las montañas."),
+ ("s10", "Eran el soldado Yuichi Akatsu, el cabo Shoichi Shimada y el soldado de primera Kinshichi Kozuka. Cuatro hombres, convencidos de que su ejército volvería."),
+ ("s11", "En agosto de mil novecientos cuarenta y cinco, Japón se rindió. Unos meses después, en la selva aparecieron unos folletos que decían que la guerra había terminado y pedían a los soldados que bajaran de las montañas."),
+ ("s12", "Onoda los leyó con atención, y decidió que eran falsos. Pensó que eran propaganda enemiga para hacerlos salir. Le habían entrenado justamente para desconfiar de ese tipo de trucos."),
+ ("s13", "Y así empezó una guerra que solo existía para ellos. Vivían de lo que encontraban: cocos, plátanos, y arroz y ganado que robaban a los campesinos de la isla. Cambiaban de escondite constantemente."),
+ ("s14", "Durante la temporada de lluvias se refugiaban en cuevas y en chozas hechas con ramas. Remendaban los uniformes con hilo de fibras vegetales. Y cuidaban sus rifles como si de ellos dependiera todo."),
+ ("s15", "Aquí hay que decir algo con claridad. Para los habitantes de Lubang, aquellos hombres no eran héroes. Eran un peligro. En sus incursiones atacaron a campesinos, quemaron cosechas, y según los testimonios de los vecinos, mataron a cerca de treinta personas a lo largo de esos años. Las cifras varían según la fuente."),
+ ("s16", "En mil novecientos cuarenta y nueve, uno de los cuatro, Akatsu, se separó del grupo y terminó entregándose. Para Onoda, eso fue una señal de peligro: ahora el enemigo podría saber dónde estaban."),
+ ("s17", "Poco después, desde aviones lanzaron cartas y fotografías de sus familias, y periódicos japoneses. Onoda los examinó y llegó a la misma conclusión: todo era un montaje muy bien hecho."),
+ ("s18", "En mil novecientos cincuenta y cuatro, Shimada murió en un enfrentamiento con una patrulla. Quedaban solo dos. Y en Japón, en mil novecientos cincuenta y nueve, a Onoda llegaron a declararlo legalmente muerto."),
+ ("s19", "Pasaron los años sesenta. El mundo cambió por completo. La televisión llegó a casi todos los hogares, y el hombre pisó la Luna. Y en la selva de Lubang, dos hombres seguían esperando órdenes de un ejército que ya no existía."),
+ ("s20", "En octubre de mil novecientos setenta y dos, Kozuka murió en un tiroteo con la policía local mientras quemaban arroz de los campesinos. Onoda se quedó completamente solo, después de veintisiete años en la selva."),
+ ("s21", "La noticia llegó a Japón y lanzaron nuevas búsquedas. No lo encontraron. Onoda conocía cada sendero de la isla. Y ahí entra en la historia un personaje inesperado."),
+ ("s22", "Norio Suzuki era un joven aventurero japonés que había dejado la universidad para viajar por el mundo. Según se contó después, decía que buscaba tres cosas: al teniente Onoda, un panda salvaje y al Yeti, en ese orden."),
+ ("s23", "Suzuki viajó a Lubang, acampó solo en la selva, y esperó. A los pocos días, Onoda apareció frente a él, con el rifle en la mano. Por suerte, Suzuki no huyó. Le habló en japonés. Y los dos hombres empezaron a conversar."),
+ ("s24", "Suzuki le dijo que la guerra había terminado hacía casi treinta años. Onoda le respondió que no podía rendirse. No sin una orden de su superior. Así que Suzuki le hizo una foto, para demostrar que lo había encontrado, y volvió a Japón."),
+ ("s25", "El gobierno japonés buscó al mayor Taniguchi. Lo encontraron. Ya era un hombre mayor, y trabajaba vendiendo libros. Aceptó viajar a Lubang."),
+ ("s26", "Y ahora, lo prometido. El nueve de marzo de mil novecientos setenta y cuatro, Taniguchi le leyó a Onoda la orden oficial: cesar toda actividad militar. Esa fue la frase que lo liberó. Según contó Onoda, en ese momento sintió que todo se volvía negro."),
+ ("s27", "Dos días después, a los cincuenta y un años, Onoda se rindió formalmente en Manila. Entregó su espada al presidente Ferdinand Marcos. Llevaba su rifle en buen estado, con munición, y sus granadas."),
+ ("s28", "Marcos le concedió el perdón por los delitos cometidos en la isla. Para muchas familias de Lubang, ese perdón fue difícil de aceptar. Para ellas, las heridas no se borraron con una ceremonia."),
+ ("s29", "En Japón lo recibieron miles de personas. Pero el país que encontró ya no era el que había dejado. Se sentía extraño en su propia tierra. Al año siguiente se fue a Brasil, a criar ganado."),
+ ("s30", "Años después volvió a Japón y fundó una escuela en la naturaleza para niños y jóvenes, donde enseñaba a sobrevivir al aire libre. Murió en Tokio en enero de dos mil catorce, a los noventa y un años."),
+ ("s31", "Y queda la gran paradoja. Onoda fue fiel a una orden durante veintinueve años, con una disciplina casi imposible de imaginar. Pero esa misma lealtad, dirigida a una guerra que ya no existía, costó vidas inocentes."),
+ ("s32", "Veinte de febrero de mil novecientos setenta y cuatro. En una selva de Filipinas, un soldado con el uniforme remendado baja por fin su rifle. No porque se lo pidiera el mundo, sino porque se lo pidió su comandante."),
+ ("s33", "Y te pregunto: ¿lo que hizo Onoda fue lealtad admirable, u obediencia ciega que hizo daño a otros? Te leo en los comentarios, con respeto."),
+ ("s34", "Si te gustó esta historia, dale like, suscríbete, y compártela con alguien a quien le gusten las historias reales que hacen pensar. Nos vemos en la próxima historia."),
+]
