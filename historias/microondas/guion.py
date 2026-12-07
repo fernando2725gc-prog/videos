@@ -1,0 +1,47 @@
+# -*- coding: utf-8 -*-
+# "Cómo funciona el microondas: calienta sin fuego"
+# Fuentes: FDA, "Microwave Ovens" (seguridad, malla de la puerta, agua sobrecalentada); HyperPhysics (GSU), "Microwave ovens"
+# (2,45 GHz, profundidad de penetración ~1,4 cm en agua); M. Vollmer, "Physics of the microwave oven", Phys. Educ. 39 (2004);
+# London South Bank University, "Water and microwaves" (pico de absorción del agua cerca de 20 GHz); IEEE Spectrum y APS News,
+# historia del horno de microondas (Percy Spencer, patente del 8 de octubre de 1945, Radarange 1947, Amana 1967 a 495 dólares);
+# H. K. Khattak et al., PNAS 116, 4000-4005 (2019) (plasma con uvas).
+ESCENAS = [
+ ("s01", "Mete un plato de sopa congelada al microondas. Dos minutos después, la orilla hierve… y el centro sigue siendo hielo. Si el microondas calienta de adentro hacia afuera, ¿por qué pasa esto?"),
+ ("s02", "Porque esa idea es un mito. El microondas no calienta de adentro hacia afuera. Y tampoco usa una frecuencia mágica que solo el agua entiende. Lo que pasa adentro es mucho más interesante."),
+ ("s03", "Y quédate hasta el final, porque te voy a enseñar a medir la velocidad de la luz con tu microondas y una barra de chocolate. Sí, en tu cocina."),
+ ("s04", "Esto es lo que pasa realmente dentro de un microondas. Pieza por pieza."),
+ ("s05", "Primero, el nombre. Las microondas son ondas de radio, de la misma familia que la luz, el wifi y las señales de tu celular. Viajan a la velocidad de la luz y son invisibles."),
+ ("s06", "Las de tu horno vibran dos mil cuatrocientos cincuenta millones de veces por segundo. Y cada onda mide unos doce centímetros de largo, más o menos lo que mide un lápiz."),
+ ("s07", "Ahora, la comida. Casi todo lo que comes tiene agua. Y la molécula de agua es especial: tiene un lado con carga un poco positiva y otro con carga un poco negativa. Es como un pequeño imán eléctrico."),
+ ("s08", "Cuando la onda pasa, su campo eléctrico cambia de dirección miles de millones de veces por segundo. Y las moléculas de agua intentan girar para seguirlo. Giran, chocan con sus vecinas, y se frenan."),
+ ("s09", "Ese movimiento desordenado, ese roce entre millones de moléculas, es justamente lo que llamamos calor. El microondas no tiene fuego ni resistencia caliente: hace que la comida se caliente sola."),
+ ("s10", "Primera pieza: el magnetrón. Está escondido a un costado, detrás de una tapa metálica. Es un tubo al vacío con imanes potentes, y es el que fabrica las microondas."),
+ ("s11", "Adentro, un filamento caliente suelta electrones. Los imanes los obligan a girar en círculos, y al pasar junto a unas cavidades de cobre, hacen que vibren. Como cuando soplas sobre una botella y suena."),
+ ("s12", "Solo que, en vez de un sonido, sale una onda de radio de dos coma cuatro cinco gigahercios. Un microondas de casa suele entregar entre setecientos y mil doscientos vatios de esa energía."),
+ ("s13", "Segunda pieza: la guía de ondas. Un tubo metálico rectangular que lleva las microondas desde el magnetrón hasta la cámara donde está tu comida."),
+ ("s14", "Tercera pieza: la cámara. Una caja con paredes de metal. Las microondas rebotan en el metal como una pelota en un frontón, y van y vienen por todo el interior hasta que la comida las absorbe."),
+ ("s15", "Pero esos rebotes tienen un efecto curioso. Las ondas que van y vuelven se cruzan, y en algunos puntos se suman y en otros se cancelan. Quedan zonas muy calientes y zonas casi frías."),
+ ("s16", "Cuarta pieza: el plato giratorio. Por eso existe. Al girar, la comida pasa por las zonas calientes y por las frías, y el calor se reparte mejor. Algunos modelos, en vez de plato, tienen un ventilador de metal que dispersa las ondas."),
+ ("s17", "Quinta pieza: la puerta. Fíjate en la rejilla de puntitos del vidrio. Es una malla metálica, y es lo que te protege."),
+ ("s18", "Los agujeros miden apenas un par de milímetros. La onda mide doce centímetros. Es como querer meter un balón de fútbol por la reja de una alcantarilla: no cabe. Pero la luz visible, que es mucho más pequeña, sí pasa. Por eso puedes ver tu comida."),
+ ("s19", "Y además, la puerta tiene seguros. Si la abres, el magnetrón se apaga al instante. Por eso, según la FDA, un microondas en buen estado y bien usado es seguro."),
+ ("s20", "Ahora sí, el mito. Las microondas no llegan al centro de la comida. Penetran apenas uno o dos centímetros. Ahí calientan, y el resto del calor viaja hacia adentro poco a poco, como en una olla."),
+ ("s21", "Por eso un pedazo grueso queda frío en el centro, y por eso las instrucciones dicen: calienta, deja reposar, y revuelve. El reposo deja que el calor llegue al centro."),
+ ("s22", "¿Y la sopa congelada? En el hielo, las moléculas de agua están atrapadas en un cristal y casi no pueden girar. Absorben muy poca energía. En cuanto una orilla se derrite, esa agua líquida se roba casi toda la energía y hierve."),
+ ("s23", "Por eso existe el botón de descongelar: enciende y apaga el magnetrón una y otra vez, para darle tiempo al calor de repartirse sin cocinar las orillas."),
+ ("s24", "El otro mito: que dos coma cuatro cinco gigahercios es la frecuencia exacta del agua. No lo es. El agua absorbe mejor a frecuencias mucho más altas, cerca de veinte gigahercios."),
+ ("s25", "Pero si el horno usara esa frecuencia, toda la energía se quedaría en la superficie y quemaría la orilla. Una frecuencia más baja entra un poco más. Además, es una banda reservada para estos aparatos. La misma que usa parte del wifi."),
+ ("s26", "Y hablando de miedos: las microondas no hacen radiactiva la comida. Son radiación no ionizante, como la de la radio. Calientan, nada más. Cuando el horno se apaga, ya no queda ninguna onda adentro."),
+ ("s27", "Ahora, la historia. En los años cuarenta, la empresa Raytheon fabricaba magnetrones para los radares de la Segunda Guerra Mundial. Uno de sus ingenieros era Percy Spencer."),
+ ("s28", "Según cuenta la historia más conocida, un día Spencer estaba junto a un radar encendido y notó que una barra de chocolate se le había derretido en el bolsillo. Luego probó con granos de maíz, y salieron palomitas."),
+ ("s29", "Raytheon pidió la patente el ocho de octubre de mil novecientos cuarenta y cinco. Y el primer horno comercial, el Radarange, medía casi dos metros, pesaba unos trescientos cuarenta kilos y costaba unos cinco mil dólares."),
+ ("s30", "Era para restaurantes, barcos y trenes. El primer modelo de mesa, para casa, llegó en mil novecientos sesenta y siete y costaba cuatrocientos noventa y cinco dólares."),
+ ("s31", "Ahora, el error más común: el metal. No todo metal es un desastre, pero un tenedor o un borde de aluminio arrugado concentran las ondas en sus puntas, y pueden saltar chispas. Mejor no meterlos."),
+ ("s32", "Y otro riesgo, menos conocido: el agua sola en una taza muy lisa puede pasar de cien grados sin hervir. Al moverla, hierve de golpe y salpica. La FDA recomienda no calentarla de más y dejarla reposar."),
+ ("s33", "Un dato curioso: en dos mil diecinueve, unos científicos publicaron en la revista PNAS por qué dos uvas juntas en el microondas lanzan una llama de plasma. Las uvas atrapan las ondas en su interior y las concentran en el punto donde se tocan. No lo intentes: los investigadores gastaron una docena de hornos."),
+ ("s34", "Y ahora, lo prometido. Quita el plato giratorio, pon una barra de chocolate y calienta unos segundos. Se derrite solo en los puntos calientes, esas zonas donde las ondas se suman."),
+ ("s35", "Mide la distancia entre dos puntos derretidos: saldrá cerca de seis centímetros, la mitad de la onda. Multiplica por dos, y luego por la frecuencia que dice la etiqueta. El resultado se acerca a trescientos mil kilómetros por segundo: la velocidad de la luz."),
+ ("s36", "Así que la próxima vez que esperes frente al microondas, piensa que adentro hay miles de millones de moléculas girando al ritmo de una onda de radio."),
+ ("s37", "Y te pregunto: ¿tú revuelves la comida a la mitad, o la dejas hasta que suene la campanita? Te leo en los comentarios."),
+ ("s38", "Si te gustó este video, dale like, suscríbete, y compártelo con alguien que siempre calienta el café tres veces al día. Nos vemos en el próximo video."),
+]
