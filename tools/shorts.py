@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _base import *
 import cairo
 import papel as P
+LABEL = "historia real"   # cada historia puede cambiarlo con LABEL en su shorts.py
 
 VW, VH = 1080, 1920
 CTA = "La historia completa está en mi canal."
@@ -91,7 +92,7 @@ def render_short(spec):
                 P.sticker(v, "historia completa", 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
                 P.sticker(v, "en mi canal", 690, 1735, t, 0.4, size=66, rot=0.02)
             else:
-                P.tag(v, "historia real", 720, 1690, gt, 0.5, size=40, rot=0.03)
+                P.tag(v, LABEL, 720, 1690, gt, 0.5, size=40, rot=0.03)
             # barra de progreso
             v.rectangle(0, VH - 14, VW * (gt / total), 14); P.rgb(v, P.ORANGE); v.fill()
             vwipe(v, t, T, enter=0 < si, leave=si < len(segs) - 1)
@@ -117,7 +118,9 @@ def render_short(spec):
 if __name__ == "__main__":
     from multiprocessing import Pool
     SLUG = sys.argv[1]
-    specs = [(SLUG, s) for s in load(SLUG, "shorts").SHORTS]
+    _mod = load(SLUG, "shorts")
+    LABEL = getattr(_mod, "LABEL", "historia real")
+    specs = [(SLUG, s) for s in _mod.SHORTS]
     os.makedirs(out_dir(SLUG) + "/shorts/build", exist_ok=True)
     cta = out_dir(SLUG) + "/shorts/build/cta.mp3"
     if not (os.path.exists(cta) and os.path.getsize(cta) > 1000): asyncio.run(tts(CTA, cta))

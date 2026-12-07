@@ -19,6 +19,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | ae1aa347-3085-4839-8921-1308888fdaae | Avión: el planeador de Gimli | |
 | 5b9f2d03-8fec-453b-97eb-644ca3ee31bf | Onoda: la guerra terminó y él no lo creyó | |
 | 2b83782e-ef1c-4f11-87b5-92307b19e052 | Onoda: la orden que lo detuvo | |
+| e31fd191-01b7-4a6b-9f00-9d9f40572114 | Microondas: el mito de adentro hacia afuera | |
+| 5deeaeba-0684-49ae-988d-3ef9c0876756 | Microondas: la velocidad de la luz con chocolate | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -28,3 +30,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-05 | Apolo 13 (i7Y-oUOy2lQ) | Shackleton: 1.300 km bote (0U7rd-yHn_8) | Juliane: 11 días (b5DcqjlcPBc) |
 | 2026-12-06 | Cómo vuela un avión (XEvXf1SIH-c), a las 09:00 por un reinicio de la sesión | Shackleton: 100 años después (MikhhQTyrd4) | Violet: el bebé del bote 16 (UVjt6Bbff1Q) |
 | 2026-12-07 | Hiroo Onoda (FJqTit_j1ok) | Violet: las hélices del Britannic (bWi-pNVJLGw) | Aire: la caja caliente (pP_FgA0RxwU) |
+| 2026-12-08 | Microondas (borrador 0743c34f, se publica tras reiniciar el límite a las 02:00) | 341e4e69 (pendiente) | c70bd0c5 (pendiente) |
