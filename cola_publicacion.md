@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| fb366ea4-2801-4312-9ed3-7520eb778b9a | Violet: las hélices del Britannic | |
-| 390473f7-fcc9-44cc-90a4-b811476d5bb0 | Aire acondicionado: la caja caliente | |
 | 341e4e69-922b-4692-b6c2-4cab19f0c3e7 | Aire acondicionado: el error de los 16 grados | |
 | c70bd0c5-0a1e-473c-b7b9-1a7671ece699 | Apolo 13: la cinta adhesiva | |
 | 02a7e66e-4004-487a-8e9d-c806bb8446f2 | Apolo 13: la frase que nunca se dijo | |
@@ -29,4 +27,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-04 | Aire acondicionado (Jpapbb5asYU) | Juliane: la frase (gWQnIgF_VQc) | — (Shackleton no se publicó; sigue en cola) |
 | 2026-12-05 | Apolo 13 (i7Y-oUOy2lQ) | Shackleton: 1.300 km bote (0U7rd-yHn_8) | Juliane: 11 días (b5DcqjlcPBc) |
 | 2026-12-06 | Cómo vuela un avión (XEvXf1SIH-c), a las 09:00 por un reinicio de la sesión | Shackleton: 100 años después (MikhhQTyrd4) | Violet: el bebé del bote 16 (UVjt6Bbff1Q) |
-| 2026-12-07 | Hiroo Onoda (borrador d015ad9f, se publica tras reiniciar el límite a las 02:00) | fb366ea4 (pendiente) | 390473f7 (pendiente) |
+| 2026-12-07 | Hiroo Onoda (FJqTit_j1ok) | Violet: las hélices del Britannic (bWi-pNVJLGw) | Aire: la caja caliente (pP_FgA0RxwU) |
