@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 341e4e69-922b-4692-b6c2-4cab19f0c3e7 | Aire acondicionado: el error de los 16 grados | |
-| c70bd0c5-0a1e-473c-b7b9-1a7671ece699 | Apolo 13: la cinta adhesiva | |
 | 02a7e66e-4004-487a-8e9d-c806bb8446f2 | Apolo 13: la frase que nunca se dijo | |
 | 7b3ae020-c3f8-41e9-bda0-74ea1056e7af | Avión: el mito del mismo tiempo | |
 | ae1aa347-3085-4839-8921-1308888fdaae | Avión: el planeador de Gimli | |
@@ -30,4 +28,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-05 | Apolo 13 (i7Y-oUOy2lQ) | Shackleton: 1.300 km bote (0U7rd-yHn_8) | Juliane: 11 días (b5DcqjlcPBc) |
 | 2026-12-06 | Cómo vuela un avión (XEvXf1SIH-c), a las 09:00 por un reinicio de la sesión | Shackleton: 100 años después (MikhhQTyrd4) | Violet: el bebé del bote 16 (UVjt6Bbff1Q) |
 | 2026-12-07 | Hiroo Onoda (FJqTit_j1ok) | Violet: las hélices del Britannic (bWi-pNVJLGw) | Aire: la caja caliente (pP_FgA0RxwU) |
-| 2026-12-08 | Microondas (borrador 0743c34f, se publica tras reiniciar el límite a las 02:00) | 341e4e69 (pendiente) | c70bd0c5 (pendiente) |
+| 2026-12-08 | Microondas: v6YeBbau22c (08:00) | Aire 16 grados: gNisummYl4Q (13:00) | Apolo cinta: _zQc5Eioh6w (19:00) |
