@@ -1,0 +1,45 @@
+# -*- coding: utf-8 -*-
+# "33 mineros, 700 metros bajo tierra, 69 días" (historia real de la mina San José, Chile, 2010)
+# Fuentes: Encyclopaedia Britannica, "Chile mine rescue of 2010"; History.com, "Chilean miners are rescued after 69 days underground";
+# Héctor Tobar, "Deep Down Dark" (2014, basado en entrevistas con los 33); CNN, "2010 Chilean Mine Rescue Fast Facts";
+# Engineering & Mining Journal; Washington Times (13/10/2010, perforadora Schramm T130); NASA (asesoría médica y cápsula Fénix).
+# Las raciones exactas varían según la fuente: se cuentan como "según contaron".
+ESCENAS = [
+ ("s01", "Cinco de agosto de dos mil diez. Desierto de Atacama, Chile. Poco después de las dos de la tarde, en el corazón de la mina San José, un estruendo enorme sacude la montaña. Una nube de polvo llena los túneles y nadie puede ver nada."),
+ ("s02", "A unos setecientos metros bajo tierra, treinta y tres mineros acaban de quedar encerrados. Arriba, nadie sabe si siguen vivos. Y durante diecisiete días, nadie lo va a saber."),
+ ("s03", "Quédate hasta el final, porque la primera señal de que estaban vivos fue un papel arrugado, escrito con letras rojas, que subió pegado a una broca. Y siete palabras que hicieron llorar a todo un país."),
+ ("s04", "Esta es la historia real de los treinta y tres de Atacama. Sesenta y nueve días bajo tierra, y uno de los rescates más asombrosos de la historia."),
+ ("s05", "La mina San José estaba cerca de Copiapó, en el norte de Chile. Era una mina vieja de cobre y oro, con más de cien años de historia. Se bajaba en camioneta por una rampa en espiral que daba vueltas y vueltas dentro de la montaña."),
+ ("s06", "Ese jueves, el turno de la mañana estaba trabajando en lo más profundo. Entre ellos había un joven de diecinueve años, Jimmy Sánchez, y el más veterano, Mario Gómez, de sesenta y tres. También un boliviano, Carlos Mamani, que llevaba pocos días en la mina."),
+ ("s07", "Cuando el polvo se asentó, vieron lo que había pasado. Un bloque gigantesco de roca se había desprendido y había tapado la rampa por completo. Era como si alguien hubiera cerrado la montaña con una puerta de piedra."),
+ ("s08", "Intentaron subir por la chimenea de ventilación, donde debía haber escaleras de emergencia. Pero las escaleras estaban incompletas. No había forma de salir. Solo quedaba un lugar adonde ir: el refugio."),
+ ("s09", "El refugio era una sala de unos cincuenta metros cuadrados, con un banco, un botiquín y un poco de comida de emergencia. Una reserva pensada para que unos pocos hombres aguantaran un par de días. Ahora tenía que alcanzar para treinta y tres."),
+ ("s10", "Ahí apareció el liderazgo de Luis Urzúa, el jefe de turno. Él y otros mineros con experiencia organizaron al grupo. Repartieron tareas, dibujaron mapas de los túneles, y tomaron una decisión clave: todo se decidiría entre todos, votando."),
+ ("s11", "Según contaron después, la comida se repartía en raciones mínimas: un par de cucharadas de atún, un sorbo de leche y un pedazo de galleta, cada cuarenta y ocho horas. Comían todos juntos, a la misma hora, para que nadie comiera solo."),
+ ("s12", "El calor era sofocante, más de treinta grados, con una humedad que empapaba la ropa. El agua la sacaban de unos tanques que se usaban para las máquinas. No era agua limpia, pero era lo que había."),
+ ("s13", "Para no volverse locos, inventaron una rutina. Turnos para dormir, turnos para vigilar. Encendían las luces de los camiones para simular el día y la noche. Y cada día, a mediodía, rezaban juntos."),
+ ("s14", "Mientras tanto, arriba, las familias llegaron a la entrada de la mina. Levantaron carpas en medio del desierto y se negaron a irse. A ese lugar lo llamaron Campamento Esperanza."),
+ ("s15", "El gobierno de Chile tomó el control del rescate. Pero el problema era enorme: nadie sabía exactamente dónde estaban los mineros, ni si seguían vivos. Así que empezaron a perforar sondas, agujeros finos como un brazo, intentando dar con el refugio."),
+ ("s16", "Era como intentar acertar a una habitación desde setecientos metros de distancia, a través de roca dura, a ciegas. Varias sondas se desviaron y pasaron de largo. Abajo, los mineros escuchaban el ruido de las máquinas acercándose, y alejándose otra vez."),
+ ("s17", "Pasaron los días. La comida se acabó casi por completo. Algunos mineros escribieron cartas de despedida a sus familias. Según contaron después, perdieron muchos kilos en esas dos semanas y media."),
+ ("s18", "Y entonces, el domingo veintidós de agosto, diecisiete días después del derrumbe, una sonda atravesó el techo de un túnel muy cerca del refugio. Los mineros corrieron hacia la broca. Golpearon el metal con fuerza para que arriba sintieran la vibración."),
+ ("s19", "Ahora sí, lo prometido. Ataron a la broca varios papeles. Cuando la subieron a la superficie, entre ellos había uno escrito con letras rojas, por el minero José Ojeda: Estamos bien en el refugio los treinta y tres."),
+ ("s20", "El presidente Sebastián Piñera levantó ese papel frente a las cámaras. En el campamento, las familias gritaron, lloraron y se abrazaron. Por todo Chile sonaron bocinas. Estaban vivos. Los treinta y tres."),
+ ("s21", "Pero encontrarlos era solo el comienzo. Ese agujero tenía apenas unos centímetros de ancho. Por ahí no cabía una persona. Sacarlos iba a llevar semanas, quizás meses. Los primeros cálculos hablaban de Navidad."),
+ ("s22", "Mientras tanto, por esa sonda empezaron a bajar unos tubos alargados a los que llamaron palomas. Dentro iban agua, comida, medicinas, cartas de las familias, y más tarde, hasta una pequeña cámara y un teléfono para hablar con la superficie."),
+ ("s23", "Expertos de la NASA y médicos chilenos ayudaron a planear su dieta, su salud y su ánimo. Abajo, el grupo siguió organizado: unos se encargaban de la salud, otros de la seguridad, otros de los mensajes."),
+ ("s24", "Para perforar el túnel de rescate pusieron en marcha tres planes a la vez. El Plan A, con una máquina que agrandaba el agujero desde abajo. El Plan B, con una perforadora de origen estadounidense. Y el Plan C, con una enorme torre petrolera."),
+ ("s25", "Fue una carrera contra el tiempo y contra la roca. Las brocas se rompían, las máquinas se detenían, y había que volver a empezar. Cada metro avanzado se celebraba en el campamento."),
+ ("s26", "Abajo pasaban cosas que parecían de película. Edison Peña corría kilómetros por los túneles para no rendirse. Y el catorce de septiembre, en la superficie, nació la hija del minero Ariel Ticona. Le pusieron de nombre Esperanza."),
+ ("s27", "El nueve de octubre, el Plan B llegó primero. Su broca atravesó la roca y salió a un taller cercano al refugio. Abajo, los mineros celebraron. Ya existía un camino hacia la luz. Ahora había que recorrerlo."),
+ ("s28", "Para eso, la Armada de Chile construyó, con asesoría de la NASA, una cápsula a la que llamaron Fénix. Medía poco más de cincuenta centímetros de ancho. Un hombre adentro, de pie, sin poder moverse casi nada, durante unos quince minutos de subida."),
+ ("s29", "La noche del doce de octubre empezó el rescate. Primero bajó un rescatista, Manuel González, para ayudar abajo. Y pasada la medianoche, la cápsula volvió a subir. Adentro venía Florencio Ávalos, el primero de los treinta y tres."),
+ ("s30", "Uno por uno fueron subiendo. Mario Sepúlveda salió gritando de alegría y repartiendo piedras de la mina como recuerdo. Según se calculó, cientos de millones de personas en todo el mundo vieron el rescate en vivo."),
+ ("s31", "Y el último en salir fue el jefe de turno, Luis Urzúa. Esa misma noche del trece de octubre, después de casi veintidós horas de rescate. Como un capitán, se quedó hasta que salió el último de sus hombres."),
+ ("s32", "Sesenta y nueve días después del derrumbe, los treinta y tres estaban vivos. Ninguno había muerto. Para un accidente así, a esa profundidad, era algo que casi nadie había creído posible."),
+ ("s33", "La historia no terminó con final perfecto para todos. Muchos sufrieron pesadillas, ansiedad y problemas de salud durante años. Algunos dijeron que la fama duró poco y las secuelas mucho. En dos mil quince se estrenó una película sobre ellos: Los treinta y tres."),
+ ("s34", "Y queda una lección. Bajo tierra, sin luz y casi sin comida, lo que los mantuvo vivos no fue solo la suerte. Fue repartir lo poco que había entre todos, y decidir juntos, incluso cuando el miedo empujaba a cada uno a salvarse solo."),
+ ("s35", "Cinco de agosto de dos mil diez. Treinta y tres hombres atrapados a setecientos metros, sin saber si alguien los buscaba. Sesenta y nueve días después, salieron uno por uno, a la luz, frente a todo el mundo."),
+ ("s36", "Y te pregunto: si hubieras estado ahí abajo, ¿habrías confiado en repartir todo entre todos, o habrías intentado salvarte por tu cuenta? Te leo en los comentarios."),
+ ("s37", "Si te gustó esta historia, dale like, suscríbete, y compártela con alguien que nunca se rinde. Nos vemos en la próxima historia."),
+]
