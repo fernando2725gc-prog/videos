@@ -43,6 +43,17 @@ def vwipe(ctx, t, T, enter, leave, d=0.45):
             p = P.ease_io(P.prog(t, i * 0.04, d - 0.04 * (n - 1 - i)))
             if p < 1: ctx.rectangle(-2, i * bh, VW * (1 - p) + 2, bh + 1); P.rgb(ctx, c); ctx.fill()
 
+def gancho_clip(slug, name):
+    """clip opcional para el gancho (p. ej. hecho a mano en Higgsfield): historias/<slug>/ganchos/<nombre>.mp4"""
+    p = os.path.join(ROOT, "historias", slug, "ganchos", name + ".mp4")
+    return p if os.path.exists(p) else None
+
+def clip_reader(path, w, h, T):
+    """decodifica el clip recortado para cubrir w x h, en bucle, a FPS, en BGRA"""
+    vf = f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS},format=bgra"
+    return subprocess.Popen(["ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", path, "-t", f"{T + 1:.2f}", "-an", "-vf", vf,
+                             "-f", "rawvideo", "-pix_fmt", "bgra", "-"], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+
 def render_short(spec):
     global SLUG
     slug, (name, title, hook, ids, hookvis) = spec
@@ -61,13 +72,22 @@ def render_short(spec):
     cardw, cardh = CW * sc, CH * sc
     cx0, cy0 = 30, 450
     gt = 0.0
+    clip = gancho_clip(SLUG, name)
     for si, (key, f, vis, T) in enumerate(segs):
         fn = M.SCENES[vis]
+        rd = clip_reader(clip, CW, CH, T) if (key == "hook" and clip) else None
         for i in range(round(T * FPS)):
             t = i / FPS
-            # escena horizontal
+            # escena horizontal (o clip de gancho, si existe historias/<slug>/ganchos/<nombre>.mp4)
             h = cairo.Context(hsurf)
-            h.save(); M.push(h, t, T, 0.05); fn(h, t, T); h.restore()
+            if rd:
+                buf = rd.stdout.read(CW * CH * 4)
+                if len(buf) == CW * CH * 4:
+                    fr = cairo.ImageSurface.create_for_data(bytearray(buf), cairo.FORMAT_ARGB32, CW, CH)
+                    P.rgb(h, (0, 0, 0)); h.paint(); h.set_source_surface(fr, (1920 - CW) / 2, 0); h.paint()
+                    P.tag(h, "clip generado con IA", (1920 - CW) / 2 + 200, 1030, 9, 0, size=28, rot=0.0)
+            else:
+                h.save(); M.push(h, t, T, 0.05); fn(h, t, T); h.restore()
             P.vignette(h, 0.30)
             hsurf.flush()
             # composicion vertical
@@ -99,6 +119,7 @@ def render_short(spec):
             P.film_grain(v, gt, 0.05)
             vsurf.flush(); ff.stdin.write(vsurf.get_data())
             gt += 1 / FPS
+        if rd: rd.kill(); rd.wait()
     ff.stdin.close(); ff.wait()
     # audio
     inp, flt = [], []
