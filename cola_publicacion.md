@@ -19,6 +19,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2b83782e-ef1c-4f11-87b5-92307b19e052 | Onoda: la orden que lo detuvo | |
 | e31fd191-01b7-4a6b-9f00-9d9f40572114 | Microondas: el mito de adentro hacia afuera | |
 | 5deeaeba-0684-49ae-988d-3ef9c0876756 | Microondas: la velocidad de la luz con chocolate | |
+| 1e20feac-1774-415d-998f-00954f75b929 | Atacama: 17 días sin saber si estaban vivos | |
+| 66cbdd7e-dcc8-4eb5-be3d-13e54ca6f09c | Atacama: la cápsula de 54 cm | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -29,3 +31,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-06 | Cómo vuela un avión (XEvXf1SIH-c), a las 09:00 por un reinicio de la sesión | Shackleton: 100 años después (MikhhQTyrd4) | Violet: el bebé del bote 16 (UVjt6Bbff1Q) |
 | 2026-12-07 | Hiroo Onoda (FJqTit_j1ok) | Violet: las hélices del Britannic (bWi-pNVJLGw) | Aire: la caja caliente (pP_FgA0RxwU) |
 | 2026-12-08 | Microondas: v6YeBbau22c (08:00) | Aire 16 grados: gNisummYl4Q (13:00) | Apolo cinta: _zQc5Eioh6w (19:00) |
+| 2026-12-09 | Los 33 de Atacama (borrador e9ae4370, se publica tras el reinicio de 08:00 UTC) | Apolo frase (02a7e66e) | Avión mito (7b3ae020) |
