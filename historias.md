@@ -35,7 +35,7 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | C2 | El aire acondicionado | Por qué afuera sale aire caliente | hecha (2026-12-03) |
 | C3 | Un avión de 400 toneladas | Cómo se sostiene en el aire | hecha (2026-12-05) |
 | C4 | El microondas | Cómo calienta la comida sin fuego | hecha (2026-12-07) |
-| C5 | Una central nuclear | Al final, todo es para hervir agua | pendiente |
+| C5 | Una central nuclear | Al final, todo es para hervir agua | hecha (2026-12-09) |
 | C6 | Internet bajo el mar | Los cables submarinos que cruzan océanos | pendiente |
 | C7 | El GPS | Relojes en el espacio que saben dónde estás | pendiente |
 | C8 | La pantalla táctil | Cómo sabe dónde está tu dedo | pendiente |
