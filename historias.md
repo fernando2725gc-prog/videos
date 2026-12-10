@@ -10,7 +10,7 @@ Estados: `pendiente`, `hecha (fecha)`. La sesión automática toma la primera `p
 | 4 | Apolo 13 (1970) | "Houston, tenemos un problema": volver a casa en un módulo para dos | hecha (2026-12-04) |
 | 5 | Hiroo Onoda | Siguió luchando 29 años en una guerra que ya había terminado (tratar con sobriedad: hubo víctimas civiles) | hecha (2026-12-06) |
 | 6 | Los mineros de Atacama (2010) | 33 mineros bajo tierra durante 69 días | hecha (2026-12-08) |
-| 7 | Los niños de la cueva de Tailandia (2018) | 12 niños y su entrenador atrapados en una cueva inundada | pendiente |
+| 7 | Los niños de la cueva de Tailandia (2018) | 12 niños y su entrenador atrapados en una cueva inundada | hecha (2026-12-10) |
 | 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |
 | 9 | Poon Lim (1942-1943) | 133 días solo en una balsa en el océano | pendiente |
 | 10 | Los Andes, vuelo 571 (1972) | 72 días en la cordillera (tratar con mucho respeto) | pendiente |

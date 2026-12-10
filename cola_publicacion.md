@@ -19,6 +19,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 66cbdd7e-dcc8-4eb5-be3d-13e54ca6f09c | Atacama: la cápsula de 54 cm | |
 | f88f3f5e-92bb-4e0a-a9e4-1dda516daa43 | Central nuclear: esas nubes no son humo | |
 | 99af1862-8894-4dd0-a5bf-3c439d525bf4 | Central nuclear: el reactor natural de Oklo | |
+| afc39ee5-bfdb-4f15-b777-68c0176c707c | Cueva de Tailandia: 9 días a oscuras | |
+| ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -31,3 +33,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-08 | Microondas: v6YeBbau22c (08:00) | Aire 16 grados: gNisummYl4Q (13:00) | Apolo cinta: _zQc5Eioh6w (19:00) |
 | 2026-12-09 | Los 33 de Atacama: UCDlDRkamKM (08:00) | Apolo frase: y1GsPilx9FA (13:00) | Avión mito: tu33ZR9-oYk (19:00) |
 | 2026-12-10 | Central nuclear: _wiw58HFL9c (08:00) | Avión Gimli: vfbQYKe5aMw (13:00) | Onoda folletos: RZ9cdUQ8bWg (19:00) |
+| 2026-12-11 | Cueva de Tailandia (borrador d9dbac61, se publica tras el reinicio de 08:00 UTC) | Onoda orden (2b83782e) | Microondas mito (e31fd191) |
