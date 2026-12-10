@@ -573,7 +573,7 @@ def s21(ctx, t, T):
 def s22(ctx, t, T):
     rgb(ctx, (0.08, 0.08, 0.10)); ctx.paint()
     spotlight(ctx, 960, 0, width=700, length=1000, alpha=0.12)
-    p = back(prog(t, 0.4, 1.0))
+    p = max(0.001, back(prog(t, 0.4, 1.0)))
     ctx.save(); ctx.translate(960, 520); ctx.scale(p, p)
     for k in range(3):
         rrect(ctx, -170 + k * 120, -150, 90, 300, 40); rgb(ctx, (0.75, 0.78, 0.82)); ctx.fill_preserve(); ctx.set_line_width(5); rgb(ctx, OUT, 0.6); ctx.stroke()
@@ -617,7 +617,7 @@ def s25(ctx, t, T):
 
 def s26(ctx, t, T):
     bg_plain(ctx, t * 3, 0, (0.20, 0.35, 0.42))
-    mask_full(ctx, 420, 520, 1.3 * back(prog(t, 0.3, 0.8)))
+    mask_full(ctx, 420, 520, max(0.001, 1.3 * back(prog(t, 0.3, 0.8))))
     tag(ctx, "máscara de cara completa", 420, 880, t, 0.6, size=36)
     diver(ctx, 1200, 470, 0.9, t, SUIT_Y, cargo=True, light=False)
     tag(ctx, "camilla flotante", 1280, 700, t, T * 0.35, size=36)
@@ -681,7 +681,7 @@ def s31(ctx, t, T):
 
 def s32(ctx, t, T):
     bg_plain(ctx, t * 3, 0, NAVY)
-    s = back(prog(t, 0.4, 1.0))
+    s = max(0.001, back(prog(t, 0.4, 1.0)))
     ctx.save(); ctx.translate(960, 520); ctx.scale(s, s); ctx.rotate(-0.03)
     rrect(ctx, -380, -240, 760, 480, 20); rgb(ctx, PAPER); ctx.fill_preserve(); ctx.set_line_width(8); rgb(ctx, OUT); ctx.stroke()
     ctx.rectangle(-380, -240, 760, 90); rgb(ctx, THAI_B); ctx.fill()
