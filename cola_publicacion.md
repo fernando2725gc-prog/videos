@@ -33,4 +33,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-08 | Microondas: v6YeBbau22c (08:00) | Aire 16 grados: gNisummYl4Q (13:00) | Apolo cinta: _zQc5Eioh6w (19:00) |
 | 2026-12-09 | Los 33 de Atacama: UCDlDRkamKM (08:00) | Apolo frase: y1GsPilx9FA (13:00) | Avión mito: tu33ZR9-oYk (19:00) |
 | 2026-12-10 | Central nuclear: _wiw58HFL9c (08:00) | Avión Gimli: vfbQYKe5aMw (13:00) | Onoda folletos: RZ9cdUQ8bWg (19:00) |
-| 2026-12-11 | Cueva de Tailandia (borrador d9dbac61, se publica tras el reinicio de 08:00 UTC) | Onoda orden (2b83782e) | Microondas mito (e31fd191) |
+| 2026-12-11 | Cueva de Tailandia: 1sYrhe4mE1o (08:00, miniatura v2) | Onoda orden (2b83782e): no se publicó, sigue en cola | Microondas mito (e31fd191): no se publicó, sigue en cola |
