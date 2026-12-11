@@ -37,6 +37,8 @@ Cada lunes: números de la semana, qué se aprende y UNA cosa que se cambia para
 - `historias.md`: primero historias con protagonista mujer o carga familiar (Ada Blackjack, Hachiko).
 - Títulos: empezar por la persona y la emoción o la cifra.
 
-**Qué medir el próximo lunes (14/12)**: vistas de la cueva (miniatura v2) frente a Atacama y Onoda (v1) en sus primeros 4 días; vistas desde la página principal de los largos; suscriptores por cada 1.000 vistas.
+- 11/12: miniatura del largo de Violet Jessop (fm0ryJyhSKQ) cambiada a la v2 ("3 DESASTRES / SOBREVIVIÓ"). Antes del cambio llevaba 13 vistas y 8 engaged en 9 días. Las v2 de Apolo 13 y Onoda están en `miniaturas/`, listas por si el usuario las aprueba.
+
+**Qué medir el próximo lunes (14/12)**: vistas de la cueva (miniatura v2) frente a Atacama y Onoda (v1) en sus primeros 4 días; vistas desde la página principal de los largos; suscriptores por cada 1.000 vistas; vistas diarias de Violet después del cambio de miniatura.
 
 **Pendiente del usuario (opcional)**: conectar la extensión de vidIQ en el navegador para leer el CTR de cada miniatura y las horas en que está conectado el público.
