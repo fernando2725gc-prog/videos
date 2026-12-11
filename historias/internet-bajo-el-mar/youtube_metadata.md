@@ -10,7 +10,35 @@ Hay unos 570 cables así, y suman cerca de 1,4 millones de kilómetros.
 En este video vemos, pieza por pieza, cómo funcionan los cables submarinos de Internet: la fibra óptica que lleva los datos como pulsos de luz, por qué la luz no se escapa del vidrio, cómo varios colores viajan por el mismo hilo, qué hay dentro del cable, los repetidores que se alimentan con miles de voltios desde la costa, los barcos cableros, el arado submarino y las estaciones de amarre. También los cables que conectan con nuestros países (MAREA a Bilbao, Curie a Valparaíso, Firmina a Las Toninas), qué los rompe de verdad (pesca y anclas, no tiburones), cómo se reparan, el apagón de Tonga en 2022, el primer cable del Atlántico de 1858 y el misterio de los cables que se cortaron uno por uno en 1929.
 
 ⏱️ Capítulos
-CAPITULOS
+0:00 ¿Por satélite? No
+0:31 El misterio de 1929
+0:47 Pieza por pieza
+0:54 Cuántos cables hay
+1:38 Fibra óptica: datos hechos de luz
+2:08 Por qué la luz no se escapa
+2:26 200.000 km por segundo
+2:40 Colores que son carriles
+2:55 Qué hay dentro del cable
+3:13 Cerca de la costa: con armadura
+3:27 Repetidores cada 50-60 km
+3:46 15.000 voltios desde tierra
+4:03 El barco cablero
+4:20 El arado submarino
+4:37 La estación de amarre
+4:56 MAREA: EE. UU. a Bilbao
+5:15 Curie: Los Ángeles a Valparaíso
+5:29 Firmina: hasta Argentina
+5:47 150-200 averías al año
+6:16 ¿Y los tiburones?
+6:38 Cómo se repara un cable
+6:55 Tonga, 2022: un país sin Internet
+7:28 1858: el primer cable del Atlántico
+7:51 1866: el Great Eastern
+8:10 El error más común
+8:31 1929: los cables que se cortaron uno por uno
+9:13 Corrientes de turbidez
+9:28 De vuelta a tu video
+9:44 Tu opinión
 
 💬 ¿Qué es lo que más extrañarías si un día se cortaran todos los cables? Cuéntamelo en los comentarios.
 

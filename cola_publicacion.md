@@ -21,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 99af1862-8894-4dd0-a5bf-3c439d525bf4 | Central nuclear: el reactor natural de Oklo | |
 | afc39ee5-bfdb-4f15-b777-68c0176c707c | Cueva de Tailandia: 9 días a oscuras | |
 | ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
+| 4b06e6d6-2a50-44e4-b36d-527959730b8c | Internet bajo el mar: ¿un tiburón sin internet? | |
+| dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -34,3 +36,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-09 | Los 33 de Atacama: UCDlDRkamKM (08:00) | Apolo frase: y1GsPilx9FA (13:00) | Avión mito: tu33ZR9-oYk (19:00) |
 | 2026-12-10 | Central nuclear: _wiw58HFL9c (08:00) | Avión Gimli: vfbQYKe5aMw (13:00) | Onoda folletos: RZ9cdUQ8bWg (19:00) |
 | 2026-12-11 | Cueva de Tailandia: 1sYrhe4mE1o (08:00, miniatura v2) | Onoda orden (2b83782e): no se publicó, sigue en cola | Microondas mito (e31fd191): no se publicó, sigue en cola |
+| 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | pendiente de confirmar con el usuario | pendiente de confirmar con el usuario |
