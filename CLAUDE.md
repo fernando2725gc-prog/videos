@@ -16,7 +16,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 - `kit/comun.py` piezas comunes: selva por capas, río, lluvia, destellos, tablero, tarjetas `card`, globos `bubble_sprite`, altímetro, calendario de días, `make_wrap`.
 - `kit/explicar.py` gráficos explicativos (formato "cómo funciona"): personaje guía `Explicador` (blanco con contorno, moods `neutral happy surprised scared think angry`), fondos planos cálidos `bg_warm`, `callout` (punto + línea guía + etiqueta), `flow` (tubería con partículas, color por tramo), `heat_waves`, `cold_flakes`, corte transversal `reveal`, despiece `exploded`, `measure` y `human_silhouette` para escala, `thermometer`, `gauge`, `step_cards`. Ejemplo: `historias/demo-refrigerador/`.
 - `kit/tico.py` mascota guía (Tico) para los Shorts.
-- `kit/miniatura.py` `big_text`, `arrow`, `glow`, `save` para miniaturas.
+- `kit/miniatura.py` miniaturas v2: `face_cut` (cara grande recortada con borde blanco; `expr` terror/llanto/shock/alivio/decidido/duda, `explicador=True` para el guía), `cutout` (cualquier objeto como recorte de papel), `bg_burst`, `tape_text` (palabra en tira roja), `big_text`, `ring`, `arrow`, `glow`, `save_v2` (guarda y crea `_movil.jpg`). Ejemplo: `historias/cueva-tailandia/miniatura.py`.
 - `historias/<slug>/` una carpeta por video: `guion.py`, `escenas.py`, `shorts.py`, `miniatura.py`, `youtube_metadata.md`.
   Ejemplos completos: `historias/juliane-koepcke/` y `historias/shackleton/` (cópialos como punto de partida).
 - `tools/` comandos. Todo lo generado va a `salida/<slug>/` (no se sube a git).
@@ -41,7 +41,14 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
    - nada de violencia gráfica: temas delicados con sobriedad.
 6. **Vista previa**: `python3 tools/preview.py <slug> 0.7` y mira `salida/<slug>/preview.jpg`. Corrige solapes, textos cortados, elementos tapados. Repite con 0.3 si hace falta.
 7. **Render**: `python3 tools/render.py <slug>`, luego `python3 tools/ensamblar.py <slug>` (crea el video y `capitulos.txt`).
-8. **Miniatura** (`historias/<slug>/miniatura.py`): cara grande con emoción, 2-4 palabras gigantes, flecha, mucho contraste. `python3 historias/<slug>/miniatura.py`. Revisa la imagen.
+8. **Miniatura** (`historias/<slug>/miniatura.py`), fórmula v2 basada en las métricas (ver `metricas.md`). Es lo que más pesa para crecer: dedícale tiempo.
+   - **Cara gigante**: `face_cut` con R 230-270 (la cabeza ocupa ~45 % del alto), emoción extrema (terror, llanto, shock) y mirando hacia el objeto o el texto. Prohibido el personaje pequeño de cuerpo entero.
+   - Si la protagonista es mujer o niña, su cara (el público es 59 % mujeres de 25-44 años).
+   - **Un objeto clave** grande en el otro lado (con `cutout` o el prop de la historia), con `ring` o `arrow` rojo.
+   - **Máximo 3-4 palabras**, que NO repitan el título: una cifra o palabra en amarillo (`big_text`) + una palabra de tensión en tira roja (`tape_text`).
+   - Fondo con luz detrás de la cara (`glow` o `bg_burst`); nada importante abajo a la derecha (ahí va la duración).
+   - Haz **dos versiones**: `miniatura.jpg` (la que se sube) y `miniatura_b.jpg` (otra emoción o texto, para "Probar y comparar" de YouTube Studio, que el usuario carga a mano).
+   - `python3 historias/<slug>/miniatura.py` y revisa `miniatura_movil.jpg`: a 168 px de ancho debe entenderse la emoción y leerse el texto.
 9. **Shorts** (`historias/<slug>/shorts.py`): 2 mini historias de 2-3 escenas seguidas con gancho propio y escena visual distinta para el gancho; < 60 s cada uno. `python3 tools/shorts.py <slug>`.
    - Etiqueta inferior: `LABEL = "cómo funciona"` en `shorts.py` para los explicativos (por defecto "historia real").
    - Gancho con clip opcional (prueba con Higgsfield, **solo plan gratuito**, hecho a mano en su web): si existe `historias/<slug>/ganchos/<nombre_del_short>.mp4`, se usa en lugar de la escena del gancho, recortado y con la marca "clip generado con IA". En `ganchos/PROMPTS.md` deja el prompt sugerido para cada Short. Reglas: nada de personas reales ni recreaciones de hechos reales que parezcan metraje auténtico (solo ambientes, objetos, naturaleza); 3-5 s, sin texto; en la descripción del Short añade "Gancho con video generado por IA". Compara la retención de los primeros 3 s contra los Shorts sin clip.
@@ -51,6 +58,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
     - 12-16 etiquetas: nombre propio, tema, "historias reales", "historia real", "supervivencia" o el género que toque.
     - Categoría Educación (27). Shorts: título corto con #shorts, descripción de 3 líneas que remite al video completo.
     - Miniatura: una sola idea, cara grande con emoción, máximo 4 palabras.
+    - Título: empieza por la persona y la emoción o la cifra ("Una niña de 17 años cayó 3.000 metros…"), no por el nombre del lugar. Título y miniatura se complementan: lo que dice uno no lo repite la otra.
 11. **Programar en YouTube** (con vidIQ; canal "Mente en sistema", `platformAccountId` `UCPYZLpeAJSx7rZg1_F7K9_A`). Sigue `cola_publicacion.md`: **1 largo + 2 Shorts al día**.
     - Subir cada archivo a la biblioteca: `vidiq_video_upload` con `localFile` (ruta absoluta, bytes exactos de `wc -c`, `video/mp4`), luego `tools/vidiq_subir.sh <ruta> <bytes> <url_firmada> video/mp4 <uploadId>`, y `vidiq_video_upload` con el `uploadId` hasta `ready`.
     - Miniatura: `vidiq_upload_image` sin imagen, `curl -X PUT --data-binary @miniatura.jpg <uploadUrl>`, y otra vez con el `transferId`.
@@ -59,9 +67,10 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
     - Comprueba con `vidiq_social_post_status`. Si YouTube rechaza por límite (`limitReached`), deja lo que falte en la cola y dilo en el resumen.
     - Nunca uses "unlisted". Si vidIQ no está disponible, sáltate este paso y dilo en el resumen.
 12. **Entregar**: envía al usuario el video, la miniatura, los 2 Shorts y los metadatos con `SendUserFile` (status `proactive`) y un aviso push si está disponible. Resume en 5 líneas qué historia es, qué quedó programado en YouTube (fecha y hora) y cualquier dato que conviene revisar.
-13. **Guardar**: marca la historia como `hecha (fecha)` en `historias.md` y haz commit y push de la carpeta de la historia (sin `salida/`).
+13. **Métricas (los lunes)**: antes de producir, revisa la semana con `vidiq_channel_analytics` (máximo 4 llamadas, 20 créditos: `top_videos`, `traffic_sources` con `creatorContentType==videoOnDemand`, `audience_demographics`, `audience_geography`). Apunta los números y la conclusión en `metricas.md` y ajusta UNA cosa de la fórmula (miniatura, título o tema) para probarla esa semana. Si el usuario tiene conectada la extensión de vidIQ, añade `vidiq_channel_analytics_extended` con `thumbnail_ctr`.
+14. **Guardar**: marca la historia como `hecha (fecha)` en `historias.md` y haz commit y push de la carpeta de la historia (sin `salida/`).
 
 ## Reglas
 - Publicación: el usuario aprobó de forma permanente programar en público 1 largo (08:00) + 2 Shorts (13:00 y 19:00) al día, hora de México, según `cola_publicacion.md`. Nada fuera de ese plan.
-- No uses créditos de vidIQ salvo que sea imprescindible (la voz, las animaciones y el render son gratuitos).
+- No uses créditos de vidIQ salvo que sea imprescindible (la voz, las animaciones y el render son gratuitos). Excepción: la revisión de métricas de los lunes (máximo 20 créditos; el plan tiene 150 al mes).
 - Formato largo 1920x1080; Shorts 1080x1920.
