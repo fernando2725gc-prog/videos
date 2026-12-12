@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 2b83782e-ef1c-4f11-87b5-92307b19e052 | Onoda: la orden que lo detuvo | |
-| e31fd191-01b7-4a6b-9f00-9d9f40572114 | Microondas: el mito de adentro hacia afuera | |
 | 5deeaeba-0684-49ae-988d-3ef9c0876756 | Microondas: la velocidad de la luz con chocolate | |
 | 1e20feac-1774-415d-998f-00954f75b929 | Atacama: 17 días sin saber si estaban vivos | |
 | 66cbdd7e-dcc8-4eb5-be3d-13e54ca6f09c | Atacama: la cápsula de 54 cm | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
 | 4b06e6d6-2a50-44e4-b36d-527959730b8c | Internet bajo el mar: ¿un tiburón sin internet? | |
 | dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
+| 1477d8da-964f-4d27-a5eb-1314c087eee0 | Ada Blackjack: sola en la isla | |
+| 0f077631-5688-456f-822a-66a0e1a549de | Ada Blackjack: su primera pregunta | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -36,4 +36,5 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-09 | Los 33 de Atacama: UCDlDRkamKM (08:00) | Apolo frase: y1GsPilx9FA (13:00) | Avión mito: tu33ZR9-oYk (19:00) |
 | 2026-12-10 | Central nuclear: _wiw58HFL9c (08:00) | Avión Gimli: vfbQYKe5aMw (13:00) | Onoda folletos: RZ9cdUQ8bWg (19:00) |
 | 2026-12-11 | Cueva de Tailandia: 1sYrhe4mE1o (08:00, miniatura v2) | Onoda orden (2b83782e): no se publicó, sigue en cola | Microondas mito (e31fd191): no se publicó, sigue en cola |
-| 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | pendiente de confirmar con el usuario | pendiente de confirmar con el usuario |
+| 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | — (no se programó) | — (no se programó) |
+| 2026-12-13 | Ada Blackjack: qbRWOVamQlA (08:00) | Onoda orden: dac3Klzr8Rs (13:00) | Microondas mito: UPBA_vSW4fI (19:00) |

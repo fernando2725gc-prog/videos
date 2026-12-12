@@ -13,7 +13,7 @@ Orden ajustado el 2026-12-11 por las métricas (`metricas.md`): el público es 5
 | 5 | Hiroo Onoda | Siguió luchando 29 años en una guerra que ya había terminado (tratar con sobriedad: hubo víctimas civiles) | hecha (2026-12-06) |
 | 6 | Los mineros de Atacama (2010) | 33 mineros bajo tierra durante 69 días | hecha (2026-12-08) |
 | 7 | Los niños de la cueva de Tailandia (2018) | 12 niños y su entrenador atrapados en una cueva inundada | hecha (2026-12-10) |
-| 13 | Ada Blackjack (1921-1923) | Sola en una isla del Ártico durante dos años | pendiente |
+| 13 | Ada Blackjack (1921-1923) | Sola en una isla del Ártico durante dos años | hecha (2026-12-12) |
 | 12 | Hachiko | El perro que esperó a su dueño casi 10 años | pendiente |
 | 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |
 | 9 | Poon Lim (1942-1943) | 133 días solo en una balsa en el océano | pendiente |
