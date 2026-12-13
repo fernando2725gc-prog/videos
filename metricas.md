@@ -73,3 +73,13 @@ Consultas: búsqueda de canales sin rostro de historias reales en español, vide
 - `CLAUDE.md`: patrones de título, objetivo de 12-15 min en historias y la miniatura v3.
 - `historias.md`: primero las historias con duración de aislamiento (Alvarenga, 438 días a la deriva desde Chiapas; Poon Lim; Hachiko; Callahan; Selkirk; Tom Neale).
 - Voz: muestras para elegir en `salida/voces/comparar_voces.mp4` (edge-tts, gratis). Sin cambio hasta que el usuario elija.
+
+## Auditoría del canal con vidIQ (2026-12-13, 10 créditos)
+
+- **Bloqueo principal**: YouTube clasifica el canal como "Lecciones bíblicas" (vecinos: estoicismo y desarrollo cristiano) por los videos subidos antes del 1/12. Los 22 suscriptores y casi todas las vistas de Shorts (1.200-1.300 por Short) vienen de ese contenido. Por eso las historias se muestran a un público que no hace clic.
+- Largos (11/11-10/12): 657 vistas, duración media 4:43 (43,7 %). Fuentes: sugeridos 61 %, inicio y suscripciones 21 %, búsqueda casi nada.
+- **En nuestro canal los explicativos rinden más que las historias**: avión 148 vistas (retención final 42 %, mejor que el 53 % de videos parecidos), aire acondicionado 97, central nuclear 18, microondas 13. Historias: 2-13 vistas, con salidas en los primeros segundos (Apolo 13: 0:03 de media, Shackleton 0:16, Onoda 0:38), aunque son muestras muy pequeñas.
+- Shackleton está subido dos veces (YGjw4jpCXqI y LdFpEottbPg).
+- Seis Shorts del 1/12 llevan el hashtag mal escrito `#datoscurisos`.
+- Ajustes para hacer en YouTube Studio: `canal_youtube.md` (descripción, palabras clave, ocultar en privado lo de Biblia y estoicismo, duplicado, hashtag, listas, tráiler).
+- vidIQ no permite cambiar la descripción del canal ni crear listas; lo hace el usuario a mano.
