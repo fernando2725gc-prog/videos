@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
 | 1477d8da-964f-4d27-a5eb-1314c087eee0 | Ada Blackjack: sola en la isla | |
 | 0f077631-5688-456f-822a-66a0e1a549de | Ada Blackjack: su primera pregunta | |
+| a373e94e-962e-4112-b38f-a3807cb19d5f | GPS: el satélite no te ve | |
+| c818931e-e32e-45f7-aa52-7fad72d2e930 | GPS: sin Einstein, 10 km al día | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
