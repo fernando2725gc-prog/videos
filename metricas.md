@@ -42,3 +42,34 @@ Cada lunes: números de la semana, qué se aprende y UNA cosa que se cambia para
 **Qué medir el próximo lunes (14/12)**: vistas de la cueva (miniatura v2) frente a Atacama y Onoda (v1) en sus primeros 4 días; vistas desde la página principal de los largos; suscriptores por cada 1.000 vistas; vistas diarias de Violet después del cambio de miniatura.
 
 **Pendiente del usuario (opcional)**: conectar la extensión de vidIQ en el navegador para leer el CTR de cada miniatura y las horas en que está conectado el público.
+
+## Benchmarking de la competencia (2026-12-13, 20 créditos de vidIQ)
+
+Consultas: búsqueda de canales sin rostro de historias reales en español, videos "outlier" de *historia real de supervivencia* y de *cómo funciona explicado* (canales de menos de 500 mil suscriptores), y canales parecidos al nuestro.
+
+**Videos de supervivencia que explotaron (vistas frente a la media de su canal)**
+| Video | Canal (suscr.) | Vistas | Veces su media | Duración |
+|---|---|---|---|---|
+| Cómo sobrevivió 8 años en una isla desierta \| Historia real de supervivencia | TELLUS (2 mil) | 630 mil | x697 | 22:52 |
+| LOS ABANDONARON en una ISLA durante 15 AÑOS: Una Historia REAL de Supervivencia | LÍMITE HUMANO (846) | 510 mil | x2009 | 17:59 |
+| Cómo sobrevivieron 6 adolescentes solos en una isla abandonada | TELLUS (2 mil) | 164 mil en 1 semana | x95 | 26:03 |
+| Cómo OLVIDARON los PIRATAS a su COMPAÑERO 3 AÑOS en una ISLA | Ruta Pirata (3,4 mil) | 136 mil | x19 | 32:44 |
+| Sobrevivir 2 Años Escondido en el Desierto (Historia Real) | Si Todo Cae (2,8 mil) | 102 mil | x18 | 21:36 |
+| ¿Cómo Funciona un Aire Acondicionado? Explicado en 8 Minutos | ¿Cómo Funciona? (2,4 mil) | 364 mil | x17 | 7:25 |
+| Cómo FUNCIONA REALMENTE el DINERO (Explicado Fácil) | Don Carlos Invierte (62 mil) | 89 mil | x14 | 25:49 |
+
+**Patrones**
+1. **Canales pequeños sí explotan**: varios tienen menos de 3 mil suscriptores. El tema y el empaque deciden, no el tamaño del canal.
+2. **Tema ganador**: aislamiento con una duración enorme (años o meses solo en una isla, desierto, mar).
+3. **Miniatura**: escena ancha y dramática del lugar con la persona pequeña; la DURACIÓN enorme ("15 AÑOS", "8 AÑOS SOLO", "15 MESES SOLOS", "2 AÑOS ESCONDIDOS"); etiqueta roja "HISTORIA REAL" arriba a la izquierda. Casi ninguna usa una cara gigante. En los explicativos gana un muñeco blanco muy parecido a nuestro Explicador, con un texto que rompe un mito ("NO CREA FRÍO") y contraste frío/caliente.
+4. **Título**: "Cómo sobrevivió [duración] en [lugar] | Historia real de supervivencia", con 1-2 palabras en mayúsculas.
+5. **Duración**: 18-33 min en historias (nosotros 9-10 min). En explicativos funcionan también 7-8 min.
+6. **Muchos usan imágenes realistas generadas con IA** (etiqueta de IA de YouTube). Nuestro papel recortado es más distintivo; no hace falta copiarlo.
+
+**Problema de posicionamiento**: vidIQ clasifica a "Mente en sistema" junto a canales de estoicismo y desarrollo personal (los 25 "canales parecidos" son de ese nicho). El nombre del canal no dice de qué va y YouTube no sabe a quién recomendarlo. Hay que reforzar el nicho en la descripción del canal, el banner, las listas de reproducción y las palabras clave (esto lo cambia el usuario en YouTube Studio).
+
+**Cambios aplicados**
+- `kit/miniatura.py`: fórmula v3 (`corner_tag` y escena ancha + duración), ejemplo en `historias/ada-blackjack/miniatura_v3.py`. En historias de aislamiento la v3 es la versión A y la cara gigante (v2) la B.
+- `CLAUDE.md`: patrones de título, objetivo de 12-15 min en historias y la miniatura v3.
+- `historias.md`: primero las historias con duración de aislamiento (Alvarenga, 438 días a la deriva desde Chiapas; Poon Lim; Hachiko; Callahan; Selkirk; Tom Neale).
+- Voz: muestras para elegir en `salida/voces/comparar_voces.mp4` (edge-tts, gratis). Sin cambio hasta que el usuario elija.

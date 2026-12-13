@@ -250,3 +250,16 @@ def movil(path_jpg):
     canvas = Image.new("RGB", (360 + 168 + 48, 202 + 32), (15, 15, 15))
     canvas.paste(big, (16, 16)); canvas.paste(small, (360 + 32, 16))
     canvas.save(path_jpg.replace(".jpg", "_movil.jpg"), quality=92)
+
+# ------------------------------------------------------------------ v3 (2026-12-13, benchmarking de la competencia)
+# Los videos de supervivencia en español que más explotaron (x100-x2000 sobre su canal) repiten:
+# escena ANCHA y dramática del lugar (isla, mar, desierto, hielo) con la persona pequeña y aislada,
+# una DURACIÓN enorme como texto ("8 AÑOS SOLO", "15 MESES SOLOS") y la etiqueta roja "HISTORIA REAL" arriba a la izquierda.
+def corner_tag(c, s="HISTORIA REAL", x=40, y=36, size=54, bg=HOT, fg=PAPER):
+    """etiqueta roja rectangular en la esquina superior izquierda"""
+    c.save(); c.select_font_face(LILITA); c.set_font_size(size); e = c.text_extents(s)
+    w, h = e.x_advance + 44, size * 1.35
+    rgb(c, (0, 0, 0), 0.35); c.rectangle(x + 6, y + 6, w, h); c.fill()
+    rgb(c, bg); c.rectangle(x, y, w, h); c.fill()
+    rgb(c, fg); c.move_to(x + 22, y + h / 2 - e.height / 2 - e.y_bearing); c.show_text(s)
+    c.restore()

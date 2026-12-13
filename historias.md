@@ -4,6 +4,8 @@ Estados: `pendiente`, `hecha (fecha)`. La sesión automática toma la primera `p
 
 Orden ajustado el 2026-12-11 por las métricas (`metricas.md`): el público es 59 % mujeres de 25-44 años y los Shorts que más funcionaron fueron los de Juliane y Violet. Van primero historias con protagonista mujer o con mucha carga emocional familiar (Ada Blackjack, Hachiko).
 
+Orden ajustado otra vez el 2026-12-13 por el benchmarking (`metricas.md`): en español explotan las historias de **aislamiento con una duración enorme** ("8 años solo en una isla", "15 meses solos"). Van primero las que tienen esa cifra (días o años a la deriva o aislado), con preferencia por las ligadas a México o Latinoamérica.
+
 | # | Historia | Gancho | Estado |
 |---|---|---|---|
 | 1 | Juliane Koepcke (1971) | Cayó 3.000 m sobre el Amazonas y sobrevivió 11 días sola | hecha (2026-12-01) |
@@ -14,9 +16,13 @@ Orden ajustado el 2026-12-11 por las métricas (`metricas.md`): el público es 5
 | 6 | Los mineros de Atacama (2010) | 33 mineros bajo tierra durante 69 días | hecha (2026-12-08) |
 | 7 | Los niños de la cueva de Tailandia (2018) | 12 niños y su entrenador atrapados en una cueva inundada | hecha (2026-12-10) |
 | 13 | Ada Blackjack (1921-1923) | Sola en una isla del Ártico durante dos años | hecha (2026-12-12) |
-| 12 | Hachiko | El perro que esperó a su dueño casi 10 años | pendiente |
-| 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |
+| 21 | José Salvador Alvarenga (2012-2014) | Salió a pescar desde la costa de Chiapas y pasó unos 438 días a la deriva hasta las islas Marshall (verificar cifras) | pendiente |
 | 9 | Poon Lim (1942-1943) | 133 días solo en una balsa en el océano | pendiente |
+| 12 | Hachiko | El perro que esperó a su dueño casi 10 años | pendiente |
+| 19 | Steven Callahan (1982) | 76 días a la deriva en el Atlántico | pendiente |
+| 22 | Alexander Selkirk (1704-1709) | Más de 4 años solo en una isla del Pacífico chileno: el Robinson Crusoe real (verificar) | pendiente |
+| 23 | Tom Neale (1952-1977) | Eligió vivir solo en un atolón del Pacífico, Suwarrow, durante años (verificar periodos) | pendiente |
+| 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |
 | 10 | Los Andes, vuelo 571 (1972) | 72 días en la cordillera (tratar con mucho respeto) | pendiente |
 | 11 | Wojtek, el oso soldado | Un oso que se alistó en el ejército polaco | pendiente |
 | 14 | Tsutomu Yamaguchi | Sobrevivió a Hiroshima y Nagasaki | pendiente |
@@ -24,7 +30,6 @@ Orden ajustado el 2026-12-11 por las métricas (`metricas.md`): el público es 5
 | 16 | La fuga de Alcatraz (1962) | Tres presos que desaparecieron en una balsa de impermeables | pendiente |
 | 17 | Harrison Okene (2013) | 60 horas en una burbuja de aire dentro de un barco hundido | pendiente |
 | 18 | Ernest Hemingway y sus dos accidentes aéreos (1954) | Leyó su propio obituario | pendiente |
-| 19 | Steven Callahan (1982) | 76 días a la deriva en el Atlántico | pendiente |
 | 20 | Henri Charrière, "Papillon" | ¿Cuánto fue real? (verificar mucho: historia muy discutida) | pendiente |
 
 ## Cómo funcionan las cosas (formato explicativo, `kit/explicar.py`)

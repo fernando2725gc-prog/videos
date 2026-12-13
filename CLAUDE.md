@@ -32,7 +32,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
    - desarrollo cronológico con detalles concretos y algún giro;
    - lección o paradoja; regreso a la escena inicial; pregunta a la audiencia que divida opiniones;
    - cierre fijo: "Si te gustó esta historia, dale like, suscríbete, y compártela con alguien que… Nos vemos en la próxima historia."
-4. **Voz** (elegida por el usuario el 2026-12-08: la de Juliane y Shackleton): `python3 tools/tts.py <slug>` (edge-tts `es-MX-JorgeNeural`, velocidad -5 %, tono -3 Hz). Es la voz **final**: **no uses Chatterbox** (`tools/tts_chatterbox.py` queda solo como alternativa si el usuario la vuelve a pedir). Los ganchos y el cierre de los Shorts salen con la misma voz desde `tools/shorts.py`. La DURACIÓN TOTAL debe pasar de **8:00** (anuncios a mitad de video). Si no llega, añade escenas con **hechos reales** (no rellenes con pausas) y vuelve a ejecutar.
+4. **Voz** (elegida por el usuario el 2026-12-08: la de Juliane y Shackleton): `python3 tools/tts.py <slug>` (edge-tts `es-MX-JorgeNeural`, velocidad -5 %, tono -3 Hz). Es la voz **final**: **no uses Chatterbox** (`tools/tts_chatterbox.py` queda solo como alternativa si el usuario la vuelve a pedir). Los ganchos y el cierre de los Shorts salen con la misma voz desde `tools/shorts.py`. La DURACIÓN TOTAL debe pasar de **8:00** (anuncios a mitad de video); objetivo **12-15 min** en las historias (los videos de supervivencia que más explotan en español duran 18-33 min), siempre con hechos reales. Si no llega, añade escenas con **hechos reales** (no rellenes con pausas) y vuelve a ejecutar.
 5. **Escenas** (`historias/<slug>/escenas.py`): una función por escena `def sNN(ctx, t, T)` dibujando en 1920x1080; al final `SCENES`, `ORDER` y `wrap = make_wrap(SCENES, ORDER)`. Reglas:
    - siempre algo en movimiento (personajes que parpadean, entradas con rebote, cámara, partículas);
    - 1 o 2 pegatinas (`sticker`) por escena con palabras clave, nunca subtítulos completos;
@@ -41,7 +41,10 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
    - nada de violencia gráfica: temas delicados con sobriedad.
 6. **Vista previa**: `python3 tools/preview.py <slug> 0.7` y mira `salida/<slug>/preview.jpg`. Corrige solapes, textos cortados, elementos tapados. Repite con 0.3 si hace falta.
 7. **Render**: `python3 tools/render.py <slug>`, luego `python3 tools/ensamblar.py <slug>` (crea el video y `capitulos.txt`).
-8. **Miniatura** (`historias/<slug>/miniatura.py`), fórmula v2 basada en las métricas (ver `metricas.md`). Es lo que más pesa para crecer: dedícale tiempo.
+8. **Miniatura** (`historias/<slug>/miniatura.py`). Es lo que más pesa para crecer: dedícale tiempo.
+   - **Fórmula v3 (desde el 2026-12-13, benchmarking en `metricas.md`) = versión A en historias de aislamiento o supervivencia**: escena ANCHA y dramática del lugar (isla, mar, hielo, desierto, cueva) con la persona pequeña y sola, luz detrás; la **duración** como texto enorme en amarillo ("438 DÍAS", "2 AÑOS") + 1-2 palabras en blanco ("A LA DERIVA", "SOLA"); `corner_tag(c)` con "HISTORIA REAL" arriba a la izquierda. Ejemplo: `historias/ada-blackjack/miniatura_v3.py`. La v2 (cara gigante, abajo) pasa a ser la versión B para "Probar y comparar".
+   - **Cómo funciona**: texto que rompe un mito en amarillo ("NO CREA FRÍO") + el `Explicador` con cara de sorpresa + contraste de colores (frío/caliente) y flecha roja del flujo.
+   - Fórmula v2 (versión B, o A en historias sin una duración que contar):
    - **Cara gigante**: `face_cut` con R 230-270 (la cabeza ocupa ~45 % del alto), emoción extrema (terror, llanto, shock) y mirando hacia el objeto o el texto. Prohibido el personaje pequeño de cuerpo entero.
    - Si la protagonista es mujer o niña, su cara (el público es 59 % mujeres de 25-44 años).
    - **Un objeto clave** grande en el otro lado (con `cutout` o el prop de la historia), con `ring` o `arrow` rojo.
@@ -59,6 +62,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
     - Categoría Educación (27). Shorts: título corto con #shorts, descripción de 3 líneas que remite al video completo.
     - Miniatura: una sola idea, cara grande con emoción, máximo 4 palabras.
     - Título: empieza por la persona y la emoción o la cifra ("Una niña de 17 años cayó 3.000 metros…"), no por el nombre del lugar. Título y miniatura se complementan: lo que dice uno no lo repite la otra.
+    - Patrones que más explotan en español (benchmarking 2026-12-13): "Cómo sobrevivió 8 años en una isla desierta | Historia real de supervivencia", "LOS ABANDONARON en una ISLA durante 15 AÑOS: Una Historia REAL…", "¿Cómo funciona un aire acondicionado? Explicado en 8 minutos". Usa "Cómo sobrevivió…" + duración + lugar, 1-2 palabras clave en MAYÚSCULAS y termina en "| Historia real de supervivencia" cuando aplique. En los explicativos: "¿Cómo funciona X? Explicado en N minutos" o "Cómo FUNCIONA REALMENTE X".
 11. **Programar en YouTube** (con vidIQ; canal "Mente en sistema", `platformAccountId` `UCPYZLpeAJSx7rZg1_F7K9_A`). Sigue `cola_publicacion.md`: **1 largo + 2 Shorts al día**.
     - Subir cada archivo a la biblioteca: `vidiq_video_upload` con `localFile` (ruta absoluta, bytes exactos de `wc -c`, `video/mp4`), luego `tools/vidiq_subir.sh <ruta> <bytes> <url_firmada> video/mp4 <uploadId>`, y `vidiq_video_upload` con el `uploadId` hasta `ready`.
     - Miniatura: `vidiq_upload_image` sin imagen, `curl -X PUT --data-binary @miniatura.jpg <uploadUrl>`, y otra vez con el `transferId`.
