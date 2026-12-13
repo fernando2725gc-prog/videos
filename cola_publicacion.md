@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 5deeaeba-0684-49ae-988d-3ef9c0876756 | Microondas: la velocidad de la luz con chocolate | |
-| 1e20feac-1774-415d-998f-00954f75b929 | Atacama: 17 días sin saber si estaban vivos | |
 | 66cbdd7e-dcc8-4eb5-be3d-13e54ca6f09c | Atacama: la cápsula de 54 cm | |
 | f88f3f5e-92bb-4e0a-a9e4-1dda516daa43 | Central nuclear: esas nubes no son humo | |
 | 99af1862-8894-4dd0-a5bf-3c439d525bf4 | Central nuclear: el reactor natural de Oklo | |
@@ -40,3 +38,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-11 | Cueva de Tailandia: 1sYrhe4mE1o (08:00, miniatura v2) | Onoda orden (2b83782e): no se publicó, sigue en cola | Microondas mito (e31fd191): no se publicó, sigue en cola |
 | 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | — (no se programó) | — (no se programó) |
 | 2026-12-13 | Ada Blackjack: qbRWOVamQlA (08:00) | Onoda orden: dac3Klzr8Rs (13:00) | Microondas mito: UPBA_vSW4fI (19:00) |
+| 2026-12-14 | GPS: inOOIFAAJzA (08:00) | Microondas chocolate: Pth8m4Uh_-I (13:00) | Atacama 17 días: i4CpdW0htAc (19:00) |
