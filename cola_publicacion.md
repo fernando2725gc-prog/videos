@@ -39,4 +39,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | — (no se programó) | — (no se programó) |
 | 2026-12-13 | Ada Blackjack: qbRWOVamQlA (08:00) | Onoda orden: dac3Klzr8Rs (13:00) | Microondas mito: UPBA_vSW4fI (19:00) |
 | 2026-12-14 | GPS: inOOIFAAJzA (08:00) | Microondas chocolate: Pth8m4Uh_-I (13:00) | Atacama 17 días: i4CpdW0htAc (19:00) |
-| 2026-12-15 | Alvarenga: PENDIENTE (08:00) | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |
+| 2026-12-15 | Alvarenga: vD9SEO-E_Ys (08:00, miniatura v3 + título "Cómo sobrevivió…") | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |
