@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 66cbdd7e-dcc8-4eb5-be3d-13e54ca6f09c | Atacama: la cápsula de 54 cm | |
-| f88f3f5e-92bb-4e0a-a9e4-1dda516daa43 | Central nuclear: esas nubes no son humo | |
 | 99af1862-8894-4dd0-a5bf-3c439d525bf4 | Central nuclear: el reactor natural de Oklo | |
 | afc39ee5-bfdb-4f15-b777-68c0176c707c | Cueva de Tailandia: 9 días a oscuras | |
 | ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 0f077631-5688-456f-822a-66a0e1a549de | Ada Blackjack: su primera pregunta | |
 | a373e94e-962e-4112-b38f-a3807cb19d5f | GPS: el satélite no te ve | |
 | c818931e-e32e-45f7-aa52-7fad72d2e930 | GPS: sin Einstein, 10 km al día | |
+| d7001ad7-216a-4bab-9297-e2ee1fb231f7 | Alvarenga: 14 meses en el mar… ¿y el agua? | |
+| 2dcb2ef6-2c8f-43e6-b383-72c75f68e57d | Alvarenga: 14 meses perdido… y vio palmeras | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -39,3 +39,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-12 | Internet bajo el mar: x9EKky1axjQ (08:00) | — (no se programó) | — (no se programó) |
 | 2026-12-13 | Ada Blackjack: qbRWOVamQlA (08:00) | Onoda orden: dac3Klzr8Rs (13:00) | Microondas mito: UPBA_vSW4fI (19:00) |
 | 2026-12-14 | GPS: inOOIFAAJzA (08:00) | Microondas chocolate: Pth8m4Uh_-I (13:00) | Atacama 17 días: i4CpdW0htAc (19:00) |
+| 2026-12-15 | Alvarenga: PENDIENTE (08:00) | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |

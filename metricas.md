@@ -83,3 +83,34 @@ Consultas: búsqueda de canales sin rostro de historias reales en español, vide
 - Seis Shorts del 1/12 llevan el hashtag mal escrito `#datoscurisos`.
 - Ajustes para hacer en YouTube Studio: `canal_youtube.md` (descripción, palabras clave, ocultar en privado lo de Biblia y estoicismo, duplicado, hashtag, listas, tráiler).
 - vidIQ no permite cambiar la descripción del canal ni crear listas; lo hace el usuario a mano.
+
+## Revisión semanal (lunes 2026-12-14, semana 7-13/12, 20 créditos)
+
+**Top de la semana (vistas / vistas con interacción)**
+| Video | Tipo | Vistas | Engaged | Media |
+|---|---|---|---|---|
+| Violet: las hélices del Britannic (bWi-pNVJLGw) | Short | 1.091 | 478 | 0:18 |
+| Aire a 16 grados (gNisummYl4Q) | Short | 1.008 | 444 | 0:24 |
+| Avión: Gimli (vfbQYKe5aMw) | Short | 959 | 496 | 0:27 |
+| Avión: el mito (tu33ZR9-oYk) | Short | 954 | 457 | 0:24 |
+| Apolo: la cinta (_zQc5Eioh6w) | Short | 598 | 195 | 0:20 |
+| Apolo: la frase (y1GsPilx9FA) | Short | 591 | 240 | 0:18 |
+| Onoda: los folletos (RZ9cdUQ8bWg) | Short | 549 | 200 | 0:23 |
+| Aire acondicionado (Jpapbb5asYU) | largo | 56 | 18 | 3:27 |
+| Cómo vuela un avión (XEvXf1SIH-c) | largo | 50 | 17 | 5:55 |
+| Shackleton (YGjw4jpCXqI) | largo | 33 | 18 | 1:26 |
+| Microondas (v6YeBbau22c) | largo | 15 | 7 | 5:11 |
+| Atacama (UCDlDRkamKM) / Central nuclear (_wiw58HFL9c) | largo | 7 / 7 | 4 / 5 | 2:27 / 2:39 |
+| Onoda (FJqTit_j1ok) | largo | 4 | 3 | 6:06 |
+La cueva de Tailandia (miniatura v2, 11/12), Internet bajo el mar (12/12) y Ada Blackjack (13/12) no entran en el top 25 (menos de 2 vistas cada uno en sus primeros días).
+
+**Tráfico de los largos (180 vistas)**: suscripciones 113 (retención 28 %), videos sugeridos 47 (retención 51 %, 4:35 de media), canal 10, búsqueda 3, **página principal 0**.
+
+**Público**: hombres 61 %, mujeres 39 % (antes 59 % mujeres: el público de los Shorts de ciencia es más masculino). 25-34 años 40 %, 35-44 años 26 %. Países: México 1.479, EE. UU. 974, Argentina 566, Colombia 390, España 364, Perú 333.
+
+**Conclusiones**
+1. Los Shorts funcionan (unos 550-1.100 vistas cada uno) y los explicativos (aire, avión) rinden igual que las historias más emotivas.
+2. Los largos casi no se distribuyen: el 63 % de sus vistas vienen de suscriptores (el público antiguo de Biblia y estoicismo, que abandona pronto) y la página principal sigue en 0. Cuando YouTube los sugiere, retienen bien (51 %).
+3. La miniatura v2 (cara gigante) no cambió nada en la cueva: el problema es de distribución y de nicho del canal, no solo de miniatura.
+
+**Cambio de esta semana (uno)**: miniatura v3 (escena ancha + duración enorme + "HISTORIA REAL") y título "Cómo sobrevivió [duración]… | Historia real de supervivencia" en Alvarenga (15/12). Medir el próximo lunes: vistas e impresiones de Alvarenga en 4 días frente a la cueva, Ada y Atacama. Lo que más ayudaría (lo hace el usuario en Studio): `canal_youtube.md`, sobre todo dejar en privado los videos de Biblia y estoicismo, y enlazar cada Short a su video largo ("Video relacionado").
