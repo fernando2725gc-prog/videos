@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 99af1862-8894-4dd0-a5bf-3c439d525bf4 | Central nuclear: el reactor natural de Oklo | |
-| afc39ee5-bfdb-4f15-b777-68c0176c707c | Cueva de Tailandia: 9 días a oscuras | |
 | ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
 | 4b06e6d6-2a50-44e4-b36d-527959730b8c | Internet bajo el mar: ¿un tiburón sin internet? | |
 | dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | c818931e-e32e-45f7-aa52-7fad72d2e930 | GPS: sin Einstein, 10 km al día | |
 | d7001ad7-216a-4bab-9297-e2ee1fb231f7 | Alvarenga: 14 meses en el mar… ¿y el agua? | |
 | 2dcb2ef6-2c8f-43e6-b383-72c75f68e57d | Alvarenga: 14 meses perdido… y vio palmeras | |
+| 1de090ca-be6b-4b01-ad79-1cdcdfa23c8d | Pantalla táctil: con una salchicha sí | |
+| 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -40,3 +40,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-13 | Ada Blackjack: qbRWOVamQlA (08:00) | Onoda orden: dac3Klzr8Rs (13:00) | Microondas mito: UPBA_vSW4fI (19:00) |
 | 2026-12-14 | GPS: inOOIFAAJzA (08:00) | Microondas chocolate: Pth8m4Uh_-I (13:00) | Atacama 17 días: i4CpdW0htAc (19:00) |
 | 2026-12-15 | Alvarenga: vD9SEO-E_Ys (08:00, miniatura v3 + título "Cómo sobrevivió…") | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |
+| 2026-12-16 | Pantalla táctil: PENDIENTE (08:00) | Central nuclear Oklo: ePbU1BigXDQ (13:00) | Cueva 9 días: eNpzrvD9VBk (19:00) |

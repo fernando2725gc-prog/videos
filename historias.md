@@ -45,7 +45,7 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | C5 | Una central nuclear | Al final, todo es para hervir agua | hecha (2026-12-09) |
 | C6 | Internet bajo el mar | Los cables submarinos que cruzan océanos | hecha (2026-12-11) |
 | C7 | El GPS | Relojes en el espacio que saben dónde estás | hecha (2026-12-13) |
-| C8 | La pantalla táctil | Cómo sabe dónde está tu dedo | pendiente |
+| C8 | La pantalla táctil | Cómo sabe dónde está tu dedo | hecha (2026-12-15) |
 | C9 | El motor de un auto | Miles de explosiones por minuto | pendiente |
 | C10 | Las vacunas | Cómo entrenan a tu cuerpo | pendiente |
 | C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | pendiente |
