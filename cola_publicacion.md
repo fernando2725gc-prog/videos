@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| ab772a54-6bd8-434a-8021-1e7a6496609e | Cueva de Tailandia: el plan que parecía una locura | |
-| 4b06e6d6-2a50-44e4-b36d-527959730b8c | Internet bajo el mar: ¿un tiburón sin internet? | |
 | dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
 | 1477d8da-964f-4d27-a5eb-1314c087eee0 | Ada Blackjack: sola en la isla | |
 | 0f077631-5688-456f-822a-66a0e1a549de | Ada Blackjack: su primera pregunta | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2dcb2ef6-2c8f-43e6-b383-72c75f68e57d | Alvarenga: 14 meses perdido… y vio palmeras | |
 | 1de090ca-be6b-4b01-ad79-1cdcdfa23c8d | Pantalla táctil: con una salchicha sí | |
 | 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
+| 7493ad81-369f-49a1-a25e-fd33bdbfe3c6 | Poon Lim: solo en una balsa… y pescó un tiburón | |
+| e265d253-6469-49f9-ae1f-7a4578f268be | Poon Lim: un barco lo vio… y siguió de largo | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -41,3 +41,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-14 | GPS: inOOIFAAJzA (08:00) | Microondas chocolate: Pth8m4Uh_-I (13:00) | Atacama 17 días: i4CpdW0htAc (19:00) |
 | 2026-12-15 | Alvarenga: vD9SEO-E_Ys (08:00, miniatura v3 + título "Cómo sobrevivió…") | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |
 | 2026-12-16 | Pantalla táctil: 3GK3EPchs4s (08:00) | Central nuclear Oklo: ePbU1BigXDQ (13:00) | Cueva 9 días: eNpzrvD9VBk (19:00) |
+| 2026-12-17 | Poon Lim: mX0fEBQec6s (08:00, miniatura v3 + título "Cómo sobrevivió…") | Cueva plan: JVyO6Qd7dO0 (13:00) | Internet tiburón: Mt7aGqkA79M (19:00) |
