@@ -37,14 +37,14 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | Cueva: 9 días (eNpzrvD9VBk) | Cueva de Tailandia (1sYrhe4mE1o) |
 | Cueva: el plan (JVyO6Qd7dO0) | Cueva de Tailandia (1sYrhe4mE1o) |
 | Internet: el tiburón (Mt7aGqkA79M) | Internet bajo el mar (x9EKky1axjQ) |
+| Internet: los cables de 1929 (v5uSvHGUZ2A) | Internet bajo el mar (x9EKky1axjQ) |
+| Ada: sola en la isla (UnkabUUOoKM) | Ada Blackjack (qbRWOVamQlA) |
 
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
 | Short | Video relacionado (ID) |
 |---|---|
-| Internet bajo el mar: los cables de 1929 | Internet bajo el mar (x9EKky1axjQ) |
-| Ada Blackjack: sola en la isla | Ada Blackjack (qbRWOVamQlA) |
 | Ada Blackjack: su primera pregunta | Ada Blackjack (qbRWOVamQlA) |
 | GPS: el satélite no te ve | GPS (inOOIFAAJzA) |
 | GPS: sin Einstein, 10 km al día | GPS (inOOIFAAJzA) |
@@ -54,11 +54,13 @@ Cuando salgan, enlazarlos así:
 | Pantalla táctil: apretar no sirve | Pantalla táctil (3GK3EPchs4s) |
 | Poon Lim: pescó un tiburón | Poon Lim (mX0fEBQec6s) |
 | Poon Lim: un barco lo vio | Poon Lim (mX0fEBQec6s) |
+| Motor: gasolina premium | Motor de un auto (r1x57MC-ecY) |
+| Motor: no son explosiones | Motor de un auto (r1x57MC-ecY) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
    Atacama, Cueva, Ada, Alvarenga, Poon Lim) y "Cómo funcionan las cosas" (aire, avión, microondas, central
-   nuclear, internet, GPS, pantalla táctil). Ponlas como secciones en la página principal del canal.
+   nuclear, internet, GPS, pantalla táctil, motor). Ponlas como secciones en la página principal del canal.
 2. **Pantallas finales** en cada video largo (últimos 20 s): "Video más adecuado para el espectador" + botón de suscribirse.
 3. **Configuración predeterminada de subida** (Configuración → Subida predeterminada): categoría Educación,
    idioma español, "No es contenido para niños", permitir insertar, y las etiquetas base

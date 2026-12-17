@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| dc244eb4-73d3-4139-926f-9c0c467e1806 | Internet bajo el mar: los cables de 1929 | |
-| 1477d8da-964f-4d27-a5eb-1314c087eee0 | Ada Blackjack: sola en la isla | |
 | 0f077631-5688-456f-822a-66a0e1a549de | Ada Blackjack: su primera pregunta | |
 | a373e94e-962e-4112-b38f-a3807cb19d5f | GPS: el satélite no te ve | |
 | c818931e-e32e-45f7-aa52-7fad72d2e930 | GPS: sin Einstein, 10 km al día | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
 | 7493ad81-369f-49a1-a25e-fd33bdbfe3c6 | Poon Lim: solo en una balsa… y pescó un tiburón | |
 | e265d253-6469-49f9-ae1f-7a4578f268be | Poon Lim: un barco lo vio… y siguió de largo | |
+| 631dff96-a039-4abf-867d-1948360d47b2 | Motor: gasolina premium | |
+| 2a5fcb6b-e5e2-46a7-883b-e59e5e50feae | Motor: no son explosiones | |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -42,3 +42,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-15 | Alvarenga: vD9SEO-E_Ys (08:00, miniatura v3 + título "Cómo sobrevivió…") | Atacama cápsula: IffO-aEQMcc (13:00) | Central nuclear nubes: fKkpwxMu0Z8 (19:00) |
 | 2026-12-16 | Pantalla táctil: 3GK3EPchs4s (08:00) | Central nuclear Oklo: ePbU1BigXDQ (13:00) | Cueva 9 días: eNpzrvD9VBk (19:00) |
 | 2026-12-17 | Poon Lim: mX0fEBQec6s (08:00, miniatura v3 + título "Cómo sobrevivió…") | Cueva plan: JVyO6Qd7dO0 (13:00) | Internet tiburón: Mt7aGqkA79M (19:00) |
+| 2026-12-18 | Motor de un auto: r1x57MC-ecY (08:00) | Internet cables 1929: v5uSvHGUZ2A (13:00) | Ada sola: UnkabUUOoKM (19:00) |
