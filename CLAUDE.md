@@ -13,6 +13,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 - `kit/papel.py` motor (sprites con grano y sombra, fondos, focos, etiquetas `tag`, pegatinas `sticker`, sellos `stamp`, franjas, render).
 - `kit/props.py` objetos (computadora, puertas, calendario, corcho, notas, lupa, avión, nubes, rayo, árboles, asientos, cabaña, personas…).
 - `kit/chars.py` personajes articulados (`Char`): expresiones `neutral happy sad hurt scared surprised shout determined eyes_closed swollen`, brazos `arm_l/arm_r` en grados, `walk`, `look`, `tilt`; opciones `hair style beard hat cap scarf glasses skirt`.
+- Acabado v2 (desde 2026-12-17): `make_wrap` aplica `finish()` de `kit/papel.py` (luz cálida, textura de papel, viñeta suave, color con más saturación y negros azul tinta). `make_wrap(..., look="v1")` vuelve al estilo antiguo.
 - `kit/comun.py` piezas comunes: selva por capas, río, lluvia, destellos, tablero, tarjetas `card`, globos `bubble_sprite`, altímetro, calendario de días, `make_wrap`.
 - `kit/explicar.py` gráficos explicativos (formato "cómo funciona"): personaje guía `Explicador` (blanco con contorno, moods `neutral happy surprised scared think angry`), fondos planos cálidos `bg_warm`, `callout` (punto + línea guía + etiqueta), `flow` (tubería con partículas, color por tramo), `heat_waves`, `cold_flakes`, corte transversal `reveal`, despiece `exploded`, `measure` y `human_silhouette` para escala, `thermometer`, `gauge`, `step_cards`. Ejemplo: `historias/demo-refrigerador/`.
 - `kit/tico.py` mascota guía (Tico) para los Shorts.

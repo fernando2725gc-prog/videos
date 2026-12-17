@@ -154,6 +154,57 @@ def vignette(ctx, a=0.45):
     v = cairo.RadialGradient(W / 2, H / 2, min(W, H) * 0.35, W / 2, H / 2, max(W, H) * 0.75)
     v.add_color_stop_rgba(0, 0, 0, 0, 0); v.add_color_stop_rgba(1, 0, 0, 0, a); ctx.set_source(v); ctx.paint()
 
+# ---------- acabado v2 (desde el 2026-12-17): luz cálida + textura de papel + viñeta suave ----------
+_PAPER_TEX = {}
+def _paper_texture(w, h):
+    """textura de papel estática: manchas suaves + fibras finas, gris medio (para OVERLAY)"""
+    key = (w, h)
+    if key not in _PAPER_TEX:
+        rng = np.random.default_rng(7)
+        low = gaussian_filter(rng.normal(0, 1, (h // 4, w // 4)), 18)
+        low = np.kron(low / (np.abs(low).max() + 1e-6), np.ones((4, 4)))[:h, :w] * 10
+        fib = gaussian_filter(rng.normal(0, 1, (h, w)), (0.6, 3.0)) * 9
+        g = np.clip(128 + low + fib, 0, 255).astype(np.uint8)
+        a = np.zeros((h, w, 4), np.uint8); a[..., 0] = a[..., 1] = a[..., 2] = g; a[..., 3] = 255
+        _PAPER_TEX[key] = np_to_surf(a)
+    return _PAPER_TEX[key]
+
+def finish(ctx, t, light=(0.40, 0.20), vig=0.22, paper=0.45):
+    """capa final de cada cuadro: luz cálida arriba y sombra fría abajo (soft light),
+    textura de papel y una viñeta más suave que la antigua (0.40), para un look más limpio y cálido"""
+    g = cairo.LinearGradient(0, 0, 0, H)
+    g.add_color_stop_rgba(0, 1.0, 0.86, 0.62, light[0]); g.add_color_stop_rgba(0.55, 0.5, 0.5, 0.5, 0.0)
+    g.add_color_stop_rgba(1, 0.20, 0.26, 0.48, light[1])
+    ctx.save(); ctx.set_operator(cairo.OPERATOR_SOFT_LIGHT); ctx.set_source(g); ctx.paint(); ctx.restore()
+    if paper > 0:
+        ctx.save(); ctx.set_operator(cairo.OPERATOR_OVERLAY); ctx.set_source_surface(_paper_texture(W, H), 0, 0); ctx.paint_with_alpha(paper); ctx.restore()
+    v = cairo.RadialGradient(W / 2, H * 0.45, min(W, H) * 0.45, W / 2, H * 0.45, max(W, H) * 0.80)
+    v.add_color_stop_rgba(0, 0.10, 0.06, 0.12, 0); v.add_color_stop_rgba(1, 0.10, 0.06, 0.12, vig); ctx.set_source(v); ctx.paint()
+    grade(ctx)
+
+# curva de color: negros levantados hacia azul tinta (no negro puro), contraste suave en S y +18 % de saturacion
+_LUT = None
+def _grade_lut():
+    global _LUT
+    if _LUT is None:
+        x = np.arange(256) / 255.0
+        s = x + 0.10 * np.sin(2 * np.pi * x) * (x * (1 - x)) * 4 * 0.6      # S suave
+        base = {0: 0.065, 1: 0.050, 2: 0.042}                                 # B, G, R (BGRA): sombras azul tinta
+        _LUT = [np.clip(255 * (base[k] + (1 - base[k]) * s), 0, 255).astype(np.uint8) for k in range(3)]
+    return _LUT
+
+def grade(ctx, sat=1.18):
+    surf = ctx.get_target(); surf.flush()
+    if surf.get_width() != W or surf.get_height() != H: return
+    a = np.ndarray((H, W, 4), np.uint8, surf.get_data())
+    rgb = a[..., :3].astype(np.float32)
+    lum = rgb @ np.array([0.114, 0.587, 0.299], np.float32)
+    rgb = lum[..., None] + (rgb - lum[..., None]) * sat
+    rgb = np.clip(rgb, 0, 255).astype(np.uint8)
+    lut = _grade_lut()
+    for k in range(3): a[..., k] = lut[k][rgb[..., k]]
+    surf.mark_dirty()
+
 # ---------- texto ----------
 def text_extent(ctx, s, size, font):
     ctx.select_font_face(font); ctx.set_font_size(size); return ctx.text_extents(s)

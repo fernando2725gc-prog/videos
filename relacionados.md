@@ -1,0 +1,68 @@
+# Shorts → video relacionado (para ganar alcance)
+
+YouTube deja poner en cada Short un **"Video relacionado"**: aparece como un botón encima del título del Short
+y lleva al video largo. Es la forma más directa de pasar a la gente de los Shorts (que sí se recomiendan) a los
+videos largos (que casi no reciben tráfico de "Explorar"). Solo se configura en YouTube Studio (la API no lo permite).
+
+**Cómo se pone (1 minuto por Short):** YouTube Studio → Contenido → pestaña **Shorts** → lápiz del Short →
+sección **"Video relacionado"** → buscar el título del video largo → Guardar.
+Los Shorts programados también se pueden editar antes de que salgan.
+
+## Shorts ya publicados o programados
+
+| Short (ID) | Video relacionado (ID) |
+|---|---|
+| Juliane: cayó 3.000 m (5NLRpKpiOVI) | Juliane Koepcke (buscar por título: no está anotado) |
+| Juliane: la frase (gWQnIgF_VQc) | Juliane Koepcke |
+| Juliane: 11 días (b5DcqjlcPBc) | Juliane Koepcke |
+| Shackleton: hielo (hUQJkBNV26Q) | Shackleton (YGjw4jpCXqI) |
+| Shackleton: 1.300 km bote (0U7rd-yHn_8) | Shackleton (YGjw4jpCXqI) |
+| Shackleton: 100 años después (MikhhQTyrd4) | Shackleton (YGjw4jpCXqI) |
+| Violet: el bebé del bote 16 (UVjt6Bbff1Q) | Violet Jessop (fm0ryJyhSKQ) |
+| Violet: las hélices del Britannic (bWi-pNVJLGw) | Violet Jessop (fm0ryJyhSKQ) |
+| Aire: la caja caliente (pP_FgA0RxwU) | Aire acondicionado (Jpapbb5asYU) |
+| Aire 16 grados (gNisummYl4Q) | Aire acondicionado (Jpapbb5asYU) |
+| Apolo: la cinta (_zQc5Eioh6w) | Apolo 13 (i7Y-oUOy2lQ) |
+| Apolo: la frase (y1GsPilx9FA) | Apolo 13 (i7Y-oUOy2lQ) |
+| Avión: el mito (tu33ZR9-oYk) | Cómo vuela un avión (XEvXf1SIH-c) |
+| Avión: Gimli (vfbQYKe5aMw) | Cómo vuela un avión (XEvXf1SIH-c) |
+| Onoda: los folletos (RZ9cdUQ8bWg) | Hiroo Onoda (FJqTit_j1ok) |
+| Onoda: la orden (dac3Klzr8Rs) | Hiroo Onoda (FJqTit_j1ok) |
+| Microondas: el mito (UPBA_vSW4fI) | Microondas (v6YeBbau22c) |
+| Microondas: chocolate (Pth8m4Uh_-I) | Microondas (v6YeBbau22c) |
+| Atacama: 17 días (i4CpdW0htAc) | Los 33 de Atacama (UCDlDRkamKM) |
+| Atacama: la cápsula (IffO-aEQMcc) | Los 33 de Atacama (UCDlDRkamKM) |
+| Central nuclear: nubes (fKkpwxMu0Z8) | Central nuclear (_wiw58HFL9c) |
+| Central nuclear: Oklo (ePbU1BigXDQ) | Central nuclear (_wiw58HFL9c) |
+| Cueva: 9 días (eNpzrvD9VBk) | Cueva de Tailandia (1sYrhe4mE1o) |
+| Cueva: el plan (JVyO6Qd7dO0) | Cueva de Tailandia (1sYrhe4mE1o) |
+| Internet: el tiburón (Mt7aGqkA79M) | Internet bajo el mar (x9EKky1axjQ) |
+
+## Shorts en cola (aún sin ID de YouTube)
+Cuando salgan, enlazarlos así:
+
+| Short | Video relacionado (ID) |
+|---|---|
+| Internet bajo el mar: los cables de 1929 | Internet bajo el mar (x9EKky1axjQ) |
+| Ada Blackjack: sola en la isla | Ada Blackjack (qbRWOVamQlA) |
+| Ada Blackjack: su primera pregunta | Ada Blackjack (qbRWOVamQlA) |
+| GPS: el satélite no te ve | GPS (inOOIFAAJzA) |
+| GPS: sin Einstein, 10 km al día | GPS (inOOIFAAJzA) |
+| Alvarenga: ¿y el agua? | Alvarenga (vD9SEO-E_Ys) |
+| Alvarenga: vio palmeras | Alvarenga (vD9SEO-E_Ys) |
+| Pantalla táctil: con una salchicha sí | Pantalla táctil (3GK3EPchs4s) |
+| Pantalla táctil: apretar no sirve | Pantalla táctil (3GK3EPchs4s) |
+| Poon Lim: pescó un tiburón | Poon Lim (mX0fEBQec6s) |
+| Poon Lim: un barco lo vio | Poon Lim (mX0fEBQec6s) |
+
+## Otros ajustes de alcance que solo se hacen en YouTube Studio
+1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
+   Atacama, Cueva, Ada, Alvarenga, Poon Lim) y "Cómo funcionan las cosas" (aire, avión, microondas, central
+   nuclear, internet, GPS, pantalla táctil). Ponlas como secciones en la página principal del canal.
+2. **Pantallas finales** en cada video largo (últimos 20 s): "Video más adecuado para el espectador" + botón de suscribirse.
+3. **Configuración predeterminada de subida** (Configuración → Subida predeterminada): categoría Educación,
+   idioma español, "No es contenido para niños", permitir insertar, y las etiquetas base
+   (historias reales, historia real, supervivencia, cómo funciona).
+4. **Configuración → Canal → Información básica**: país México e idioma español (ayuda a que te recomienden en Latinoamérica).
+5. **Remezclas de Shorts permitidas** (Configuración → Permisos/Remezclas): más alcance gratis.
+6. **Tarjetas** a mitad de cada video largo hacia otro video del mismo tipo.

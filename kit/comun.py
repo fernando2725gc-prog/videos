@@ -214,13 +214,15 @@ def seated(ctx, ch, x, y, s, t, expr="neutral", look=(0, 0), rot=0.0, glasses=No
     ctx.restore()
 
 
-def make_wrap(SCENES, ORDER, zoom=0.05):
-    """envuelve cada escena: acercamiento lento de camara, vineta y transicion de franjas"""
+def make_wrap(SCENES, ORDER, zoom=0.05, look="v2"):
+    """envuelve cada escena: acercamiento lento de camara, acabado (luz, papel, vineta) y transicion de franjas.
+    look="v2" (por defecto desde el 2026-12-17) usa finish(); look="v1" deja la vineta oscura antigua."""
     def wrap(sid):
         fn = SCENES[sid]; i = ORDER.index(sid)
         def f(ctx, t, T):
             ctx.save(); push(ctx, t, T, zoom); fn(ctx, t, T); ctx.restore()
-            vignette(ctx, 0.40)
+            if look == "v1": vignette(ctx, 0.40)
+            else: finish(ctx, t)
             stripe_wipe(ctx, t, T, d=0.5, enter=i > 0, leave=i < len(ORDER) - 1)
         return f
     return wrap
