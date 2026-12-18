@@ -59,8 +59,16 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
 10. **Metadatos optimizados para crecer** (`historias/<slug>/youtube_metadata.md`):
     - Título de 60-90 caracteres: la emoción o cifra más fuerte al principio ("Cayó 3.000 metros…"), la palabra clave principal y, al final, "| Historia real".
     - Descripción: las 2 primeras líneas repiten el gancho (se ven sin abrir la descripción); luego resumen con palabras clave naturales, capítulos de `capitulos.txt` (empezando en 0:00), una pregunta para comentarios, "🔔 Suscríbete", fuentes y "Narración con voz sintética (IA)". Solo 3 hashtags al final.
-    - 12-16 etiquetas: nombre propio, tema, "historias reales", "historia real", "supervivencia" o el género que toque.
-    - Categoría Educación (27). Shorts: título corto con #shorts, descripción de 3 líneas que remite al video completo.
+    - Etiquetas (fórmula v2, desde el 2026-12-18): 16-22 etiquetas, máximo 500 caracteres en total, en este orden:
+      1) la palabra clave exacta y sus variantes de escritura (con y sin tilde, errores comunes: "Hachikō", "Hachiko", "hachico");
+      2) 5-7 frases tal como la gente las busca: "historia de X", "X historia real", "la verdadera historia de X", "qué le pasó a X", "cómo sobrevivió X" / "cómo funciona X", "X explicado";
+      3) película, serie o libro relacionado si existe ("Siempre a tu lado");
+      4) género: "historias reales", "historia real", "historias de supervivencia" o "cómo funcionan las cosas", "documental en español";
+      5) el nombre del canal: "Mente en sistema".
+      Las etiquetas pesan poco en las recomendaciones: lo que más pesa es el título, la miniatura y las 2 primeras líneas de la descripción. No pongas etiquetas que no tengan que ver con el video.
+    - **Mira también** (gratis, más tiempo de sesión): en la descripción del largo, justo después de los capítulos, añade "▶️ Mira también:" con 2 enlaces `https://youtu.be/<ID>` a largos ya publicados del mismo formato (los ID están en la tabla "Programado" de `cola_publicacion.md`).
+    - **Comentario fijado**: en `youtube_metadata.md` deja una sección "## Comentario para fijar" con una pregunta corta que divida opiniones (la misma del final del video). El usuario lo publica y lo fija desde Studio (vidIQ no lo hace gratis).
+    - Categoría Educación (27). Shorts: título corto con #shorts, descripción de 3 líneas que remite al video completo, con el enlace `https://youtu.be/<ID del largo>` en cuanto el largo tenga ID, y 3 hashtags (#shorts + tema + #historiasreales o #comofunciona).
     - Miniatura: una sola idea, cara grande con emoción, máximo 4 palabras.
     - Título: empieza por la persona y la emoción o la cifra ("Una niña de 17 años cayó 3.000 metros…"), no por el nombre del lugar. Título y miniatura se complementan: lo que dice uno no lo repite la otra.
     - Patrones que más explotan en español (benchmarking 2026-12-13): "Cómo sobrevivió 8 años en una isla desierta | Historia real de supervivencia", "LOS ABANDONARON en una ISLA durante 15 AÑOS: Una Historia REAL…", "¿Cómo funciona un aire acondicionado? Explicado en 8 minutos". Usa "Cómo sobrevivió…" + duración + lugar, 1-2 palabras clave en MAYÚSCULAS y termina en "| Historia real de supervivencia" cuando aplique. En los explicativos: "¿Cómo funciona X? Explicado en N minutos" o "Cómo FUNCIONA REALMENTE X".
@@ -72,6 +80,7 @@ Idioma: español latino neutro. Público: hispanohablante (México, Colombia, Es
     - Comprueba con `vidiq_social_post_status`. Si YouTube rechaza por límite (`limitReached`), deja lo que falte en la cola y dilo en el resumen.
     - Nunca uses "unlisted". Si vidIQ no está disponible, sáltate este paso y dilo en el resumen.
 12. **Entregar**: envía al usuario el video, la miniatura, los 2 Shorts y los metadatos con `SendUserFile` (status `proactive`) y un aviso push si está disponible. Resume en 5 líneas qué historia es, qué quedó programado en YouTube (fecha y hora) y cualquier dato que conviene revisar.
+12b. **Mejora diaria** (pedido del usuario el 2026-12-18: "mejorar diariamente todo, más alcance"): en cada corrida aplica UNA mejora concreta y nueva sobre la del día anterior y apúntala en `mejoras.md` (fecha, qué cambió, en qué video, qué medir el lunes). Ideas en rotación: gancho de los primeros 5 s más directo; miniatura con más contraste o texto más corto; título con otra cifra o emoción; Short con gancho de pregunta; llamada a comentar más concreta; pantalla final; nuevos temas que pidan los comentarios. Sin gastar créditos de vidIQ fuera de las subidas y de los lunes.
 13. **Métricas (los lunes)**: antes de producir, revisa la semana con `vidiq_channel_analytics` (máximo 4 llamadas, 20 créditos: `top_videos`, `traffic_sources` con `creatorContentType==videoOnDemand`, `audience_demographics`, `audience_geography`). Apunta los números y la conclusión en `metricas.md` y ajusta UNA cosa de la fórmula (miniatura, título o tema) para probarla esa semana. Si el usuario tiene conectada la extensión de vidIQ, añade `vidiq_channel_analytics_extended` con `thumbnail_ctr`.
 14. **Guardar**: marca la historia como `hecha (fecha)` en `historias.md` y haz commit y push de la carpeta de la historia (sin `salida/`).
 

@@ -18,7 +18,7 @@ Orden ajustado otra vez el 2026-12-13 por el benchmarking (`metricas.md`): en es
 | 13 | Ada Blackjack (1921-1923) | Sola en una isla del Ártico durante dos años | hecha (2026-12-12) |
 | 21 | José Salvador Alvarenga (2012-2014) | Salió a pescar desde la costa de Chiapas y pasó unos 438 días a la deriva hasta las islas Marshall (verificar cifras) | hecha (2026-12-14) |
 | 9 | Poon Lim (1942-1943) | 133 días solo en una balsa en el océano | hecha (2026-12-16) |
-| 12 | Hachiko | El perro que esperó a su dueño casi 10 años | pendiente |
+| 12 | Hachiko | El perro que esperó a su dueño casi 10 años | hecha (2026-12-18) |
 | 19 | Steven Callahan (1982) | 76 días a la deriva en el Atlántico | pendiente |
 | 22 | Alexander Selkirk (1704-1709) | Más de 4 años solo en una isla del Pacífico chileno: el Robinson Crusoe real (verificar) | pendiente |
 | 23 | Tom Neale (1952-1977) | Eligió vivir solo en un atolón del Pacífico, Suwarrow, durante años (verificar periodos) | pendiente |

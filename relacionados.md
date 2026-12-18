@@ -39,14 +39,14 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | Internet: el tiburón (Mt7aGqkA79M) | Internet bajo el mar (x9EKky1axjQ) |
 | Internet: los cables de 1929 (v5uSvHGUZ2A) | Internet bajo el mar (x9EKky1axjQ) |
 | Ada: sola en la isla (UnkabUUOoKM) | Ada Blackjack (qbRWOVamQlA) |
+| Ada: su primera pregunta (Y9IzQyzkzL0) | Ada Blackjack (qbRWOVamQlA) |
+| GPS: el satélite no te ve (fN3ocixBTxU) | GPS (inOOIFAAJzA) |
 
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
 | Short | Video relacionado (ID) |
 |---|---|
-| Ada Blackjack: su primera pregunta | Ada Blackjack (qbRWOVamQlA) |
-| GPS: el satélite no te ve | GPS (inOOIFAAJzA) |
 | GPS: sin Einstein, 10 km al día | GPS (inOOIFAAJzA) |
 | Alvarenga: ¿y el agua? | Alvarenga (vD9SEO-E_Ys) |
 | Alvarenga: vio palmeras | Alvarenga (vD9SEO-E_Ys) |
@@ -56,10 +56,12 @@ Cuando salgan, enlazarlos así:
 | Poon Lim: un barco lo vio | Poon Lim (mX0fEBQec6s) |
 | Motor: gasolina premium | Motor de un auto (r1x57MC-ecY) |
 | Motor: no son explosiones | Motor de un auto (r1x57MC-ecY) |
+| Hachiko: un perro vivo y su estatua | Hachiko (YLwwBdfRMrw) |
+| Hachiko: su último deseo | Hachiko (YLwwBdfRMrw) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
-   Atacama, Cueva, Ada, Alvarenga, Poon Lim) y "Cómo funcionan las cosas" (aire, avión, microondas, central
+   Atacama, Cueva, Ada, Alvarenga, Poon Lim, Hachiko) y "Cómo funcionan las cosas" (aire, avión, microondas, central
    nuclear, internet, GPS, pantalla táctil, motor). Ponlas como secciones en la página principal del canal.
 2. **Pantallas finales** en cada video largo (últimos 20 s): "Video más adecuado para el espectador" + botón de suscribirse.
 3. **Configuración predeterminada de subida** (Configuración → Subida predeterminada): categoría Educación,
