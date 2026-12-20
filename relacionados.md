@@ -60,6 +60,8 @@ Cuando salgan, enlazarlos así:
 | Hachiko: su último deseo | Hachiko (YLwwBdfRMrw) |
 | Vacunas: cruzó el océano | Vacunas (3ltU_fjEQYs) |
 | Vacunas: ¿te dio gripe? | Vacunas (3ltU_fjEQYs) |
+| Callahan: un pez abrió un agujero | Steven Callahan (ID el 21/12) |
+| Callahan: ¿qué lo salvó? | Steven Callahan (ID el 21/12) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

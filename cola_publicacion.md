@@ -23,6 +23,10 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | b3973a2d-0703-4082-8cbc-50367b9265f5 | Hachiko: su último deseo | |
 | 21aac3ae-ed64-4544-9ff1-04573f3c7f43 | Vacunas: cruzó el océano dentro de 22 niños | subtítulos palabra a palabra |
 | d8c78b1f-8e1a-4276-a011-fdb19aede1e1 | Vacunas: ¿la vacuna te dio gripe? | gancho de pregunta + subtítulos |
+| 83954edb-abb9-47de-a8bc-148a238e3331 | Callahan: 43 días y un pez abrió un agujero | gancho con ilustración IA |
+| c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
+
+> Pendiente 21/12 (límite de vidIQ: 3 publicaciones al día, se reinicia a las 08:00Z): largo Callahan, borrador f546dcdf-222c-4a92-a15e-603f2a507243 (08:00), y los 2 primeros Shorts de la cola.
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |

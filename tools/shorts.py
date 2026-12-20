@@ -207,7 +207,8 @@ if __name__ == "__main__":
     SLUG = sys.argv[1]
     _mod = load(SLUG, "shorts")
     LABEL = getattr(_mod, "LABEL", "historia real")
-    specs = [(SLUG, s) for s in _mod.SHORTS]
+    solo = set(sys.argv[2:])  # opcional: nombres de Shorts a rehacer
+    specs = [(SLUG, s) for s in _mod.SHORTS if not solo or s[0] in solo]
     os.makedirs(out_dir(SLUG) + "/shorts/build", exist_ok=True)
     cta = out_dir(SLUG) + "/shorts/build/cta.mp3"
     if not (os.path.exists(cta) and os.path.getsize(cta) > 1000): asyncio.run(tts(CTA, cta))
