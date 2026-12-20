@@ -11,6 +11,61 @@ VW, VH = 1080, 1920
 CTA = "La historia completa está en mi canal."
 TEMPO = 1.05
 SLUG = None
+async def tts_words(text, out, rate):
+    """voz + tiempos de cada palabra (edge-tts WordBoundary) -> out.mp3 y out.json"""
+    import edge_tts, edge_tts.communicate as ec, json
+    ec._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
+    for a in range(4):
+        try:
+            com = edge_tts.Communicate(text, "es-MX-JorgeNeural", rate=rate, pitch="-3Hz", boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
+            words = []
+            with open(out + ".mp3", "wb") as fa:
+                async for ch in com.stream():
+                    if ch["type"] == "audio": fa.write(ch["data"])
+                    elif ch["type"] == "WordBoundary":
+                        words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+            json.dump(words, open(out + ".json", "w"), ensure_ascii=False); return
+        except Exception as e:
+            print("reintento tts", e); await asyncio.sleep(4)
+
+def chunks(words, text, n=3):
+    """agrupa palabras de a 3 (corta en puntuación); recupera la puntuación del texto original"""
+    out, cur, pos = [], [], 0
+    for (a, b, w) in words:
+        i = text.find(w, pos)
+        if i >= 0:
+            j = i + len(w)
+            while j < len(text) and text[j] in ",.;:?!»”)…": j += 1
+            w2 = text[i:j]; pos = j
+        else: w2 = w
+        cur.append((a, b, w2))
+        if len(cur) >= n or w2[-1:] in ",.;:?!…":
+            out.append(cur); cur = []
+    if cur: out.append(cur)
+    return out
+
+def draw_caption(v, groups, ts):
+    """subtítulo grande: el grupo actual, con la palabra que suena en amarillo"""
+    g = None
+    for k, gr in enumerate(groups):
+        nxt = groups[k + 1][0][0] if k + 1 < len(groups) else gr[-1][1] + 0.6
+        if gr[0][0] - 0.05 <= ts < nxt: g = gr; break
+    if not g: return
+    size = 74; y = 1470
+    ws = [w.upper() for _, _, w in g]
+    widths = [P.text_extent(v, w, size, P.LILITA).x_advance for w in ws]
+    sp = 22; tot = sum(widths) + sp * (len(ws) - 1)
+    if tot > VW - 80: size = size * (VW - 80) / tot; widths = [x * (VW - 80) / tot for x in widths]; sp *= (VW - 80) / tot; tot = VW - 80
+    x = VW / 2 - tot / 2
+    for (a, b, _), w, wd in zip(g, ws, widths):
+        on = a - 0.05 <= ts < b + 0.15
+        v.select_font_face(P.LILITA); v.set_font_size(size)
+        e = v.text_extents(w)
+        v.move_to(x, y - e.height / 2 - e.y_bearing); v.text_path(w)
+        v.set_line_width(14); v.set_line_join(cairo.LINE_JOIN_ROUND); P.rgb(v, (0.05, 0.05, 0.09)); v.stroke_preserve()
+        P.rgb(v, (1.0, 0.86, 0.20) if on else (1, 1, 1)); v.fill()
+        x += wd + sp
+
 async def tts(text, out):
     import edge_tts, edge_tts.communicate as ec
     ec._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
@@ -24,8 +79,17 @@ def make_audio(name, hook, ids, aud, hookvis):
     OUT = out_dir(SLUG) + "/shorts"; d = f"{OUT}/build/{name}"; os.makedirs(d, exist_ok=True)
     if not os.path.exists(f"{d}/hook.mp3"): asyncio.run(tts(hook, f"{d}/hook.mp3"))
     if not os.path.exists(f"{OUT}/build/cta.mp3"): asyncio.run(tts(CTA, f"{OUT}/build/cta.mp3"))
-    segs = [("hook", f"{d}/hook.mp3", hookvis)] + [(s, f"{aud}/{s}.mp3", s) for s in ids] + [("cta", f"{OUT}/build/cta.mp3", ids[-1])]
-    return [(k, f, vis, round((dur(f) / TEMPO + 0.25) * FPS) / FPS) for k, f, vis in segs]
+    # voz con tiempos por palabra para los subtítulos (misma voz y velocidad que la narración)
+    g = load(SLUG, "guion"); txt = dict(g.ESCENAS)
+    items = [("hook", hook, "+4%", hookvis)] + [(s, txt[s], "-5%", s) for s in ids] + [("cta", CTA, "+4%", ids[-1])]
+    segs = []
+    for k, text, rate, vis in items:
+        base = f"{d}/w_{k}"
+        if not (os.path.exists(base + ".mp3") and os.path.getsize(base + ".mp3") > 1000 and os.path.exists(base + ".json")):
+            asyncio.run(tts_words(text, base, rate))
+        import json
+        segs.append((k, base + ".mp3", vis, round((dur(base + ".mp3") / TEMPO + 0.25) * FPS) / FPS, chunks(json.load(open(base + ".json")), text)))
+    return segs
 
 _BGV = None
 def bg_vertical(ctx, t):
@@ -73,7 +137,7 @@ def render_short(spec):
     cx0, cy0 = 30, 450
     gt = 0.0
     clip = gancho_clip(SLUG, name)
-    for si, (key, f, vis, T) in enumerate(segs):
+    for si, (key, f, vis, T, groups) in enumerate(segs):
         fn = M.SCENES[vis]
         rd = clip_reader(clip, CW, CH, T) if (key == "hook" and clip) else None
         for i in range(round(T * FPS)):
@@ -113,6 +177,8 @@ def render_short(spec):
                 P.sticker(v, "en mi canal", 690, 1735, t, 0.4, size=66, rot=0.02)
             else:
                 P.tag(v, LABEL, 720, 1690, gt, 0.5, size=40, rot=0.03)
+            # subtítulos palabra por palabra (mejora 2026-12-20: la mayoría ve los Shorts sin sonido al principio)
+            draw_caption(v, groups, (t - 0.1) * TEMPO)
             # barra de progreso
             v.rectangle(0, VH - 14, VW * (gt / total), 14); P.rgb(v, P.ORANGE); v.fill()
             vwipe(v, t, T, enter=0 < si, leave=si < len(segs) - 1)
@@ -123,7 +189,7 @@ def render_short(spec):
     ff.stdin.close(); ff.wait()
     # audio
     inp, flt = [], []
-    for i, (key, f, vis, T) in enumerate(segs):
+    for i, (key, f, vis, T, _g) in enumerate(segs):
         inp += ["-i", f]
         flt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atempo={TEMPO},adelay=100|100,apad,atrim=0:{T:.4f}[a{i}]")
     flt.append("".join(f"[a{i}]" for i in range(len(segs))) + f"concat=n={len(segs)}:v=0:a=1,loudnorm=I=-14:TP=-1.5[voz]")

@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| c818931e-e32e-45f7-aa52-7fad72d2e930 | GPS: sin Einstein, 10 km al día | |
-| d7001ad7-216a-4bab-9297-e2ee1fb231f7 | Alvarenga: 14 meses en el mar… ¿y el agua? | |
 | 2dcb2ef6-2c8f-43e6-b383-72c75f68e57d | Alvarenga: 14 meses perdido… y vio palmeras | |
 | 1de090ca-be6b-4b01-ad79-1cdcdfa23c8d | Pantalla táctil: con una salchicha sí | |
 | 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
@@ -23,6 +21,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2a5fcb6b-e5e2-46a7-883b-e59e5e50feae | Motor: no son explosiones | |
 | 1ca4aa4f-ee6b-41b3-8b18-d7abb42b5914 | Hachiko: un perro vivo y su estatua | |
 | b3973a2d-0703-4082-8cbc-50367b9265f5 | Hachiko: su último deseo | |
+| 21aac3ae-ed64-4544-9ff1-04573f3c7f43 | Vacunas: cruzó el océano dentro de 22 niños | subtítulos palabra a palabra |
+| d8c78b1f-8e1a-4276-a011-fdb19aede1e1 | Vacunas: ¿la vacuna te dio gripe? | gancho de pregunta + subtítulos |
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -44,3 +44,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-17 | Poon Lim: mX0fEBQec6s (08:00, miniatura v3 + título "Cómo sobrevivió…") | Cueva plan: JVyO6Qd7dO0 (13:00) | Internet tiburón: Mt7aGqkA79M (19:00) |
 | 2026-12-18 | Motor de un auto: r1x57MC-ecY (08:00) | Internet cables 1929: v5uSvHGUZ2A (13:00) | Ada sola: UnkabUUOoKM (19:00) |
 | 2026-12-19 | Hachiko: YLwwBdfRMrw (08:00) | Ada primera pregunta: Y9IzQyzkzL0 (13:00) | GPS satélite: fN3ocixBTxU (19:00) |
+| 2026-12-20 | Vacunas: 3ltU_fjEQYs (10:00, el reinicio del servidor impidió las 08:00) | GPS sin Einstein: kSQRp1QV3Ds (13:00) | Alvarenga agua: iyuIB9N5HfU (19:00) |

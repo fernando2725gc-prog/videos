@@ -41,14 +41,14 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | Ada: sola en la isla (UnkabUUOoKM) | Ada Blackjack (qbRWOVamQlA) |
 | Ada: su primera pregunta (Y9IzQyzkzL0) | Ada Blackjack (qbRWOVamQlA) |
 | GPS: el satélite no te ve (fN3ocixBTxU) | GPS (inOOIFAAJzA) |
+| GPS: sin Einstein (kSQRp1QV3Ds) | GPS (inOOIFAAJzA) |
+| Alvarenga: ¿y el agua? (iyuIB9N5HfU) | Alvarenga (vD9SEO-E_Ys) |
 
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
 | Short | Video relacionado (ID) |
 |---|---|
-| GPS: sin Einstein, 10 km al día | GPS (inOOIFAAJzA) |
-| Alvarenga: ¿y el agua? | Alvarenga (vD9SEO-E_Ys) |
 | Alvarenga: vio palmeras | Alvarenga (vD9SEO-E_Ys) |
 | Pantalla táctil: con una salchicha sí | Pantalla táctil (3GK3EPchs4s) |
 | Pantalla táctil: apretar no sirve | Pantalla táctil (3GK3EPchs4s) |
@@ -58,11 +58,13 @@ Cuando salgan, enlazarlos así:
 | Motor: no son explosiones | Motor de un auto (r1x57MC-ecY) |
 | Hachiko: un perro vivo y su estatua | Hachiko (YLwwBdfRMrw) |
 | Hachiko: su último deseo | Hachiko (YLwwBdfRMrw) |
+| Vacunas: cruzó el océano | Vacunas (3ltU_fjEQYs) |
+| Vacunas: ¿te dio gripe? | Vacunas (3ltU_fjEQYs) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
    Atacama, Cueva, Ada, Alvarenga, Poon Lim, Hachiko) y "Cómo funcionan las cosas" (aire, avión, microondas, central
-   nuclear, internet, GPS, pantalla táctil, motor). Ponlas como secciones en la página principal del canal.
+   nuclear, internet, GPS, pantalla táctil, motor, vacunas). Ponlas como secciones en la página principal del canal.
 2. **Pantallas finales** en cada video largo (últimos 20 s): "Video más adecuado para el espectador" + botón de suscribirse.
 3. **Configuración predeterminada de subida** (Configuración → Subida predeterminada): categoría Educación,
    idioma español, "No es contenido para niños", permitir insertar, y las etiquetas base

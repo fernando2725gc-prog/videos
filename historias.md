@@ -47,7 +47,7 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | C7 | El GPS | Relojes en el espacio que saben dónde estás | hecha (2026-12-13) |
 | C8 | La pantalla táctil | Cómo sabe dónde está tu dedo | hecha (2026-12-15) |
 | C9 | El motor de un auto | Miles de explosiones por minuto | hecha (2026-12-17) |
-| C10 | Las vacunas | Cómo entrenan a tu cuerpo | pendiente |
+| C10 | Las vacunas | Cómo entrenan a tu cuerpo | hecha (2026-12-19) |
 | C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | pendiente |
 | C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | pendiente |
 | C13 | El inodoro | El sifón que funciona sin ninguna pieza móvil | pendiente |
