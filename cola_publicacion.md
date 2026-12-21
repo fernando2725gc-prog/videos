@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | d8c78b1f-8e1a-4276-a011-fdb19aede1e1 | Vacunas: ¿la vacuna te dio gripe? | gancho de pregunta + subtítulos |
 | 83954edb-abb9-47de-a8bc-148a238e3331 | Callahan: 43 días y un pez abrió un agujero | gancho con ilustración IA |
 | c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
+| 12966d21-490b-439b-9854-c40403d931f8 | Rascacielos: podía caerse (Citicorp 1978) | estilo cinemático + gancho de pregunta |
+| 9650a453-5b69-444b-ba6b-5b02d5d7e35e | Rascacielos: la bola de 660 t del Taipei 101 | estilo cinemático + gancho de pregunta |
 
 
 ## Programado
@@ -47,3 +49,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-19 | Hachiko: YLwwBdfRMrw (08:00) | Ada primera pregunta: Y9IzQyzkzL0 (13:00) | GPS satélite: fN3ocixBTxU (19:00) |
 | 2026-12-20 | Vacunas: 3ltU_fjEQYs (10:00, el reinicio del servidor impidió las 08:00) | GPS sin Einstein: kSQRp1QV3Ds (13:00) | Alvarenga agua: iyuIB9N5HfU (19:00) |
 | 2026-12-21 | Steven Callahan: 3wk4_PR7AYA (08:00) | Alvarenga palmeras: GVjwLtit1ns (13:00) | Pantalla táctil salchicha: dJvXOf0RXYI (19:00) |
+| 2026-12-22 | Pendiente: Rascacielos (borrador 710eae73) se programa después de las 08:00 UTC del 22/12 (límite diario de vidIQ), junto con los Shorts 41ddecff y 7493ad81 | | |

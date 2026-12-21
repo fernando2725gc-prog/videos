@@ -62,6 +62,8 @@ Cuando salgan, enlazarlos así:
 | Vacunas: ¿te dio gripe? | Vacunas (3ltU_fjEQYs) |
 | Callahan: un pez abrió un agujero | Steven Callahan (3wk4_PR7AYA) |
 | Callahan: ¿qué lo salvó? | Steven Callahan (3wk4_PR7AYA) |
+| Rascacielos: podía caerse | Rascacielos (ID tras programarlo el 22/12) |
+| Rascacielos: la bola del Taipei 101 | Rascacielos (ID tras programarlo el 22/12) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
