@@ -114,3 +114,26 @@ La cueva de Tailandia (miniatura v2, 11/12), Internet bajo el mar (12/12) y Ada 
 3. La miniatura v2 (cara gigante) no cambió nada en la cueva: el problema es de distribución y de nicho del canal, no solo de miniatura.
 
 **Cambio de esta semana (uno)**: miniatura v3 (escena ancha + duración enorme + "HISTORIA REAL") y título "Cómo sobrevivió [duración]… | Historia real de supervivencia" en Alvarenga (15/12). Medir el próximo lunes: vistas e impresiones de Alvarenga en 4 días frente a la cueva, Ada y Atacama. Lo que más ayudaría (lo hace el usuario en Studio): `canal_youtube.md`, sobre todo dejar en privado los videos de Biblia y estoicismo, y enlazar cada Short a su video largo ("Video relacionado").
+
+## Revisión semanal (lunes 2026-12-21, semana 14-20/12, 20 créditos)
+
+**Shorts (vistas / con interacción / % visto)**
+| Short | Formato | Vistas | Engaged | % visto |
+|---|---|---|---|---|
+| Central nuclear Oklo (ePbU1BigXDQ, 16/12) | cómo funciona | 1.154 | 602 | 51 % |
+| Internet: los cables de 1929 (v5uSvHGUZ2A, 18/12) | cómo funciona | 978 | 534 | 52 % |
+| Microondas: chocolate (Pth8m4Uh_-I, 14/12) | cómo funciona | 871 | 389 | 91 % |
+| Ada: sola en la isla (UnkabUUOoKM, 18/12) | historia | 843 | 458 | 84 % |
+| Microondas: el mito (UPBA_vSW4fI, 13/12) | cómo funciona | 618 | 318 | 32 % |
+| Alvarenga, Onoda, Cueva (x2), Poon Lim, Atacama (15-17/12) | historia | 64-116 | 20-44 | 28-91 % |
+
+**Largos**: casi nada (pantalla táctil 14, aire 9, motor 7, Shackleton 6, avión 5, Alvarenga 5, Poon Lim 4, microondas 4). Tráfico de los largos (videoOnDemand): búsqueda 81 vistas pero 5 s de media (no se quedan), sugeridos 37 (39 % visto, 4:14 de media), suscriptores 12, **página principal 0**.
+
+**Público**: hombres 71 %, mujeres 29 %. 25-34 años 31 %, 35-44 años 23 %, 45-54 años 15 %. Países: México 1.422, Argentina 558, EE. UU. 548, España 356, Perú 300, Chile 286, Colombia 270, Venezuela 156.
+
+**Conclusiones**
+1. Los Shorts de "cómo funciona" con un dato histórico sorprendente (un reactor nuclear natural de hace 2.000 millones de años, los cables de 1929) son los que más se reparten: 1.000+ vistas. Los Shorts de supervivencia en el mar (Alvarenga, Poon Lim, cueva, Atacama) se quedaron en unas 100.
+2. La miniatura v3 (escena ancha + duración) no movió los largos: Alvarenga 5 vistas y Poon Lim 4. Los largos siguen sin salir en la página principal. El único tráfico que retiene es el de "sugeridos" (39 %).
+3. El público se volvió más masculino (71 %) y algo mayor (45+ = 33 %), como el de los canales de ciencia.
+
+**Cambio de esta semana (uno)**: los "cómo funciona" llevan un **gancho histórico real** (un suceso con fecha y lugar que explica el porqué técnico, como Oklo o los cables de 1929), en el largo y en los dos Shorts. Empieza con el rascacielos (22/12): el Citicorp Center de 1978. Medir el próximo lunes: vistas de los Shorts del rascacielos frente a la media de los de supervivencia (~100) y de los de ciencia (~900).

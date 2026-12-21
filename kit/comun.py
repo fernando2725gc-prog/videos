@@ -216,14 +216,19 @@ def seated(ctx, ch, x, y, s, t, expr="neutral", look=(0, 0), rot=0.0, glasses=No
 
 def make_wrap(SCENES, ORDER, zoom=0.05, look="v2"):
     """envuelve cada escena: acercamiento lento de camara, acabado (luz, papel, vineta) y transicion de franjas.
-    look="v2" (por defecto desde el 2026-12-17) usa finish(); look="v1" deja la vineta oscura antigua."""
+    look="v2" (por defecto desde el 2026-12-17) usa finish(); look="v1" deja la vineta oscura antigua;
+    look="cine" (desde el 2026-12-21) es el acabado cinemático de kit/cine.py, con fundidos a negro."""
     def wrap(sid):
         fn = SCENES[sid]; i = ORDER.index(sid)
         def f(ctx, t, T):
             ctx.save(); push(ctx, t, T, zoom); fn(ctx, t, T); ctx.restore()
             if look == "v1": vignette(ctx, 0.40)
+            elif look == "cine":  # estilo cinemático: casi sin textura de papel, más viñeta, grano de película y fundido a negro
+                finish(ctx, t, light=(0.22, 0.08), vig=0.40, paper=0.10); film_grain(ctx, t, 0.05)
+                a = max(1 - t / 0.35 if i > 0 else 0, 1 - (T - t) / 0.35 if i < len(ORDER) - 1 else 0)
+                if a > 0: ctx.rectangle(0, 0, W, H); ctx.set_source_rgba(0, 0, 0, min(1, a)); ctx.fill()
             else: finish(ctx, t)
-            stripe_wipe(ctx, t, T, d=0.5, enter=i > 0, leave=i < len(ORDER) - 1)
+            if look != "cine": stripe_wipe(ctx, t, T, d=0.5, enter=i > 0, leave=i < len(ORDER) - 1)
         return f
     return wrap
 

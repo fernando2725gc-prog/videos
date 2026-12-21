@@ -1,0 +1,65 @@
+# -*- coding: utf-8 -*-
+# "Cómo funciona un rascacielos: por qué no se cae con el viento ni con un terremoto"
+# Fuentes:
+# - Citicorp Center (hoy Citigroup Center, 601 Lexington Ave, Nueva York): terminado en octubre de 1977, 279 m, 59 pisos; se apoya en
+#   cuatro columnas de unos 35 m colocadas en el centro de cada lado porque la iglesia luterana de San Pedro ocupaba la esquina;
+#   amortiguador de masa de unas 400 toneladas cortas (~360 t), bloque de concreto sobre una placa de acero con aceite.
+#   Crisis de 1978: en mayo supo que las uniones soldadas se habían cambiado por atornilladas para ahorrar (propuesta de Bethlehem
+#   Steel); en junio, preguntas de estudiantes (Diane Hartley, Princeton; Lee DeCarolis) sobre los vientos en diagonal; el 24 de julio
+#   sus cálculos dieron +40 % de carga y +160 % en las uniones atornilladas; sin electricidad en el amortiguador, una probabilidad
+#   de 1 entre 16 cada año de un viento capaz de tumbarlo. Placas de acero soldadas sobre las uniones, de noche, de agosto a octubre
+#   de 1978 (Karl Koch Erecting). Huracán Ella frente al cabo Hatteras rumbo a Nueva York, con la mitad de las reparaciones; giró al
+#   mar. Planes de evacuación no publicados. Se supo en 1995 (Joe Morgenstern, The New Yorker, "The Fifty-Nine-Story Crisis").
+#   Un estudio posterior del NIST concluyó que los vientos en diagonal no eran la amenaza que se creyó.
+#   (Wikipedia: "Citicorp Center engineering crisis", "Citigroup Center"; PBS Building Big; ASCE.)
+# - Home Insurance Building, Chicago, 1885, 10 pisos, 42 m, William Le Baron Jenney: estructura de acero dentro y fuera (Wikipedia).
+# - Monadnock Building, Chicago, 1891: 16 pisos con muros de carga de 1,8 m de espesor en la base (Wikipedia).
+# - Burj Khalifa: 828 m; planta en Y con núcleo central reforzado por las tres alas; retranqueos en espiral para "confundir al
+#   viento" y romper los remolinos; pruebas en túnel de viento de RWDI (Structure Magazine, Irwin et al. 2006; Skyscraper Museum);
+#   losa sobre unos 200 pilotes de concreto de más de 40 m (Khaleej Times).
+# - Taipei 101: 508 m; esfera de acero de 660 t colgada entre los pisos 87 y 92; Tifón Soudelor, 8-8-2015: se movió 1 m, su récord;
+#   máximo 1,5 m (Guinness World Records).
+# - Torre Latinoamericana (Ciudad de México): inaugurada en 1956, 44 pisos; suelo de arcilla del antiguo lago; hermanos Leonardo y
+#   Adolfo Zeevaert; 361 pilotes de concreto hasta unos 34 m; resistió el sismo del 28-7-1957 (cayó el Ángel de la Independencia),
+#   premio del American Institute of Steel Construction; resistió los sismos de 1985 y 2017 (ICE; Milenio; ISSMGE; Wikipedia).
+ESCENAS = [
+ ("s01", "Nueva York, verano de mil novecientos setenta y ocho. Uno de los rascacielos más nuevos de la ciudad, de cincuenta y nueve pisos, tenía un defecto escondido. Con una tormenta lo bastante fuerte, podía caerse. Y casi nadie lo sabía."),
+ ("s02", "Ese edificio sigue en pie hoy. Y para entender cómo lo salvaron, primero hay que romper un mito: creemos que un rascacielos es duro e inmóvil, como una roca. Es justo al revés. Un rascacielos está hecho para moverse."),
+ ("s03", "Quédate hasta el final, porque te voy a contar qué tormenta se acercó a Nueva York mientras lo reparaban en secreto, de noche… y qué descubrieron los ingenieros muchos años después."),
+ ("s04", "Esto es lo que pasa realmente dentro de un rascacielos. Un edificio altísimo tiene tres enemigos: su propio peso, el viento y los terremotos. Y contra cada uno usa un truco diferente."),
+ ("s05", "Empecemos por el peso. Cada piso, con su concreto, su acero, sus muebles y su gente, empuja hacia abajo. Y todo ese peso tiene que bajar, piso por piso, hasta el suelo."),
+ ("s06", "Durante siglos, la única forma de construir alto fue con muros gruesos de piedra o de ladrillo que cargaban todo. En Chicago, en mil ochocientos noventa y uno, el edificio Monadnock llegó a dieciséis pisos. Pero sus muros, abajo, medían un metro con ochenta de espesor. Cuanto más alto, más pared y menos espacio."),
+ ("s07", "La solución llegó unos años antes, también en Chicago. En mil ochocientos ochenta y cinco, el arquitecto William Le Baron Jenney terminó el Home Insurance Building: diez pisos y cuarenta y dos metros. Muchos lo consideran el primer rascacielos, porque se sostenía con un esqueleto de acero."),
+ ("s08", "Ese es el gran secreto. En un rascacielos, las paredes de afuera casi no cargan nada. Cuelgan del esqueleto como una cortina. El peso viaja de los pisos a las vigas, de las vigas a las columnas, y de las columnas a los cimientos."),
+ ("s09", "Y abajo, el problema es el suelo. Si el terreno es blando, el edificio se hundiría. Por eso se clavan pilotes: columnas de concreto enterradas que llegan hasta una capa firme, o que se sostienen por el roce con la tierra que las rodea."),
+ ("s10", "El edificio más alto del mundo, el Burj Khalifa, en Dubái, mide ochocientos veintiocho metros. Debajo tiene una losa enorme apoyada en unos doscientos pilotes de concreto que bajan más de cuarenta metros. Lo que no se ve es tan importante como lo que se ve."),
+ ("s11", "Para que te hagas una idea de la escala: la Torre Latinoamericana, en la Ciudad de México, tiene cuarenta y cuatro pisos. El Taipei ciento uno, en Taiwán, mide quinientos ocho metros. Y el Burj Khalifa los supera a todos."),
+ ("s12", "Pero aquí viene lo sorprendente. En un rascacielos muy alto, el enemigo más difícil no es el peso. Es el viento. Allá arriba sopla más fuerte que en la calle, y empuja la torre de lado, como si quisiera doblarla."),
+ ("s13", "Piensa en el edificio como una regla de plástico clavada en una mesa. Si la empujas por arriba, se dobla y luego vuelve. Un rascacielos hace lo mismo: se inclina un poco con el viento y regresa. Si fuera completamente rígido, se agrietaría."),
+ ("s14", "Y hay algo más traicionero que el empujón. Cuando el viento pasa alrededor de la torre, se forman remolinos que se sueltan primero de un lado y luego del otro. Cada remolino tira del edificio hacia su lado. Izquierda, derecha, izquierda, derecha."),
+ ("s15", "Si ese vaivén coincide con el ritmo natural del edificio, el movimiento crece, como un columpio al que empujas siempre en el momento justo. Eso se llama resonancia, y es lo que los ingenieros más quieren evitar."),
+ ("s16", "Por eso el Burj Khalifa no es un tubo liso. Su planta tiene forma de Y, y sus alas se van escalonando en espiral mientras sube. Así, a cada altura, el viento choca con una forma distinta y los remolinos no logran ponerse de acuerdo. Los ingenieros lo llaman confundir al viento. Antes de construirlo, probaron maquetas en túneles de viento una y otra vez."),
+ ("s17", "Por dentro, casi todos los rascacielos modernos tienen una columna vertebral: un núcleo de concreto o de acero en el centro, donde van los elevadores y las escaleras. En el Burj Khalifa, las tres alas se apoyan en ese núcleo, y el núcleo se apoya en las alas. Se sostienen entre todos."),
+ ("s18", "Y cuando aun así la torre se mueve demasiado, entra el truco más espectacular: un péndulo gigante. Un peso enorme, colgado cerca de la punta, que se mueve al revés que el edificio y frena su vaivén. Se llama amortiguador de masa sintonizada."),
+ ("s19", "El más famoso está en el Taipei ciento uno. Es una esfera de acero de seiscientas sesenta toneladas, colgada entre los pisos ochenta y siete y noventa y dos. Los turistas pueden verla. Es tan grande que parece una luna dorada dentro del edificio."),
+ ("s20", "El ocho de agosto de dos mil quince, el tifón Soudelor azotó Taipéi. La esfera se balanceó un metro, su récord. Mientras afuera rugía el viento, ese péndulo estaba absorbiendo la energía que de otro modo habría sacudido a la torre."),
+ ("s21", "El tercer enemigo es el más difícil: los terremotos. El viento empuja la parte de arriba, pero un sismo mueve el suelo, es decir, la base. El edificio tiene que bailar con el suelo sin romperse."),
+ ("s22", "Y pocos lugares lo saben mejor que la Ciudad de México. Gran parte de la ciudad está sobre lo que fue un lago: arcilla blanda, llena de agua, que durante un sismo puede sacudirse como gelatina y amplificar el movimiento."),
+ ("s23", "En los años cincuenta, ahí se levantó la Torre Latinoamericana, de cuarenta y cuatro pisos. Los hermanos Leonardo y Adolfo Zeevaert sabían que la roca firme estaba demasiado profunda. Así que la sostuvieron con trescientos sesenta y un pilotes de concreto, de unos treinta y cuatro metros, y la diseñaron para moverse con el sismo."),
+ ("s24", "La prueba llegó un año después de inaugurarla. El veintiocho de julio de mil novecientos cincuenta y siete, un fuerte terremoto sacudió la ciudad y derribó al Ángel de la Independencia. La torre quedó en pie, sin daños graves. Por eso recibió un premio del Instituto Americano de la Construcción en Acero."),
+ ("s25", "En mil novecientos ochenta y cinco, el sismo del diecinueve de septiembre causó una tragedia en la ciudad, con miles de víctimas. La Torre Latinoamericana volvió a resistir. Y en dos mil diecisiete, otro diecinueve de septiembre, también."),
+ ("s26", "Aquí está el error más común: pensar que un edificio seguro es uno rígido. En un sismo, lo rígido se quiebra. Por eso los rascacielos se diseñan para doblarse sin romperse, y algunos edificios incluso descansan sobre apoyos de goma y acero que dejan que el suelo se mueva por debajo sin arrastrarlos."),
+ ("s27", "Ahora sí, volvamos a Nueva York. El Citicorp Center se terminó en mil novecientos setenta y siete. Mide doscientos setenta y nueve metros y tiene algo rarísimo: se apoya en cuatro columnas gigantes de unos treinta y cinco metros, y no están en las esquinas, sino en el centro de cada lado."),
+ ("s28", "¿Por qué? Porque en la esquina del terreno había una iglesia, la de San Pedro, y la nueva torre tenía que pasar por encima sin tocarla. El ingeniero, William LeMessurier, resolvió el reto con unas diagonales gigantes de acero en forma de V y con un amortiguador de masa en la azotea: un bloque de concreto de unas trescientas sesenta toneladas que se desliza sobre aceite."),
+ ("s29", "Pero en mayo de mil novecientos setenta y ocho, LeMessurier descubrió algo. Para ahorrar dinero, la constructora había cambiado las uniones soldadas de esas diagonales por uniones atornilladas. Su oficina lo había aceptado sin que él lo revisara en persona."),
+ ("s30", "En junio, unas preguntas de estudiantes de arquitectura e ingeniería lo hicieron pensar en algo más: los vientos que llegan en diagonal, contra la esquina del edificio. El veinticuatro de julio hizo las cuentas. Con esos vientos, la carga crecía un cuarenta por ciento. Y en las uniones atornilladas, un ciento sesenta por ciento."),
+ ("s31", "Su conclusión fue escalofriante: si una tormenta cortaba la luz y el amortiguador dejaba de funcionar, había una posibilidad entre dieciséis, cada año, de que llegara un viento capaz de tumbar la torre. Tenía en sus manos un secreto que podía arruinar su carrera. Y decidió contarlo."),
+ ("s32", "Citicorp aceptó su plan: soldar gruesas placas de acero sobre las uniones atornilladas. Los soldadores trabajaban de noche, de agosto a octubre, mientras de día el edificio seguía funcionando con normalidad. La ciudad preparó en silencio planes para evacuar la zona."),
+ ("s33", "Y entonces, con la reparación a medio terminar, apareció el huracán Ella frente al cabo Hatteras, en dirección a Nueva York. Durante unas horas, todos contuvieron el aliento. Hasta que el huracán giró y se fue mar adentro."),
+ ("s34", "La reparación terminó en octubre de mil novecientos setenta y ocho. Según LeMessurier, después de los refuerzos, un viento capaz de tumbarla llegaría una vez cada setecientos años. La historia se mantuvo en secreto hasta mil novecientos noventa y cinco, cuando la contó la revista The New Yorker."),
+ ("s35", "Y aquí está el giro: años después, un estudio del Instituto Nacional de Estándares y Tecnología de Estados Unidos revisó el caso y concluyó que los vientos en diagonal no eran tan peligrosos como se creyó. Aun así, nadie se arrepiente de las placas. En ingeniería, ante la duda, se refuerza."),
+ ("s36", "Un dato curioso para el final: el péndulo del Taipei ciento uno se volvió tan famoso que tiene sus propias mascotas de caricatura, los Damper Babies, que se venden en las tiendas de la torre. El salvavidas del edificio se convirtió en su estrella."),
+ ("s37", "La próxima vez que veas un rascacielos, recuerda: no está quieto. Se dobla con el viento, baila con los sismos y, a veces, esconde un péndulo gigante. Su fuerza no está en ser rígido, sino en saber moverse."),
+ ("s38", "Y ahora te pregunto: si fueras LeMessurier, ¿qué habrías hecho? Escribe A si habrías reparado la torre en secreto, para no causar pánico, o B si habrías avisado a todo el mundo desde el primer día. Te leo en los comentarios."),
+ ("s39", "Si te gustó este video, dale like, suscríbete, y compártelo con alguien que viva o trabaje en un edificio alto. Nos vemos en el próximo video."),
+]
