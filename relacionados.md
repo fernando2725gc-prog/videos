@@ -43,14 +43,14 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | GPS: el satélite no te ve (fN3ocixBTxU) | GPS (inOOIFAAJzA) |
 | GPS: sin Einstein (kSQRp1QV3Ds) | GPS (inOOIFAAJzA) |
 | Alvarenga: ¿y el agua? (iyuIB9N5HfU) | Alvarenga (vD9SEO-E_Ys) |
+| Alvarenga: vio palmeras (GVjwLtit1ns) | Alvarenga (vD9SEO-E_Ys) |
+| Pantalla táctil: con una salchicha sí (dJvXOf0RXYI) | Pantalla táctil (3GK3EPchs4s) |
 
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
 | Short | Video relacionado (ID) |
 |---|---|
-| Alvarenga: vio palmeras | Alvarenga (vD9SEO-E_Ys) |
-| Pantalla táctil: con una salchicha sí | Pantalla táctil (3GK3EPchs4s) |
 | Pantalla táctil: apretar no sirve | Pantalla táctil (3GK3EPchs4s) |
 | Poon Lim: pescó un tiburón | Poon Lim (mX0fEBQec6s) |
 | Poon Lim: un barco lo vio | Poon Lim (mX0fEBQec6s) |
@@ -60,8 +60,8 @@ Cuando salgan, enlazarlos así:
 | Hachiko: su último deseo | Hachiko (YLwwBdfRMrw) |
 | Vacunas: cruzó el océano | Vacunas (3ltU_fjEQYs) |
 | Vacunas: ¿te dio gripe? | Vacunas (3ltU_fjEQYs) |
-| Callahan: un pez abrió un agujero | Steven Callahan (ID el 21/12) |
-| Callahan: ¿qué lo salvó? | Steven Callahan (ID el 21/12) |
+| Callahan: un pez abrió un agujero | Steven Callahan (3wk4_PR7AYA) |
+| Callahan: ¿qué lo salvó? | Steven Callahan (3wk4_PR7AYA) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

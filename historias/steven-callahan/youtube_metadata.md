@@ -78,12 +78,16 @@ Si fueras Steven y vieras un dorado enorme junto a la balsa… ¿A) lo arponeas 
 Título: 43 días en una balsa… y un pez le abrió un agujero #shorts
 Descripción:
 Solo en medio del Atlántico, Steven Callahan tuvo que salvar su balsa durante 9 días.
-Video completo: https://youtu.be/<ID>
+Video completo: https://youtu.be/3wk4_PR7AYA
 Voz sintética (IA). Ilustraciones con IA. #shorts #supervivencia #historiasreales
 
 ### callahan_2_aves
 Título: ¿Qué lo salvó después de 76 días en el mar? #shorts
 Descripción:
 No fue un barco de rescate. Fue algo que lo acompañó todo el viaje.
-Video completo: https://youtu.be/<ID>
+Video completo: https://youtu.be/3wk4_PR7AYA
 Voz sintética (IA). Ilustraciones con IA. #shorts #supervivencia #historiasreales
+
+
+## YouTube
+Largo: https://youtu.be/3wk4_PR7AYA (programado 2026-12-21 08:00 México). Shorts en la cola: 83954edb, c38efd1d.

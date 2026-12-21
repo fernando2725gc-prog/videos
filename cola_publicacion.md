@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 2dcb2ef6-2c8f-43e6-b383-72c75f68e57d | Alvarenga: 14 meses perdido… y vio palmeras | |
-| 1de090ca-be6b-4b01-ad79-1cdcdfa23c8d | Pantalla táctil: con una salchicha sí | |
 | 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
 | 7493ad81-369f-49a1-a25e-fd33bdbfe3c6 | Poon Lim: solo en una balsa… y pescó un tiburón | |
 | e265d253-6469-49f9-ae1f-7a4578f268be | Poon Lim: un barco lo vio… y siguió de largo | |
@@ -26,7 +24,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 83954edb-abb9-47de-a8bc-148a238e3331 | Callahan: 43 días y un pez abrió un agujero | gancho con ilustración IA |
 | c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
 
-> Pendiente 21/12 (límite de vidIQ: 3 publicaciones al día, se reinicia a las 08:00Z): largo Callahan, borrador f546dcdf-222c-4a92-a15e-603f2a507243 (08:00), y los 2 primeros Shorts de la cola.
 
 ## Programado
 | Fecha | 08:00 largo | 13:00 Short | 19:00 Short |
@@ -49,3 +46,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-18 | Motor de un auto: r1x57MC-ecY (08:00) | Internet cables 1929: v5uSvHGUZ2A (13:00) | Ada sola: UnkabUUOoKM (19:00) |
 | 2026-12-19 | Hachiko: YLwwBdfRMrw (08:00) | Ada primera pregunta: Y9IzQyzkzL0 (13:00) | GPS satélite: fN3ocixBTxU (19:00) |
 | 2026-12-20 | Vacunas: 3ltU_fjEQYs (10:00, el reinicio del servidor impidió las 08:00) | GPS sin Einstein: kSQRp1QV3Ds (13:00) | Alvarenga agua: iyuIB9N5HfU (19:00) |
+| 2026-12-21 | Steven Callahan: 3wk4_PR7AYA (08:00) | Alvarenga palmeras: GVjwLtit1ns (13:00) | Pantalla táctil salchicha: dJvXOf0RXYI (19:00) |
