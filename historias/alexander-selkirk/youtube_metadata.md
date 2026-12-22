@@ -12,7 +12,47 @@ Llevaba 4 años y 4 meses solo… y había sido él quien pidió que lo dejaran 
 Esta es la historia real de Alexander Selkirk, el marinero escocés que inspiró Robinson Crusoe: la expedición de corsarios de William Dampier; el Cinque Ports, un barco que hacía agua; la decisión de quedarse en la isla Más a Tierra, en el archipiélago Juan Fernández; cómo sobrevivió con cabras salvajes, nabos y fuego; los gatos que lo salvaron de las ratas; la Biblia que leía en voz alta; los españoles que lo persiguieron; el destino del barco que abandonó; el rescate de Woodes Rogers; la novela de Daniel Defoe; y el hallazgo arqueológico de 2005.
 
 ⏱️ Capítulos
-CAPITULOS
+0:00 Una luz en la isla
+0:42 El giro más amargo (quédate)
+0:59 La historia real de Alexander Selkirk
+1:15 Lower Largo, Escocia
+1:35 Los corsarios de Dampier
+1:55 El Cinque Ports
+2:15 La isla Más a Tierra
+2:32 «Prefiero quedarme»
+3:11 Solo
+3:51 Los lobos marinos
+4:10 Las cabras
+4:34 Dos chozas y fuego
+4:52 Las ratas
+5:12 La solución: gatos
+5:35 Cantaba y bailaba
+5:51 ¿Cuánto aguantarías tú?
+6:14 Un solo libro
+6:34 Ropa de piel de cabra
+6:53 Cazar sin pólvora
+7:12 La caída
+7:32 ¡Velas!
+7:49 Los españoles
+8:10 Escondido en un árbol
+8:34 Cuatro años
+8:55 Qué pasó con el barco
+9:15 Tenía razón
+9:31 El Duke y el Duchess
+9:54 La luz en la orilla
+10:14 El rescate
+10:37 El gobernador
+11:00 Volver no fue fácil
+11:18 La vuelta al mundo
+11:36 Robinson Crusoe
+12:01 ¿Selkirk fue Robinson?
+12:21 Su final
+12:45 Una isla con su nombre
+13:02 El hallazgo de 2005
+13:23 La cabra de la oreja marcada
+13:44 La lección
+14:08 De vuelta a la fogata
+14:26 Tu opinión: ¿A o B?
 
 ▶️ Mira también:
 Steven Callahan: 76 días a la deriva https://youtu.be/3wk4_PR7AYA
@@ -58,3 +98,7 @@ Descripción:
 Estaba seguro de que su barco se iba a hundir. Esto fue lo que pasó.
 Video completo: LINK_LARGO
 Voz sintética (IA). #shorts #supervivencia #historiasreales
+
+## YouTube
+- Largo: borrador 250ae880-b7e7-489d-9538-3eadad2be5f6 (upload 7d6210ed, miniatura cf7e3818), para el 23/12 08:00 México.
+- Shorts (al final de la cola): fb799244-0f7f-41f7-825d-3be311d5c7bf (selkirk_1_gatos, upload a4b1cb59) y 6e5f3b21-7d92-4359-9656-0223b32e5025 (selkirk_2_razon, upload b596e874).

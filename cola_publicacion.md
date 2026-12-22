@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
 | 12966d21-490b-439b-9854-c40403d931f8 | Rascacielos: podía caerse (Citicorp 1978) | estilo cinemático + gancho de pregunta |
 | 9650a453-5b69-444b-ba6b-5b02d5d7e35e | Rascacielos: la bola de 660 t del Taipei 101 | estilo cinemático + gancho de pregunta |
+| fb799244-0f7f-41f7-825d-3be311d5c7bf | Selkirk: las ratas y los gatos | estilo cinemático + gancho de pregunta |
+| 6e5f3b21-7d92-4359-9656-0223b32e5025 | Selkirk: ¿tuvo razón? | estilo cinemático + gancho de pregunta |
 
 
 ## Programado

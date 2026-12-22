@@ -76,3 +76,6 @@ Cuando salgan, enlazarlos así:
 4. **Configuración → Canal → Información básica**: país México e idioma español (ayuda a que te recomienden en Latinoamérica).
 5. **Remezclas de Shorts permitidas** (Configuración → Permisos/Remezclas): más alcance gratis.
 6. **Tarjetas** a mitad de cada video largo hacia otro video del mismo tipo.
+
+- Selkirk: las ratas y los gatos (borrador fb799244) → Alexander Selkirk (largo del 23/12; enlace en cuanto tenga ID)
+- Selkirk: ¿tuvo razón? (borrador 6e5f3b21) → Alexander Selkirk (largo del 23/12)
