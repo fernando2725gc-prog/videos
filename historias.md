@@ -20,7 +20,7 @@ Orden ajustado otra vez el 2026-12-13 por el benchmarking (`metricas.md`): en es
 | 9 | Poon Lim (1942-1943) | 133 días solo en una balsa en el océano | hecha (2026-12-16) |
 | 12 | Hachiko | El perro que esperó a su dueño casi 10 años | hecha (2026-12-18) |
 | 19 | Steven Callahan (1982) | 76 días a la deriva en el Atlántico | hecha (2026-12-20) |
-| 22 | Alexander Selkirk (1704-1709) | Más de 4 años solo en una isla del Pacífico chileno: el Robinson Crusoe real (verificar) | pendiente |
+| 22 | Alexander Selkirk (1704-1709) | Más de 4 años solo en una isla del Pacífico chileno: el Robinson Crusoe real (verificar) | hecha (2026-12-22) |
 | 23 | Tom Neale (1952-1977) | Eligió vivir solo en un atolón del Pacífico, Suwarrow, durante años (verificar periodos) | pendiente |
 | 8 | Aron Ralston (2003) | 127 horas atrapado en un cañón | pendiente |
 | 10 | Los Andes, vuelo 571 (1972) | 72 días en la cordillera (tratar con mucho respeto) | pendiente |
