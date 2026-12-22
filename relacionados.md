@@ -45,14 +45,14 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | Alvarenga: ¿y el agua? (iyuIB9N5HfU) | Alvarenga (vD9SEO-E_Ys) |
 | Alvarenga: vio palmeras (GVjwLtit1ns) | Alvarenga (vD9SEO-E_Ys) |
 | Pantalla táctil: con una salchicha sí (dJvXOf0RXYI) | Pantalla táctil (3GK3EPchs4s) |
+| Pantalla táctil: apretar no sirve (gIgWeB1GpLU) | Pantalla táctil (3GK3EPchs4s) |
+| Poon Lim: pescó un tiburón (RSut_b7Dt9A) | Poon Lim (mX0fEBQec6s) |
 
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
 | Short | Video relacionado (ID) |
 |---|---|
-| Pantalla táctil: apretar no sirve | Pantalla táctil (3GK3EPchs4s) |
-| Poon Lim: pescó un tiburón | Poon Lim (mX0fEBQec6s) |
 | Poon Lim: un barco lo vio | Poon Lim (mX0fEBQec6s) |
 | Motor: gasolina premium | Motor de un auto (r1x57MC-ecY) |
 | Motor: no son explosiones | Motor de un auto (r1x57MC-ecY) |
@@ -62,8 +62,8 @@ Cuando salgan, enlazarlos así:
 | Vacunas: ¿te dio gripe? | Vacunas (3ltU_fjEQYs) |
 | Callahan: un pez abrió un agujero | Steven Callahan (3wk4_PR7AYA) |
 | Callahan: ¿qué lo salvó? | Steven Callahan (3wk4_PR7AYA) |
-| Rascacielos: podía caerse | Rascacielos (ID tras programarlo el 22/12) |
-| Rascacielos: la bola del Taipei 101 | Rascacielos (ID tras programarlo el 22/12) |
+| Rascacielos: podía caerse | Rascacielos (_zXju3cYWTA) |
+| Rascacielos: la bola del Taipei 101 | Rascacielos (_zXju3cYWTA) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

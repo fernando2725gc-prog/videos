@@ -86,12 +86,16 @@ Si fueras LeMessurier y descubrieras que tu rascacielos podía caerse… ¿A) lo
 Título: ¿Un rascacielos que PODÍA CAERSE? Lo repararon en secreto 🏙️ #shorts
 Descripción:
 Nueva York, 1978: una probabilidad entre 16 cada año de que un viento lo tumbara. Lo repararon de noche, sin avisar.
-Video completo: https://youtu.be/ID_LARGO
+Video completo: https://youtu.be/_zXju3cYWTA
 #shorts #rascacielos #comofunciona
 
 ### rasca_2_esfera
 Título: La bola de 660 toneladas que salva al Taipei 101 🌀 #shorts
 Descripción:
 Durante el tifón Soudelor se movió un metro, su récord. Así frena el vaivén de la torre.
-Video completo: https://youtu.be/ID_LARGO
+Video completo: https://youtu.be/_zXju3cYWTA
 #shorts #taipei101 #comofunciona
+
+## YouTube
+- Largo: https://youtu.be/_zXju3cYWTA (programado 22/12 08:00 México, postId 710eae73)
+- Shorts en cola: rasca_1_secreto (12966d21), rasca_2_esfera (9650a453)

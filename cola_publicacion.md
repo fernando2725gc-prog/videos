@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 41ddecff-746c-40ac-9618-d12fec7ef8b0 | Pantalla táctil: apretar no sirve | |
-| 7493ad81-369f-49a1-a25e-fd33bdbfe3c6 | Poon Lim: solo en una balsa… y pescó un tiburón | |
 | e265d253-6469-49f9-ae1f-7a4578f268be | Poon Lim: un barco lo vio… y siguió de largo | |
 | 631dff96-a039-4abf-867d-1948360d47b2 | Motor: gasolina premium | |
 | 2a5fcb6b-e5e2-46a7-883b-e59e5e50feae | Motor: no son explosiones | |
@@ -49,4 +47,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-19 | Hachiko: YLwwBdfRMrw (08:00) | Ada primera pregunta: Y9IzQyzkzL0 (13:00) | GPS satélite: fN3ocixBTxU (19:00) |
 | 2026-12-20 | Vacunas: 3ltU_fjEQYs (10:00, el reinicio del servidor impidió las 08:00) | GPS sin Einstein: kSQRp1QV3Ds (13:00) | Alvarenga agua: iyuIB9N5HfU (19:00) |
 | 2026-12-21 | Steven Callahan: 3wk4_PR7AYA (08:00) | Alvarenga palmeras: GVjwLtit1ns (13:00) | Pantalla táctil salchicha: dJvXOf0RXYI (19:00) |
-| 2026-12-22 | Pendiente: Rascacielos (borrador 710eae73) se programa después de las 08:00 UTC del 22/12 (límite diario de vidIQ), junto con los Shorts 41ddecff y 7493ad81 | | |
+| 2026-12-22 | Rascacielos: _zXju3cYWTA (08:00, estilo cinemático) | Pantalla táctil apretar: gIgWeB1GpLU (13:00) | Poon Lim tiburón: RSut_b7Dt9A (19:00) |
