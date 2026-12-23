@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| e265d253-6469-49f9-ae1f-7a4578f268be | Poon Lim: un barco lo vio… y siguió de largo | |
-| 631dff96-a039-4abf-867d-1948360d47b2 | Motor: gasolina premium | |
 | 2a5fcb6b-e5e2-46a7-883b-e59e5e50feae | Motor: no son explosiones | |
 | 1ca4aa4f-ee6b-41b3-8b18-d7abb42b5914 | Hachiko: un perro vivo y su estatua | |
 | b3973a2d-0703-4082-8cbc-50367b9265f5 | Hachiko: su último deseo | |
@@ -50,3 +48,4 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 2026-12-20 | Vacunas: 3ltU_fjEQYs (10:00, el reinicio del servidor impidió las 08:00) | GPS sin Einstein: kSQRp1QV3Ds (13:00) | Alvarenga agua: iyuIB9N5HfU (19:00) |
 | 2026-12-21 | Steven Callahan: 3wk4_PR7AYA (08:00) | Alvarenga palmeras: GVjwLtit1ns (13:00) | Pantalla táctil salchicha: dJvXOf0RXYI (19:00) |
 | 2026-12-22 | Rascacielos: _zXju3cYWTA (08:00, estilo cinemático) | Pantalla táctil apretar: gIgWeB1GpLU (13:00) | Poon Lim tiburón: RSut_b7Dt9A (19:00) |
+| 2026-12-23 | Alexander Selkirk: 3VUXSQnF-N0 (08:00, estilo cinemático + pregunta a mitad del video) | Poon Lim barco: MWnidBCo6Xo (13:00) | Motor premium: D327AtT53qc (19:00) |

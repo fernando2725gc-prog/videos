@@ -64,8 +64,8 @@ Cuando salgan, enlazarlos así:
 | Callahan: ¿qué lo salvó? | Steven Callahan (3wk4_PR7AYA) |
 | Rascacielos: podía caerse | Rascacielos (_zXju3cYWTA) |
 | Rascacielos: la bola del Taipei 101 | Rascacielos (_zXju3cYWTA) |
-| Selkirk: las ratas y los gatos | Alexander Selkirk (largo del 23/12, ID pendiente) |
-| Selkirk: ¿tuvo razón? | Alexander Selkirk (largo del 23/12, ID pendiente) |
+| Selkirk: las ratas y los gatos | Alexander Selkirk (3VUXSQnF-N0) |
+| Selkirk: ¿tuvo razón? | Alexander Selkirk (3VUXSQnF-N0) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

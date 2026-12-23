@@ -89,16 +89,16 @@ Si fueras Selkirk y tu barco hiciera agua… ¿A) te quedas solo en la isla, o B
 Título: Solo en una isla… y las ratas le mordían los pies #shorts
 Descripción:
 Alexander Selkirk, el Robinson Crusoe real, encontró una solución muy ingeniosa.
-Video completo: LINK_LARGO
+Video completo: https://youtu.be/3VUXSQnF-N0
 Voz sintética (IA). #shorts #supervivencia #historiasreales
 
 ### selkirk_2_razon
 Título: Pidió quedarse solo en una isla… ¿tenía razón? #shorts
 Descripción:
 Estaba seguro de que su barco se iba a hundir. Esto fue lo que pasó.
-Video completo: LINK_LARGO
+Video completo: https://youtu.be/3VUXSQnF-N0
 Voz sintética (IA). #shorts #supervivencia #historiasreales
 
 ## YouTube
-- Largo: borrador 250ae880-b7e7-489d-9538-3eadad2be5f6 (upload 7d6210ed, miniatura cf7e3818), para el 23/12 08:00 México.
+- Largo: 3VUXSQnF-N0 (postId 250ae880-b7e7-489d-9538-3eadad2be5f6, miniatura cf7e3818), programado el 23/12 08:00 México.
 - Shorts (al final de la cola): fb799244-0f7f-41f7-825d-3be311d5c7bf (selkirk_1_gatos, upload a4b1cb59) y 6e5f3b21-7d92-4359-9656-0223b32e5025 (selkirk_2_razon, upload b596e874).
