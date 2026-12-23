@@ -8,6 +8,6 @@ SHORTS = [
   "La explicación completa está en mi canal. Y ahora ya sabes…"),
  ("tarjeta_2_plancha", ["¿UNA PLANCHA", "EN TU TARJETA?"],
   "¿Qué tiene que ver una plancha de ropa con la tarjeta que llevas en la cartera?",
-  ["s37", "s38"], "s03",
+  ["s37", "s38"], "s10",
   "El video completo está en mi canal. Y ahora ya sabes…"),
 ]

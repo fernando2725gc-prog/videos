@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 9650a453-5b69-444b-ba6b-5b02d5d7e35e | Rascacielos: la bola de 660 t del Taipei 101 | estilo cinemático + gancho de pregunta |
 | fb799244-0f7f-41f7-825d-3be311d5c7bf | Selkirk: las ratas y los gatos | estilo cinemático + gancho de pregunta |
 | 6e5f3b21-7d92-4359-9656-0223b32e5025 | Selkirk: ¿tuvo razón? | estilo cinemático + gancho de pregunta |
+| 9c5642d4-76b6-4bc4-afec-aaa20db6a477 | Tarjeta: ¿se puede copiar el chip? | cinemático + cierre en bucle |
+| affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
 
 
 ## Programado
