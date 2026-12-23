@@ -49,7 +49,7 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | C9 | El motor de un auto | Miles de explosiones por minuto | hecha (2026-12-17) |
 | C10 | Las vacunas | Cómo entrenan a tu cuerpo | hecha (2026-12-19) |
 | C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | hecha (2026-12-21) |
-| C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | pendiente |
+| C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | hecha (2026-12-23) |
 | C13 | El inodoro | El sifón que funciona sin ninguna pieza móvil | pendiente |
 | C14 | Un submarino | Cómo baja y sube a voluntad | pendiente |
 | C15 | El ascensor | Por qué es casi imposible que caiga | pendiente |

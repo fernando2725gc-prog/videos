@@ -75,13 +75,13 @@ async def tts(text, out):
         except Exception as e:
             print("reintento tts", e); await asyncio.sleep(4)
 
-def make_audio(name, hook, ids, aud, hookvis):
+def make_audio(name, hook, ids, aud, hookvis, cta=CTA):
     OUT = out_dir(SLUG) + "/shorts"; d = f"{OUT}/build/{name}"; os.makedirs(d, exist_ok=True)
     if not os.path.exists(f"{d}/hook.mp3"): asyncio.run(tts(hook, f"{d}/hook.mp3"))
     if not os.path.exists(f"{OUT}/build/cta.mp3"): asyncio.run(tts(CTA, f"{OUT}/build/cta.mp3"))
     # voz con tiempos por palabra para los subtítulos (misma voz y velocidad que la narración)
     g = load(SLUG, "guion"); txt = dict(g.ESCENAS)
-    items = [("hook", hook, "+4%", hookvis)] + [(s, txt[s], "-5%", s) for s in ids] + [("cta", CTA, "+4%", ids[-1])]
+    items = [("hook", hook, "+4%", hookvis)] + [(s, txt[s], "-5%", s) for s in ids] + [("cta", cta, "+4%", ids[-1])]
     segs = []
     for k, text, rate, vis in items:
         base = f"{d}/w_{k}"
@@ -120,11 +120,13 @@ def clip_reader(path, w, h, T):
 
 def render_short(spec):
     global SLUG
-    slug, (name, title, hook, ids, hookvis) = spec
+    slug, sh = spec
+    name, title, hook, ids, hookvis = sh[:5]
+    cta = sh[5] if len(sh) > 5 else CTA   # 6.º campo opcional: cierre propio (p. ej. en bucle con el gancho, 2026-12-23)
     SLUG = slug; OUT = out_dir(SLUG) + "/shorts"; aud = audio_dir(SLUG)
     M = load(SLUG, "escenas")
     import tico as A
-    segs = make_audio(name, hook, ids, aud, hookvis)
+    segs = make_audio(name, hook, ids, aud, hookvis, cta)
     total = sum(s[3] for s in segs)
     hsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080)
     vsurf = cairo.ImageSurface(cairo.FORMAT_ARGB32, VW, VH)
