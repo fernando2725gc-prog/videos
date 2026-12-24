@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 6e5f3b21-7d92-4359-9656-0223b32e5025 | Selkirk: ¿tuvo razón? | estilo cinemático + gancho de pregunta |
 | 9c5642d4-76b6-4bc4-afec-aaa20db6a477 | Tarjeta: ¿se puede copiar el chip? | cinemático + cierre en bucle |
 | affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
+| 6aab7d46-77fd-4498-8192-481e1c79ec80 | Tom Neale: el muelle de seis meses | cinemático + gancho de pregunta + cierre en bucle |
+| e647f48d-2bab-4aa2-aa80-715292650931 | Tom Neale: una familia naufragó en su isla | cinemático + gancho de pregunta + cierre en bucle |
 
 
 ## Programado

@@ -77,4 +77,6 @@ La historia completa: https://youtu.be/<ID>
 #shorts #naufragio #historiasreales
 
 ## YouTube
-(se rellena al programar)
+- Largo: postId 93a90453-f9d6-43e0-9b4c-a0ee21160020 (upload 5fbdcea8, miniatura 9638677b), 25/12 08:00 (se publica tras el reinicio del límite a las 08:00 UTC)
+- Short muelle: postId 6aab7d46-77fd-4498-8192-481e1c79ec80 (upload 4aff47eb), en cola
+- Short naufragio: postId e647f48d-2bab-4aa2-aa80-715292650931 (upload f8466c7b), en cola

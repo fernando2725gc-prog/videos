@@ -3,7 +3,7 @@
 # grupos de 3 palabras en Anton, abajo al centro, la palabra que suena en amarillo.
 # Lo llama tools/ensamblar.py (lo quema en el video) si existen los .json de todas las escenas.
 import os, json
-FONT = "Anton"; SIZE = 74; YEL = "&H0033DBFF&"
+FONT = "Anton"; SIZE = 100; YEL = "&H0033DBFF&"
 
 def chunks(words, text, n=3):
     out, cur, pos = [], [], 0
@@ -53,7 +53,7 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Pal,{FONT},{SIZE},&H00FFFFFF,&H00FFFFFF,&H00100808,&H96000000,0,0,0,0,100,100,1,0,1,6,3,2,80,80,64,1
+Style: Pal,{FONT},{SIZE},&H00FFFFFF,&H00FFFFFF,&H00100808,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,80,80,46,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
