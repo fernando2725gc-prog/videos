@@ -66,6 +66,8 @@ Cuando salgan, enlazarlos así:
 | Rascacielos: la bola del Taipei 101 | Rascacielos (_zXju3cYWTA) |
 | Selkirk: las ratas y los gatos | Alexander Selkirk (3VUXSQnF-N0) |
 | Selkirk: ¿tuvo razón? | Alexander Selkirk (3VUXSQnF-N0) |
+| Tarjeta: ¿se puede copiar el chip? | Pago con tarjeta (VNOCTdZLCX8) |
+| Tarjeta: la plancha de IBM | Pago con tarjeta (VNOCTdZLCX8) |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

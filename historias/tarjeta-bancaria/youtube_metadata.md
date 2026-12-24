@@ -89,16 +89,16 @@ Educación (27)
 Título: ¿Se puede COPIAR el chip de tu tarjeta? 💳 #shorts
 Descripción:
 Cada compra lleva una firma que nunca se repite. Por eso copiarla no sirve.
-Video completo: (enlace del largo)
+Video completo: https://youtu.be/VNOCTdZLCX8
 #shorts #tarjetadecredito #comofunciona
 
 ### tarjeta_2_plancha
 Título: La PLANCHA que inventó la banda de tu tarjeta 💳 #shorts
 Descripción:
 Hacia 1960, en IBM, el pegamento arrugaba la cinta. La solución salió de la tabla de planchar.
-Video completo: (enlace del largo)
+Video completo: https://youtu.be/VNOCTdZLCX8
 #shorts #historia #comofunciona
 
 ## YouTube
-- Largo: borrador 599609ca-81f5-4dd0-bc5b-809d01a96591 (upload bb52b569, miniatura 66d77bb3), para el 24/12 08:00 México
-- Shorts en cola: tarjeta_1_chip (9c5642d4), tarjeta_2_plancha (affe03ed)
+- Largo: https://youtu.be/VNOCTdZLCX8 (programado 24/12 08:00 México, postId 599609ca)
+- Shorts en cola (descripción ya con el enlace): tarjeta_1_chip (9c5642d4), tarjeta_2_plancha (affe03ed)
