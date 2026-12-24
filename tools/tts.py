@@ -1,5 +1,5 @@
 # Genera la narracion de cada escena: python3 tools/tts.py <slug> [velocidad, ej. -5%]
-import sys, os, ssl, asyncio
+import sys, os, ssl, asyncio, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _base import *
 import edge_tts, edge_tts.communicate as ec
@@ -10,8 +10,16 @@ VOZ = "es-MX-JorgeNeural"
 async def one(text, out, rate):
     for a in range(5):
         try:
-            await edge_tts.Communicate(text, VOZ, rate=rate, pitch="-3Hz", proxy=os.environ.get("HTTPS_PROXY")).save(out)
-            if os.path.getsize(out) > 1000: return
+            # voz + tiempos de cada palabra (out.json) para los subtítulos palabra a palabra del largo (desde 2026-12-24)
+            com = edge_tts.Communicate(text, VOZ, rate=rate, pitch="-3Hz", boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
+            words = []
+            with open(out, "wb") as fa:
+                async for ch in com.stream():
+                    if ch["type"] == "audio": fa.write(ch["data"])
+                    elif ch["type"] == "WordBoundary":
+                        words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
+            if os.path.getsize(out) > 1000:
+                json.dump(words, open(out[:-4] + ".json", "w"), ensure_ascii=False); return
         except Exception as e:
             print("reintento", os.path.basename(out), e)
         await asyncio.sleep(5)
