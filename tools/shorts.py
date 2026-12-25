@@ -17,14 +17,14 @@ async def tts_words(text, out, rate):
     ec._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
     for a in range(4):
         try:
-            com = edge_tts.Communicate(text, "es-MX-JorgeNeural", rate=rate, pitch="-3Hz", boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
+            com = edge_tts.Communicate(text, VOZ, rate=rate, pitch=TONO, boundary="WordBoundary", proxy=os.environ.get("HTTPS_PROXY"))
             words = []
             with open(out + ".mp3", "wb") as fa:
                 async for ch in com.stream():
                     if ch["type"] == "audio": fa.write(ch["data"])
                     elif ch["type"] == "WordBoundary":
                         words.append((ch["offset"] / 1e7, (ch["offset"] + ch["duration"]) / 1e7, ch["text"]))
-            json.dump(words, open(out + ".json", "w"), ensure_ascii=False); return
+            json.dump(words, open(out + ".json", "w"), ensure_ascii=False); pulir(out + ".mp3"); return
         except Exception as e:
             print("reintento tts", e); await asyncio.sleep(4)
 
@@ -71,7 +71,7 @@ async def tts(text, out):
     ec._SSL_CTX = ssl.create_default_context(cafile="/root/.ccr/ca-bundle.crt")
     for a in range(4):
         try:
-            await edge_tts.Communicate(text, "es-MX-JorgeNeural", rate="+4%", pitch="-3Hz", proxy=os.environ.get("HTTPS_PROXY")).save(out); return
+            await edge_tts.Communicate(text, VOZ, rate="+4%", pitch=TONO, proxy=os.environ.get("HTTPS_PROXY")).save(out); pulir(out); return
         except Exception as e:
             print("reintento tts", e); await asyncio.sleep(4)
 
