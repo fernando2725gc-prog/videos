@@ -68,8 +68,8 @@ Cuando salgan, enlazarlos así:
 | Selkirk: ¿tuvo razón? | Alexander Selkirk (3VUXSQnF-N0) |
 | Tarjeta: ¿se puede copiar el chip? | Pago con tarjeta (VNOCTdZLCX8) |
 | Tarjeta: la plancha de IBM | Pago con tarjeta (VNOCTdZLCX8) |
-| Tom Neale: el muelle de seis meses | Tom Neale (ID del 25/12) |
-| Tom Neale: una familia naufragó en su isla | Tom Neale (ID del 25/12) |
+| Tom Neale: el muelle de seis meses | Tom Neale https://youtu.be/ftzdAHy_W3k |
+| Tom Neale: una familia naufragó en su isla | Tom Neale https://youtu.be/ftzdAHy_W3k |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,
