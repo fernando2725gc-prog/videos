@@ -23,6 +23,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
 | 6aab7d46-77fd-4498-8192-481e1c79ec80 | Tom Neale: el muelle de seis meses | cinemático + gancho de pregunta + cierre en bucle |
 | e647f48d-2bab-4aa2-aa80-715292650931 | Tom Neale: una familia naufragó en su isla | cinemático + gancho de pregunta + cierre en bucle |
+| edb72865-a160-4aff-916c-edb41fb5f3dc | Inodoro: ¿empuja o jala? | cinemático + gancho de pregunta + cierre en bucle (falta el enlace del largo) |
+| 420018c7-e5f4-4eac-993e-1e144dbcec2b | Inodoro: ¿por qué bajar la tapa? | cinemático + gancho de pregunta + cierre en bucle (falta el enlace del largo) |
 
 
 ## Programado
