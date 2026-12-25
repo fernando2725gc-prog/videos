@@ -13,44 +13,44 @@ En este video vemos qué pasa realmente dentro de un inodoro (excusado, WC o ret
 
 ⏱️ Capítulos
 0:00 El agua no empuja: jala
-0:18 Cero piezas que se mueven
-0:35 La tapa y una palabra
-0:47 Pieza por pieza
-0:55 Tanque y taza
-1:14 Lo que hay dentro del tanque
-1:31 El tapón o sapito
-1:50 Los agujeritos del borde
-2:08 La curva en S escondida
-2:26 Siempre al mismo nivel
-2:43 Se llena la bajada
-2:59 El sifón: como una manguera
-3:14 El gorgoteo
-3:33 Arrastre vs sifónico
-3:52 El tapón se cierra
-4:09 El flotador
-4:29 El tubito de relleno
-4:44 El rebosadero
-4:59 ¿Abriste el tanque alguna vez?
-5:10 El sello de agua
-5:27 Por qué huele un baño sin usar
-5:44 Harington, 1596
-6:02 Cumming, 1775: la patente
-6:24 El mito de Thomas Crapper
-6:42 Casi el 30 % del agua de casa
-6:56 De 26 a menos de 5 litros
-7:17 Los chorros que apuntan
-7:33 La doble descarga (1980)
-7:51 La fuga silenciosa
-8:08 La prueba del colorante
-8:24 Toallitas y la masa de Londres
-8:46 El mito de Coriolis
-9:04 Láseres verdes: la nube invisible
-9:23 Primero la tapa, luego la palanca
-9:40 Inodoro = sin olor
-9:58 3.500 millones sin saneamiento
-10:15 Resumen en 5 pasos
-10:34 ¿El papel al inodoro o al bote?
-10:48 Despedida
+0:20 Cero piezas que se mueven
+0:38 La tapa y una palabra
+0:52 Pieza por pieza
+1:01 Tanque y taza
+1:22 Lo que hay dentro del tanque
+1:41 El tapón o sapito
+2:03 Los agujeritos del borde
+2:23 La curva en S escondida
+2:42 Siempre al mismo nivel
+3:01 Se llena la bajada
+3:19 El sifón: como una manguera
+3:36 El gorgoteo
+3:57 Arrastre vs sifónico
+4:18 El tapón se cierra
+4:36 El flotador
+4:59 El tubito de relleno
+5:17 El rebosadero
+5:33 ¿Abriste el tanque alguna vez?
+5:46 El sello de agua
+6:05 Por qué huele un baño sin usar
+6:24 Harington, 1596
+6:44 Cumming, 1775: la patente
+7:08 El mito de Thomas Crapper
+7:29 Casi el 30 % del agua de casa
+7:45 De 26 a menos de 5 litros
+8:08 Los chorros que apuntan
+8:26 La doble descarga (1980)
+8:47 La fuga silenciosa
+9:06 La prueba del colorante
+9:24 Toallitas y la masa de Londres
+9:47 El mito de Coriolis
+10:09 Láseres verdes: la nube invisible
+10:30 Primero la tapa, luego la palanca
+10:49 Inodoro = sin olor
+11:09 3.500 millones sin saneamiento
+11:28 Resumen en 5 pasos
+11:47 ¿El papel al inodoro o al bote?
+12:03 Despedida
 
 ▶️ Mira también:
 Cómo funciona un pago con tarjeta: https://youtu.be/VNOCTdZLCX8
@@ -100,5 +100,5 @@ Video completo: ENLACE_LARGO
 #shorts #inodoro #comofunciona
 
 ## YouTube
-- Largo: borrador 2429ce86 (miniatura b9ea91a9, upload 7fa72675), se programa para el 26/12 08:00 México en cuanto se reinicie el límite diario de vidIQ (08:00 UTC).
+- Largo: borrador 2429ce86 (miniatura b9ea91a9; video rehecho con la voz de Jorge, 12:16), se programa para el 26/12 08:00 México en cuanto se reinicie el límite diario de vidIQ (08:00 UTC).
 - Shorts en cola: inodoro_1_sifon (edb72865), inodoro_2_tapa (420018c7); al tener el ID del largo, cambiar "Video completo en el canal…" por el enlace.
