@@ -137,3 +137,10 @@ La cueva de Tailandia (miniatura v2, 11/12), Internet bajo el mar (12/12) y Ada 
 3. El público se volvió más masculino (71 %) y algo mayor (45+ = 33 %), como el de los canales de ciencia.
 
 **Cambio de esta semana (uno)**: los "cómo funciona" llevan un **gancho histórico real** (un suceso con fecha y lugar que explica el porqué técnico, como Oklo o los cables de 1929), en el largo y en los dos Shorts. Empieza con el rascacielos (22/12): el Citicorp Center de 1978. Medir el próximo lunes: vistas de los Shorts del rascacielos frente a la media de los de supervivencia (~100) y de los de ciencia (~900).
+
+## Calificación pedida por el usuario (sábado 2026-12-26, 28/11-25/12, 5 créditos)
+
+- Top 40 videos: unas 19.600 vistas en 4 semanas, **26 suscriptores** y **4 comentarios**. Conversión muy baja (~1 suscriptor por cada 750 vistas).
+- **Shorts**: techo de ~600-1.200 vistas cada uno (YouTube los prueba y no los empuja más). Mejores: 5NLRpKpiOVI 1.201, Oklo 1.158, Violet 1.092, Ada 1.059 (111 % visto), cables 1929 1.058. Los de 13-25 s retienen 40-60 %; solo Ada (111 %) y microondas chocolate (91 %) pasan del 90 %.
+- **Largos**: casi sin distribución. Avión 177, aire acondicionado 138, BqvtWlJfFoY 113, Onoda 81, Shackleton 62, microondas 60, Callahan 50; todos los demás (Selkirk, rascacielos, tarjeta, Hachiko, Tom Neale…) por debajo de 50. Cuando alguien entra, se queda: 3-7 min de media y 38-58 % visto, que está bien.
+- Conclusión: el problema no es la retención sino la **distribución** (YouTube no muestra los largos) y la **conversión** (los Shorts no llevan a suscribirse ni a los largos).
