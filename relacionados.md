@@ -70,8 +70,8 @@ Cuando salgan, enlazarlos así:
 | Tarjeta: la plancha de IBM | Pago con tarjeta (VNOCTdZLCX8) |
 | Tom Neale: el muelle de seis meses | Tom Neale https://youtu.be/ftzdAHy_W3k |
 | Tom Neale: una familia naufragó en su isla | Tom Neale https://youtu.be/ftzdAHy_W3k |
-| Inodoro: ¿empuja o jala? | Inodoro (enlace cuando tenga ID) |
-| Inodoro: ¿por qué bajar la tapa? | Inodoro (enlace cuando tenga ID) |
+| Inodoro: ¿empuja o jala? | Inodoro https://youtu.be/zX77d3DxXrA |
+| Inodoro: ¿por qué bajar la tapa? | Inodoro https://youtu.be/zX77d3DxXrA |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

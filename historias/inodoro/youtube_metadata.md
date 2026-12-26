@@ -89,16 +89,16 @@ En tu casa, ¿el papel va 🚽 al inodoro o 🗑️ al bote? Y dime de qué paí
 Título: ¿Tu inodoro EMPUJA o JALA el agua? 🚽 #shorts
 Descripción:
 No tiene motores ni bombas: un sifón jala toda el agua en segundos.
-Video completo: ENLACE_LARGO
+Video completo: https://youtu.be/zX77d3DxXrA
 #shorts #inodoro #comofunciona
 
 ### inodoro_2_tapa
 Título: ¿Por qué BAJAR LA TAPA antes de jalar? 🚽 #shorts
 Descripción:
 Con láseres verdes vieron la nube de gotitas que sale de un inodoro sin tapa.
-Video completo: ENLACE_LARGO
+Video completo: https://youtu.be/zX77d3DxXrA
 #shorts #inodoro #comofunciona
 
 ## YouTube
-- Largo: borrador 2429ce86 (miniatura b9ea91a9; video rehecho con la voz de Jorge, 12:16), se programa para el 26/12 08:00 México en cuanto se reinicie el límite diario de vidIQ (08:00 UTC).
-- Shorts en cola: inodoro_1_sifon (edb72865), inodoro_2_tapa (420018c7); al tener el ID del largo, cambiar "Video completo en el canal…" por el enlace.
+- Largo: https://youtu.be/zX77d3DxXrA (programado 26/12 08:00 México, postId 2429ce86, voz Jorge, 12:16)
+- Shorts en cola (descripción ya con el enlace): inodoro_1_sifon (edb72865), inodoro_2_tapa (420018c7)
