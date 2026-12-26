@@ -1,7 +1,7 @@
 # Cola de publicación en YouTube (vía vidIQ)
 
-Plan diario (aprobado por el usuario): **1 video largo + 2 Shorts al día**, en público y programados.
-- Video largo: **08:00** hora de México (America/Mexico_City) del día siguiente a su producción.
+Plan (aprobado por el usuario el 2026-12-26): **video largo lunes, miércoles y viernes + 2 Shorts todos los días**, en público y programados.
+- Video largo: **08:00** hora de México (America/Mexico_City) del día siguiente a su producción (se produce domingo, martes y jueves). Cada largo deja 4 Shorts en la cola.
 - Shorts: **13:00** y **19:00** del mismo día.
 - Se programan con `privacyStatus` "public" + `publishAt`: el video sube privado y YouTube lo hace público a esa hora.
 - Límite: 3 subidas a YouTube al día (vidIQ gratis y canal sin verificar). Una corrida diaria = 3 subidas, nada más.
