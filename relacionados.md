@@ -72,6 +72,10 @@ Cuando salgan, enlazarlos así:
 | Tom Neale: una familia naufragó en su isla | Tom Neale https://youtu.be/ftzdAHy_W3k |
 | Inodoro: ¿empuja o jala? | Inodoro https://youtu.be/zX77d3DxXrA |
 | Inodoro: ¿por qué bajar la tapa? | Inodoro https://youtu.be/zX77d3DxXrA |
+| Submarino: ¿cómo baja sin motor? | Submarino https://youtu.be/ptUSIZkXBks |
+| Submarino: ¡crac! a 9.000 m (Trieste) | Submarino https://youtu.be/ptUSIZkXBks |
+| Submarino: un submarino en una botella | Submarino https://youtu.be/ptUSIZkXBks |
+| Submarino: ¿flotaba con gasolina? | Submarino https://youtu.be/ptUSIZkXBks |
 
 ## Otros ajustes de alcance que solo se hacen en YouTube Studio
 1. **Listas de reproducción**: "Historias reales de supervivencia" (Juliane, Shackleton, Violet, Apolo 13, Onoda,

@@ -51,7 +51,7 @@ Plan del 2026-12-26: es el único formato (las historias están en pausa). Desde
 | C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | hecha (2026-12-21) |
 | C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | hecha (2026-12-23) |
 | C13 | El inodoro | El sifón que funciona sin ninguna pieza móvil | hecha (2026-12-25) |
-| C14 | Un submarino | Cómo baja y sube a voluntad | pendiente | Sumergible Titan, junio de 2023 (implosión cerca del Titanic; con sobriedad, solo la física de la presión) + contrapunto del batiscafo Trieste en la fosa de las Marianas, 1960 |
+| C14 | Un submarino | Cómo baja y sube a voluntad | hecha (2026-12-27) | Sumergible Titan, junio de 2023 (implosión cerca del Titanic; con sobriedad, solo la física de la presión) + contrapunto del batiscafo Trieste en la fosa de las Marianas, 1960 |
 | C15 | El ascensor | Por qué es casi imposible que caiga | pendiente | Betty Lou Oliver sobrevivió a la caída de un ascensor del Empire State en 1945, tras el choque de un bombardero B-25 + la demostración del freno de Otis en Nueva York, 1854 |
 | C16 | La batería del celular | Iones que viajan de un lado a otro | pendiente | Galaxy Note 7: el retiro mundial de 2016 por baterías que se incendiaban |
 | C17 | Cómo vemos los colores | El color lo inventa tu cerebro | pendiente | "El vestido" azul y negro o blanco y dorado, febrero de 2015 |
