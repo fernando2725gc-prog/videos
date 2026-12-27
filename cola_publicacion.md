@@ -12,17 +12,23 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
 | 12966d21-490b-439b-9854-c40403d931f8 | Rascacielos: podía caerse (Citicorp 1978) | estilo cinemático + gancho de pregunta |
 | 9650a453-5b69-444b-ba6b-5b02d5d7e35e | Rascacielos: la bola de 660 t del Taipei 101 | estilo cinemático + gancho de pregunta |
-| fb799244-0f7f-41f7-825d-3be311d5c7bf | Selkirk: las ratas y los gatos | estilo cinemático + gancho de pregunta |
-| 6e5f3b21-7d92-4359-9656-0223b32e5025 | Selkirk: ¿tuvo razón? | estilo cinemático + gancho de pregunta |
 | 9c5642d4-76b6-4bc4-afec-aaa20db6a477 | Tarjeta: ¿se puede copiar el chip? | cinemático + cierre en bucle |
 | affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
-| 6aab7d46-77fd-4498-8192-481e1c79ec80 | Tom Neale: el muelle de seis meses | cinemático + gancho de pregunta + cierre en bucle |
-| e647f48d-2bab-4aa2-aa80-715292650931 | Tom Neale: una familia naufragó en su isla | cinemático + gancho de pregunta + cierre en bucle |
 | edb72865-a160-4aff-916c-edb41fb5f3dc | Inodoro: ¿empuja o jala? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 420018c7-e5f4-4eac-993e-1e144dbcec2b | Inodoro: ¿por qué bajar la tapa? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
+
+### Reserva: Shorts de historias (plan del 2026-12-26: solo se usan si la cola de arriba queda vacía)
+Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA, no aquí.
+
+| postId | Short | Nota |
+|---|---|---|
+| c38efd1d-faec-4134-bbbf-8a9d460429f1 | Callahan: ¿qué lo salvó tras 76 días? | gancho de pregunta + ilustración IA |
+| fb799244-0f7f-41f7-825d-3be311d5c7bf | Selkirk: las ratas y los gatos | estilo cinemático + gancho de pregunta |
+| 6e5f3b21-7d92-4359-9656-0223b32e5025 | Selkirk: ¿tuvo razón? | estilo cinemático + gancho de pregunta |
+| 6aab7d46-77fd-4498-8192-481e1c79ec80 | Tom Neale: el muelle de seis meses | cinemático + gancho de pregunta + cierre en bucle |
+| e647f48d-2bab-4aa2-aa80-715292650931 | Tom Neale: una familia naufragó en su isla | cinemático + gancho de pregunta + cierre en bucle |
 
 
 ## Programado
