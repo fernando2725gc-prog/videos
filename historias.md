@@ -34,10 +34,10 @@ Orden ajustado otra vez el 2026-12-13 por el benchmarking (`metricas.md`): en es
 
 ## Cómo funcionan las cosas (formato explicativo, `kit/explicar.py`)
 
-Se alterna con las historias reales: si el último video hecho fue una historia, toca uno de esta lista, y al revés.
+Plan del 2026-12-26: es el único formato (las historias están en pausa). Desde el 2026-12-27 (idea del usuario: "situaciones pasadas que generaron tendencia"), cada tema se ancla a un **suceso pasado que fue viral o noticia mundial** (columna "Suceso viral"), que va en el título, la miniatura y los primeros 30 s, y luego se explica la tecnología. Reglas: verificar fecha, lugar y cifras con fuentes fiables; nada de rumores ni chismes; nunca fotos de personas reales; si hubo víctimas, sobriedad total (sin recreaciones de las víctimas ni de sus últimos momentos) y centrarse en la física o la técnica.
 
-| # | Tema | Gancho | Estado |
-|---|---|---|---|
+| # | Tema | Gancho | Estado | Suceso viral |
+|---|---|---|---|---|
 | C1 | El refrigerador | No produce frío: saca el calor de adentro y lo tira afuera | demo (2026-12-01) |
 | C2 | El aire acondicionado | Por qué afuera sale aire caliente | hecha (2026-12-03) |
 | C3 | Un avión de 400 toneladas | Cómo se sostiene en el aire | hecha (2026-12-05) |
@@ -51,6 +51,14 @@ Se alterna con las historias reales: si el último video hecho fue una historia,
 | C11 | Un rascacielos | Por qué no se cae con el viento ni con un terremoto | hecha (2026-12-21) |
 | C12 | La tarjeta bancaria | Qué pasa en los dos segundos que tarda un pago | hecha (2026-12-23) |
 | C13 | El inodoro | El sifón que funciona sin ninguna pieza móvil | hecha (2026-12-25) |
-| C14 | Un submarino | Cómo baja y sube a voluntad | pendiente |
-| C15 | El ascensor | Por qué es casi imposible que caiga | pendiente |
-| C16 | La batería del celular | Iones que viajan de un lado a otro | pendiente |
+| C14 | Un submarino | Cómo baja y sube a voluntad | pendiente | Sumergible Titan, junio de 2023 (implosión cerca del Titanic; con sobriedad, solo la física de la presión) + contrapunto del batiscafo Trieste en la fosa de las Marianas, 1960 |
+| C15 | El ascensor | Por qué es casi imposible que caiga | pendiente | Betty Lou Oliver sobrevivió a la caída de un ascensor del Empire State en 1945, tras el choque de un bombardero B-25 + la demostración del freno de Otis en Nueva York, 1854 |
+| C16 | La batería del celular | Iones que viajan de un lado a otro | pendiente | Galaxy Note 7: el retiro mundial de 2016 por baterías que se incendiaban |
+| C17 | Cómo vemos los colores | El color lo inventa tu cerebro | pendiente | "El vestido" azul y negro o blanco y dorado, febrero de 2015 |
+| C18 | Cómo oímos | El cerebro elige qué escuchar | pendiente | "Yanny o Laurel", mayo de 2018 |
+| C19 | Un portacontenedores | Un edificio flotante de 400 metros | pendiente | Ever Given atascado en el canal de Suez, marzo de 2021 |
+| C20 | La red eléctrica | La luz se produce en el mismo segundo en que se gasta | pendiente | Apagón de Texas, febrero de 2021 |
+| C21 | Cómo funciona internet por dentro (DNS y rutas) | Una agenda de direcciones mundial | pendiente | Caída de Facebook, WhatsApp e Instagram, 4 de octubre de 2021 |
+| C22 | Las actualizaciones de software | Por qué un archivo puede tumbar millones de computadoras | pendiente | Fallo de CrowdStrike, julio de 2024 (aeropuertos y bancos) |
+| C23 | La resonancia en los puentes | Un viento suave puede destruir un puente | pendiente | Puente de Tacoma Narrows, 1940 (el video que se hizo famoso) |
+| C24 | La realidad aumentada y el GPS del celular | Cómo el teléfono sabe hacia dónde miras | pendiente | Fiebre de Pokémon GO, julio de 2016 |
