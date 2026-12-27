@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 12966d21-490b-439b-9854-c40403d931f8 | Rascacielos: podía caerse (Citicorp 1978) | estilo cinemático + gancho de pregunta |
-| 9650a453-5b69-444b-ba6b-5b02d5d7e35e | Rascacielos: la bola de 660 t del Taipei 101 | estilo cinemático + gancho de pregunta |
 | 9c5642d4-76b6-4bc4-afec-aaa20db6a477 | Tarjeta: ¿se puede copiar el chip? | cinemático + cierre en bucle |
 | affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
 | edb72865-a160-4aff-916c-edb41fb5f3dc | Inodoro: ¿empuja o jala? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
@@ -58,3 +56,4 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-24 | Pago con tarjeta: VNOCTdZLCX8 (08:00, cinemático + Shorts en bucle) | Motor no son explosiones: f93FtWZGyiM (13:00) | Hachiko vivo y estatua: yOuE9ZYfpFY (19:00) |
 | 2026-12-25 | Tom Neale: ftzdAHy_W3k (08:00, subtítulos palabra a palabra en el largo) | Hachiko último deseo: 84IjQD36bqg (13:00) | Vacunas 22 niños: 0MbsJs5MwXk (19:00) |
 | 2026-12-26 | Inodoro: zX77d3DxXrA (08:00, voz Jorge + miniatura "NO EMPUJA / JALA") | Vacunas gripe: 1pljNPxAcWs (13:00) | Callahan 43 días: hmN__Cw2cUg (19:00) |
+| 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
