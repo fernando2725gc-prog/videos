@@ -64,4 +64,4 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-26 | Inodoro: zX77d3DxXrA (08:00, voz Jorge + miniatura "NO EMPUJA / JALA") | Vacunas gripe: 1pljNPxAcWs (13:00) | Callahan 43 días: hmN__Cw2cUg (19:00) |
 | 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
 | 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip: pi41qAU-fnU (13:00) | Tarjeta plancha IBM: rfc3eq_c2l8 (19:00) |
-| 2026-12-28 (extra) | BTK (caso real, pedido del usuario): NpC1STvFOGg (18:00) | | |
+| 2026-12-28 (extra) | BTK (caso real, pedido del usuario): NpC1STvFOGg (publicado ya a las 11:32 por pedido del usuario; estaba a las 18:00) | | |
