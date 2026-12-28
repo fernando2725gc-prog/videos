@@ -59,4 +59,4 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-25 | Tom Neale: ftzdAHy_W3k (08:00, subtítulos palabra a palabra en el largo) | Hachiko último deseo: 84IjQD36bqg (13:00) | Vacunas 22 niños: 0MbsJs5MwXk (19:00) |
 | 2026-12-26 | Inodoro: zX77d3DxXrA (08:00, voz Jorge + miniatura "NO EMPUJA / JALA") | Vacunas gripe: 1pljNPxAcWs (13:00) | Callahan 43 días: hmN__Cw2cUg (19:00) |
 | 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
-| 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip (9c5642d4, 13:00) | Tarjeta plancha IBM (affe03ed, 19:00) |
+| 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip: pi41qAU-fnU (13:00) | Tarjeta plancha IBM (affe03ed, 19:00): YouTube dio "rateLimitExceeded", vidIQ lo reintenta; revisar en la corrida de las 13:13 |
