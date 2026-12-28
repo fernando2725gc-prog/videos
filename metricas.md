@@ -144,3 +144,25 @@ La cueva de Tailandia (miniatura v2, 11/12), Internet bajo el mar (12/12) y Ada 
 - **Shorts**: techo de ~600-1.200 vistas cada uno (YouTube los prueba y no los empuja más). Mejores: 5NLRpKpiOVI 1.201, Oklo 1.158, Violet 1.092, Ada 1.059 (111 % visto), cables 1929 1.058. Los de 13-25 s retienen 40-60 %; solo Ada (111 %) y microondas chocolate (91 %) pasan del 90 %.
 - **Largos**: casi sin distribución. Avión 177, aire acondicionado 138, BqvtWlJfFoY 113, Onoda 81, Shackleton 62, microondas 60, Callahan 50; todos los demás (Selkirk, rascacielos, tarjeta, Hachiko, Tom Neale…) por debajo de 50. Cuando alguien entra, se queda: 3-7 min de media y 38-58 % visto, que está bien.
 - Conclusión: el problema no es la retención sino la **distribución** (YouTube no muestra los largos) y la **conversión** (los Shorts no llevan a suscribirse ni a los largos).
+
+## Revisión semanal (lunes 2026-12-28, semana 21-27/12, 10 créditos: solo quedan 11 hasta el 7/1)
+
+**Top de la semana (vistas / con interacción / min vistos / % visto / suscriptores)**
+| Video | Tipo | Vistas | Engaged | Min | % visto | Subs |
+|---|---|---|---|---|---|---|
+| Poon Lim tiburón (RSut_b7Dt9A) | Short historia | 899 | 440 | 164 | 41 % | 1 |
+| Hachiko vivo y estatua (yOuE9ZYfpFY) | Short historia | 857 | 367 | 124 | 37 % | 1 |
+| Motor premium (D327AtT53qc) | Short cómo funciona | 756 | 330 | 224 | 74 % | 2 |
+| Pantalla táctil apretar (gIgWeB1GpLU) | Short cómo funciona | 661 | 291 | 83 | 30 % | 1 |
+| Pantalla táctil salchicha (dJvXOf0RXYI) | Short cómo funciona | 390 | 134 | 59 | 44 % | 0 |
+| Tom Neale (ftzdAHy_W3k) | largo | 56 | 33 | **329** | 42 % | 1 |
+| Steven Callahan (3wk4_PR7AYA) | largo | 50 | 39 | **220** | 38 % | 0 |
+
+**Fuentes de tráfico (todo el canal)**: feed de Shorts 4.564 vistas (22 s de media); sugeridos 120 vistas pero **649 min** (5:17 de media, 42 %); búsqueda 89 (37 s); suscriptores 23; **del Short al largo (SHORTS_CONTENT_LINKS) solo 2 vistas**; página principal 0.
+
+**Conclusiones**
+1. Los Shorts siguen en su techo de 400-900 vistas, ahora también los de historias con un dato fuerte (Poon Lim, Hachiko). El que más retiene es el de motor premium (74 %).
+2. Los largos tienen pocas vistas, pero quien entra desde "sugeridos" se queda más de 5 minutos: Tom Neale dio más minutos que cualquier Short.
+3. El puente Short → largo no funciona: 4.564 vistas de Shorts dejaron solo 2 vistas en los largos. El enlace de la descripción del Short casi no se ve.
+
+**Cambio de esta semana (uno)**: conectar cada Short con su largo con la función **"Video relacionado"** de YouTube Studio (el enlace aparece encima del título del Short y se puede tocar). vidIQ no puede ponerlo: lo hace el usuario al publicarse cada Short (lista en `relacionados.md`). Además, la última frase de cada Short dice el tema del largo ("el caso completo del Zodiaco está en mi canal"). Medir el lunes 2027-01-04: vistas desde SHORTS_CONTENT_LINKS (hoy 2) y vistas de los largos BTK y Zodiaco.
