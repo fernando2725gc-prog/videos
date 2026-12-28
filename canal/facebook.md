@@ -1,0 +1,34 @@
+# Página de Facebook (desde 2026-12-28, pedido del usuario: "empecemos con la página de Facebook")
+
+Objetivo: repartir los mismos 2 Shorts diarios como Reels en Facebook (público adulto latinoamericano) y, si crece,
+pedir la monetización (Ecuador está en la lista de países de "Contenido monetizable", por invitación).
+Prueba de 2 semanas (hasta el 2027-01-11); luego se decide si se suma TikTok con una cuenta propia (nunca SABOR VITAL).
+
+## 1. Crear la página (la crea el usuario, desde su perfil personal de Facebook)
+Facebook → Menú → Páginas → **Crear nueva página**.
+- **Nombre**: `Mente en sistema · Casos reales`
+- **Categoría**: `Creador de contenido digital` (y si deja una segunda: `Canal de video`)
+- **Biografía** (≤ 255 caracteres):
+  > Casos reales contados con hechos verificados: cómo los atraparon, la pista que los delató y la ciencia que resolvió el caso. También, cómo funcionan las cosas. Historias nuevas cada día. Videos completos en YouTube: Mente en sistema.
+- **Foto de perfil**: `salida/canal/facebook_perfil.jpg` (1080x1080)
+- **Portada**: `salida/canal/facebook_portada.jpg` (1640x924; en la computadora se ve la franja central)
+- **Botón de acción**: "Ver video" o "Más información" → enlace al canal https://www.youtube.com/@mentesistema_17
+- Configuración → Profesional: activar el **modo profesional** si lo ofrece, para ver estadísticas y monetización.
+El arte se regenera con `python3 canal/facebook_arte.py`.
+
+## 2. Conectarla a vidIQ
+Con `vidiq_social_account_connect` (platform `FACEBOOK_PAGES`): el usuario abre el enlace, elige la página y acepta.
+Comprobar con `vidiq_social_account_list` (canPublish true). No mezclar con el TikTok de SABOR VITAL.
+
+## 3. Qué se publica
+- Los mismos 2 Shorts del día como Reels (13:00 y 19:00, hora de México), con texto corto propio de Facebook:
+  1 línea de gancho + "Caso completo en YouTube: Mente en sistema" + 3 hashtags (#casosreales #historiareal #tema).
+- Sin enlaces en el texto principal los primeros días (Facebook reparte menos las publicaciones con enlaces externos);
+  el enlace va en el primer comentario si se puede.
+- Etiqueta de IA: la narración es voz sintética; activar "Información de IA" si Facebook lo pide.
+- Primero se prueba si el cupo gratis de vidIQ (3 subidas/día) deja reutilizar el archivo ya subido para YouTube.
+  Si no cabe, se alternan días.
+
+## 4. Qué medir (lunes 2027-01-04 y 2027-01-11)
+Vistas de 3 s y de 1 min por Reel, seguidores nuevos, y si algún Reel pasa de 10.000 vistas.
+Monetización: Meta Business Suite → Monetización (dice si la página ya es elegible o qué falta).
