@@ -18,6 +18,10 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | 17afb642-7e18-480b-bbdb-c516ee88366c | Submarino: ¡crac! a 9.000 m (Trieste) | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 3663aa18-9f3b-46d0-a380-1719eda51842 | Submarino: un submarino en una botella | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | ff7742f9-c217-4c77-969a-619876068558 | Submarino: ¿flotaba con gasolina? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
+| 770b1aa4-ed9a-4162-87b7-f51da00bcf67 | BTK: un disquete lo delató | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
+| f2f97ede-388d-4216-aa92-8587eda6d768 | BTK: la policía le mintió | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
+| fda64299-f192-4a94-9baa-dd406b7635a8 | BTK: ¿tus fotos dicen dónde estabas? | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
+| 92d4f9d5-c4fe-4a31-9a16-e8eaa5a829df | BTK: el ADN de tu familia | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
 
 ### Reserva: Shorts de historias (plan del 2026-12-26: solo se usan si la cola de arriba queda vacía)
 Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA, no aquí.

@@ -106,3 +106,4 @@ Caso completo: https://youtu.be/NpC1STvFOGg
 
 ## YouTube
 - Largo: https://youtu.be/NpC1STvFOGg (postId a13e2eaa-e737-4a1b-a179-947a40234209), público el lunes 2026-12-28 a las 18:00 (México), por pedido del usuario. Miniatura A subida; la B (miniatura_b.jpg) para Probar y comparar.
+- Shorts (borradores en la cola): btk_1_disquete 770b1aa4, btk_2_trampa f2f97ede, btk_3_tus_fotos fda64299, btk_4_adn 92d4f9d5.
