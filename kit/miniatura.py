@@ -263,3 +263,23 @@ def corner_tag(c, s="HISTORIA REAL", x=40, y=36, size=54, bg=HOT, fg=PAPER):
     rgb(c, bg); c.rectangle(x, y, w, h); c.fill()
     rgb(c, fg); c.move_to(x + 22, y + h / 2 - e.height / 2 - e.y_bearing); c.show_text(s)
     c.restore()
+
+
+def silueta(c, x, y, h, col=(0.03, 0.03, 0.06), rim=(1.0, 0.75, 0.35), rim_a=0.85, hat=False):
+    """Silueta genérica de busto (cabeza y hombros) para los casos reales: nunca la cara real.
+    (x, y) = centro de la base; h = alto total. rim = luz de contorno cálida detrás."""
+    s = h / 1000.0
+    def shape():
+        c.new_path()
+        c.move_to(x - 430 * s, y); c.curve_to(x - 420 * s, y - 260 * s, x - 300 * s, y - 360 * s, x - 120 * s, y - 400 * s)
+        c.curve_to(x - 90 * s, y - 440 * s, x - 95 * s, y - 470 * s, x - 110 * s, y - 520 * s)
+        c.curve_to(x - 200 * s, y - 640 * s, x - 190 * s, y - 960 * s, x, y - 970 * s)
+        c.curve_to(x + 190 * s, y - 960 * s, x + 200 * s, y - 640 * s, x + 110 * s, y - 520 * s)
+        c.curve_to(x + 95 * s, y - 470 * s, x + 90 * s, y - 440 * s, x + 120 * s, y - 400 * s)
+        c.curve_to(x + 300 * s, y - 360 * s, x + 420 * s, y - 260 * s, x + 430 * s, y); c.close_path()
+        if hat:
+            c.rectangle(x - 260 * s, y - 900 * s, 520 * s, 40 * s)
+            c.rectangle(x - 170 * s, y - 1080 * s, 340 * s, 190 * s)
+    shape(); c.set_line_width(26 * s); rgb(c, rim, rim_a * 0.35); c.stroke()
+    shape(); c.set_line_width(10 * s); rgb(c, rim, rim_a); c.stroke()
+    shape(); rgb(c, col); c.fill()

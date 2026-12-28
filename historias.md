@@ -41,7 +41,7 @@ Referencia que mandó el usuario: "Así murieron los asesinos en serie más busc
 Reglas: hechos verificados en fuentes oficiales (FBI, tribunales, policía, prensa seria); nada de violencia gráfica ni recreación del crimen;
 víctimas con respeto (sin detalles morbosos, sin nombres de menores); nunca la cara real de un criminal ni de una víctima (siluetas o figura genérica);
 no glorificar al criminal (el protagonista es la investigación); casos con proceso judicial abierto: "presunto" y presunción de inocencia.
-Título: "Cómo atraparon a X: lo delató UN DISQUETE | Caso real". Miniatura: silueta oscura + la pista clave brillando + 2 líneas Anton ("LO DELATÓ" / "UN DISQUETE").
+Título (cuenta): "Cómo atraparon a BTK después de 31 años | Caso real". Miniatura (muestra, sin repetir palabras del título): silueta oscura + la pista clave brillando + 2 líneas Anton ("UN" / "DISQUETE"); fórmula v6 de `.claude/skills/miniaturas/SKILL.md`, prototipo en `historias/btk/miniatura.py`.
 Shorts con `LABEL = "caso real"`.
 
 | # | Caso | La ciencia que lo explica | Estado | Gancho (fecha y lugar) |
