@@ -32,6 +32,33 @@ Orden ajustado otra vez el 2026-12-13 por el benchmarking (`metricas.md`): en es
 | 18 | Ernest Hemingway y sus dos accidentes aéreos (1954) | Leyó su propio obituario | pendiente |
 | 20 | Henri Charrière, "Papillon" | ¿Cuánto fue real? (verificar mucho: historia muy discutida) | pendiente |
 
+## Casos reales: cómo los atraparon (PRUEBA desde el 2026-12-28, pedido del usuario)
+Referencia que mandó el usuario: "Así murieron los asesinos en serie más buscados del mundo" (canal "Mentes de la Historia", 1,25 K suscriptores,
+405 mil vistas en un mes, 28 min, figuras sencillas como las nuestras). Conclusión: lo que vende es el TEMA (casos criminales reales famosos), no el dibujo.
+**Qué copiamos**: el tema y la duración larga (20-30 min). **Qué mejoramos**: cada caso se cuenta por la pieza de ciencia que lo resolvió
+(o por qué no se pudo): huellas, ADN, genealogía, metadatos, cifrados, lingüística. Así seguimos siendo "cómo funciona" y ganamos el tema que busca la gente.
+**Nunca** copiamos guion, frases, imágenes ni montaje de otro canal (derechos de autor + política de "contenido reutilizado" de YouTube).
+Reglas: hechos verificados en fuentes oficiales (FBI, tribunales, policía, prensa seria); nada de violencia gráfica ni recreación del crimen;
+víctimas con respeto (sin detalles morbosos, sin nombres de menores); nunca la cara real de un criminal ni de una víctima (siluetas o figura genérica);
+no glorificar al criminal (el protagonista es la investigación); casos con proceso judicial abierto: "presunto" y presunción de inocencia.
+Título: "Cómo atraparon a X: lo delató UN DISQUETE | Caso real". Miniatura: silueta oscura + la pista clave brillando + 2 líneas Anton ("LO DELATÓ" / "UN DISQUETE").
+Shorts con `LABEL = "caso real"`.
+
+| # | Caso | La ciencia que lo explica | Estado | Gancho (fecha y lugar) |
+|---|---|---|---|---|
+| K01 | BTK (Wichita, Kansas) | Metadatos de un archivo de Word | pendiente | 25 de febrero de 2005: lo detienen tras mandar un disquete a la televisora KSAT; dentro, el archivo decía "Christ Lutheran Church" y "Dennis" |
+| K02 | El asesino del Zodiaco | Criptografía: cifrados de sustitución | pendiente | Diciembre de 2020: tres aficionados (Oranchak, Blake, Van Eycke) descifran el mensaje "340" enviado en 1969; el Zodiaco sigue sin identificarse |
+| K03 | Golden State Killer | Genealogía genética (bases de ADN públicas) | pendiente | 24 de abril de 2018: detienen a Joseph James DeAngelo, 40 años después, gracias al ADN de parientes lejanos en GEDmatch |
+| K04 | Colin Pitchfork (Leicestershire) | La huella genética de ADN | pendiente | 1984: Alec Jeffreys descubre la huella genética; 1988: primera condena del mundo con ADN |
+| K05 | Jack el Destripador | Por qué no lo atraparon: sin huellas ni forense | pendiente | Otoño de 1888, Whitechapel (Londres); Scotland Yard no tuvo oficina de huellas dactilares hasta 1901 |
+| K06 | Unabomber | Lingüística forense | pendiente | Septiembre de 1995: se publica su manifiesto; su hermano reconoce frases; 3 de abril de 1996: detenido en una cabaña de Montana |
+| K07 | D. B. Cooper | Paracaídas, rescate y números de serie | pendiente | 24 de noviembre de 1971: secuestra un avión con 200.000 dólares y salta; en 1980 un niño encuentra 5.800 dólares en el río Columbia (sin víctimas) |
+| K08 | Fuga de Alcatraz | Cómo escaparon (cabezas de papel maché, balsa de impermeables) | pendiente | Noche del 11 de junio de 1962: Frank Morris y los hermanos Anglin desaparecen (sin víctimas) |
+| K09 | El robo de la Mona Lisa | Seguridad de museos y huellas de 1911 | pendiente | 21 de agosto de 1911, Louvre: Vincenzo Peruggia se la lleva bajo la ropa; aparece en Florencia en 1913 (sin víctimas) |
+| K10 | El gran robo del tren | Huellas dactilares (el tablero de Monopoly) | pendiente | 8 de agosto de 1963, Buckinghamshire (Inglaterra): unos 2,6 millones de libras; los delató su escondite en Leatherslade Farm |
+| K11 | Robo de las joyas del Louvre | Seguridad, ADN y cámaras | pendiente | 19 de octubre de 2025: robo de joyas de la corona en la galería de Apolo en unos 7 minutos (proceso abierto: "presuntos", verificar estado judicial) |
+| K12 | La fuga de "El Chapo" del Altiplano | Cómo se cava un túnel de 1,5 km | pendiente | 11 de julio de 2015, Almoloya (Edomex); recapturado en Los Mochis en enero de 2016 (sobriedad, sin glorificar) |
+
 ## Cómo funcionan las cosas (formato explicativo, `kit/explicar.py`)
 
 Plan del 2026-12-26: es el único formato (las historias están en pausa). Desde el 2026-12-27 (idea del usuario: "situaciones pasadas que generaron tendencia"), cada tema se ancla a un **suceso pasado que fue viral o noticia mundial** (columna "Suceso viral"), que va en el título, la miniatura y los primeros 30 s, y luego se explica la tecnología. Reglas: verificar fecha, lugar y cifras con fuentes fiables; nada de rumores ni chismes; nunca fotos de personas reales; si hubo víctimas, sobriedad total (sin recreaciones de las víctimas ni de sus últimos momentos) y centrarse en la física o la técnica.
