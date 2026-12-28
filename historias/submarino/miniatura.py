@@ -17,7 +17,7 @@ def burst(c, inner, outer, cx, cy):
 
 def steel(x0, y0, x1, y1):
     g = cairo.LinearGradient(x0, y0, x1, y1)
-    g.add_color_stop_rgb(0, 0.62, 0.68, 0.76); g.add_color_stop_rgb(0.45, 0.36, 0.41, 0.50); g.add_color_stop_rgb(1, 0.14, 0.17, 0.23)
+    g.add_color_stop_rgb(0, 0.42, 0.47, 0.55); g.add_color_stop_rgb(0.35, 0.20, 0.23, 0.29); g.add_color_stop_rgb(1, 0.06, 0.07, 0.10)
     return g
 
 def outer(c):
@@ -69,16 +69,17 @@ def sphere_cracked(c, x, y, r):
         c.line_to(mx, my); c.line_to(wx + L * math.cos(a), wy + L * math.sin(a))
     c.set_line_width(11); c.set_source_rgb(1, 1, 1); c.stroke()
 
-# ---------- A: fondo cálido + submarino sólido con los tanques llenándose + "SE LLENA / DE AGUA"
+# ---------- A: fondo cálido + submarino GRANDE y oscuro con los tanques de agua brillando + "SE LLENA / DE AGUA"
 s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s)
-burst(c, (1.0, 0.55, 0.15), (0.55, 0.05, 0.10), 1300, 620)
-solid_sub(c, 1290, 700, 1.02, fill=0.62)
-marrow(c, [(1690, 1010), (1700, 960), (1710, 900), (1712, 845)], (0.95, 0.12, 0.12), 30)
-marrow(c, [(890, 1010), (895, 960), (898, 900), (898, 845)], (0.95, 0.12, 0.12), 30)
-mglow(c, 430, 330, 520, (0, 0, 0), 0.45)
-big_text(c, "SE LLENA", 470, 210, 200, PAPER, rot=-0.03, font=A, ow=24)
-big_text(c, "DE AGUA", 470, 440, 230, YELLOW, rot=-0.03, font=A, ow=26)
-vignette(c, 0.25)
+burst(c, (1.0, 0.78, 0.30), (0.42, 0.03, 0.06), 1250, 560)
+mglow(c, 1880, 640, 330, (0.35, 0.90, 1.0), 0.55)
+mglow(c, 830, 640, 300, (0.35, 0.90, 1.0), 0.45)
+solid_sub(c, 1340, 650, 1.38, fill=0.62)
+marrow(c, [(300, 640), (330, 860), (520, 900), (700, 780)], (0.95, 0.12, 0.12), 34)
+mglow(c, 400, 300, 560, (0, 0, 0), 0.55)
+big_text(c, "SE LLENA", 440, 190, 210, PAPER, rot=-0.03, font=A, ow=26)
+big_text(c, "DE AGUA", 440, 425, 245, YELLOW, rot=-0.03, font=A, ow=28)
+vignette(c, 0.45)
 save_v2(s, os.path.join(out, "miniatura.jpg"))
 
 # ---------- B: fondo azul + esfera con la ventana agrietada + explicador en shock + "¡CRAC! / A 9.000 M"
