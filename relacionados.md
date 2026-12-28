@@ -48,6 +48,26 @@ Los Shorts programados también se pueden editar antes de que salgan.
 | Pantalla táctil: apretar no sirve (gIgWeB1GpLU) | Pantalla táctil (3GK3EPchs4s) |
 | Poon Lim: pescó un tiburón (RSut_b7Dt9A) | Poon Lim (mX0fEBQec6s) |
 
+## Por poner ya (2026-12-28, de más a menos vistas esta semana)
+| Short (ID) | Video relacionado (ID) |
+|---|---|
+| Poon Lim: pescó un tiburón (RSut_b7Dt9A) | Poon Lim (mX0fEBQec6s) |
+| Hachiko: vivo y su estatua (yOuE9ZYfpFY) | Hachiko (YLwwBdfRMrw) |
+| Motor: gasolina premium (D327AtT53qc) | Motor de un auto (r1x57MC-ecY) |
+| Pantalla táctil: apretar no sirve (gIgWeB1GpLU) | Pantalla táctil (3GK3EPchs4s) |
+| Pantalla táctil: salchicha (dJvXOf0RXYI) | Pantalla táctil (3GK3EPchs4s) |
+| Hachiko: último deseo (84IjQD36bqg) | Hachiko (YLwwBdfRMrw) |
+| Poon Lim: un barco lo vio (MWnidBCo6Xo) | Poon Lim (mX0fEBQec6s) |
+| Motor: no son explosiones (f93FtWZGyiM) | Motor de un auto (r1x57MC-ecY) |
+| Vacunas: 22 niños (0MbsJs5MwXk) | Vacunas (3ltU_fjEQYs) |
+| Vacunas: gripe (1pljNPxAcWs) | Vacunas (3ltU_fjEQYs) |
+| Callahan: 43 días (hmN__Cw2cUg) | Steven Callahan (3wk4_PR7AYA) |
+| Rascacielos: Citicorp (yWWuMFjjN0s) | Rascacielos (_zXju3cYWTA) |
+| Rascacielos: Taipei 101 (prwALlO7RWg) | Rascacielos (_zXju3cYWTA) |
+| Tarjeta: el chip (pi41qAU-fnU) | Pago con tarjeta (VNOCTdZLCX8) |
+| Tarjeta: la plancha de IBM (rfc3eq_c2l8) | Pago con tarjeta (VNOCTdZLCX8) |
+Los 4 Shorts de BTK y los 2 del Zodiaco aún no están en YouTube (esperan en la cola de vidIQ): se enlazan cuando salgan.
+
 ## Shorts en cola (aún sin ID de YouTube)
 Cuando salgan, enlazarlos así:
 
