@@ -41,3 +41,7 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 - Primeros borradores: BTK disquete (99dd1cf3, 28/12 19:00) y BTK trampa (c6738d49, 29/12 13:00). Ritmo: 13:00 y 19:00 hora de México.
 - Fase 2 (semana del 4/1, aprobada por el usuario): para Facebook, cada caso también en **serie de 3 partes verticales de 2-3 min**, cortadas del largo en los momentos de tensión, con "Parte 2 mañana" al final. Herramienta por hacer: `tools/facebook_partes.py`.
 - Pendiente de decidir: cambiar el nombre del canal de YouTube a "La Pista Clave" para que coincida.
+- 2026-12-28: serie BTK lista (`python3 tools/facebook.py btk`, 2:28-2:32 cada parte). Subir a la biblioteca de vidIQ **no** gastó el cupo
+  (subí 3 archivos con el cupo del día ya usado en YouTube): el límite de 3 es de publicaciones en YouTube, no de subidas.
+  Borradores en Facebook: Parte 1 d39d8aab (28/12), Parte 2 062f590b (29/12), Parte 3 6a22d10b (30/12), 19:00 México, pendientes de aprobación.
+  Los borradores con los Shorts de 44 s (99dd1cf3, c6738d49) no se usan.
