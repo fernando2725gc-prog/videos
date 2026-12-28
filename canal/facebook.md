@@ -1,4 +1,6 @@
-# Página de Facebook (desde 2026-12-28, pedido del usuario: "empecemos con la página de Facebook")
+# Página de Facebook "La Pista Clave" (@pistaclave, platformAccountId 1579490481906351, conectada a vidIQ el 2026-12-28)
+
+(Creada desde 2026-12-28, pedido del usuario: "empecemos con la página de Facebook")
 
 Objetivo: repartir los mismos 2 Shorts diarios como Reels en Facebook (público adulto latinoamericano) y, si crece,
 pedir la monetización (Ecuador está en la lista de países de "Contenido monetizable", por invitación).
@@ -32,3 +34,10 @@ Comprobar con `vidiq_social_account_list` (canPublish true). No mezclar con el T
 ## 4. Qué medir (lunes 2027-01-04 y 2027-01-11)
 Vistas de 3 s y de 1 min por Reel, seguidores nuevos, y si algún Reel pasa de 10.000 vistas.
 Monetización: Meta Business Suite → Monetización (dice si la página ya es elegible o qué falta).
+
+## Estado y plan (2026-12-28)
+- Nombre real de la página: **La Pista Clave** (@pistaclave), con el logo del usuario como foto de perfil. Categorías: Creador de contenido digital, Creador de videos, Sitio web de educación.
+- Los Reels reutilizan el archivo ya subido a la biblioteca de vidIQ para YouTube (`media` con el mismo uploadId): **no gasta subidas** del cupo diario.
+- Primeros borradores: BTK disquete (99dd1cf3, 28/12 19:00) y BTK trampa (c6738d49, 29/12 13:00). Ritmo: 13:00 y 19:00 hora de México.
+- Fase 2 (semana del 4/1, aprobada por el usuario): para Facebook, cada caso también en **serie de 3 partes verticales de 2-3 min**, cortadas del largo en los momentos de tensión, con "Parte 2 mañana" al final. Herramienta por hacer: `tools/facebook_partes.py`.
+- Pendiente de decidir: cambiar el nombre del canal de YouTube a "La Pista Clave" para que coincida.
