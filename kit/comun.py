@@ -214,6 +214,8 @@ def seated(ctx, ch, x, y, s, t, expr="neutral", look=(0, 0), rot=0.0, glasses=No
     ctx.restore()
 
 
+BLOOM = True
+
 def make_wrap(SCENES, ORDER, zoom=0.05, look="v2"):
     """envuelve cada escena: acercamiento lento de camara, acabado (luz, papel, vineta) y transicion de franjas.
     look="v2" (por defecto desde el 2026-12-17) usa finish(); look="v1" deja la vineta oscura antigua;
@@ -224,7 +226,10 @@ def make_wrap(SCENES, ORDER, zoom=0.05, look="v2"):
             ctx.save(); push(ctx, t, T, zoom); fn(ctx, t, T); ctx.restore()
             if look == "v1": vignette(ctx, 0.40)
             elif look == "cine":  # estilo cinemático: casi sin textura de papel, más viñeta, grano de película y fundido a negro
-                finish(ctx, t, light=(0.22, 0.08), vig=0.40, paper=0.10); film_grain(ctx, t, 0.05)
+                finish(ctx, t, light=(0.22, 0.08), vig=0.40, paper=0.10)
+                if BLOOM:
+                    from estilo3d import bloom; bloom(ctx, thr=0.74, strength=0.45)   # brillo de luces (2026-12-28)
+                film_grain(ctx, t, 0.05)
                 a = max(1 - t / 0.35 if i > 0 else 0, 1 - (T - t) / 0.35 if i < len(ORDER) - 1 else 0)
                 if a > 0: ctx.rectangle(0, 0, W, H); ctx.set_source_rgba(0, 0, 0, min(1, a)); ctx.fill()
             else: finish(ctx, t)

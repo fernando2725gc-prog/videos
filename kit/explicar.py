@@ -26,7 +26,7 @@ def bg_dark(ctx, t=0.0):
     ctx.set_source(r); ctx.paint()
 
 # ------------------------------------------------------------ personaje explicador
-class Explicador:
+class ExplicadorPlano:
     """personaje blanco de contorno negro (cabeza grande, extremidades de linea)"""
     def __init__(self, acc=None):
         self.acc = acc   # color de accesorio (bufanda/corbata) o None
@@ -204,3 +204,8 @@ def step_cards(ctx, steps, x0, y, t, t0, gap=330, active=None, w=290, h=170):
 
 def outline_box(ctx, x, y, w, h, fill, r=16, lw=7):
     rrect(ctx, x, y, w, h, r); rgb(ctx, fill); ctx.fill_preserve(); ctx.set_line_width(lw); rgb(ctx, OUT); ctx.stroke()
+
+
+# Desde el 2026-12-28 el guía es el personaje 3D de kit/estilo3d.py (pedido del usuario: "los personajes son poco agradables").
+# El antiguo sigue disponible como ExplicadorPlano.
+from estilo3d import Guia as Explicador

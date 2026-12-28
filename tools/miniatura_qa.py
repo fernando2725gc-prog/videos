@@ -2,7 +2,7 @@
 """Control de calidad de miniaturas, como lo haría un diseñador antes de entregar.
 
 Uso:
-  python3 tools/miniatura_qa.py <slug> [--texto "SE LLENA DE AGUA"] [--texto-b "¡CRAC! A 9.000 M"]
+  python3 tools/miniatura_qa.py <slug> [--texto "SE LLENA DE AGUA"] [--texto-b "¡CRAC! A 9.000 M"] [--texto-c "…"]
 
 Lee salida/<slug>/miniatura.jpg (y miniatura_b.jpg si existe) y el título de historias/<slug>/youtube_metadata.md.
 Crea salida/<slug>/qa_miniatura.jpg con:
@@ -121,12 +121,14 @@ def checks(img, texto, title, nombre):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("slug"); ap.add_argument("--texto", default=""); ap.add_argument("--texto-b", default="")
+    ap.add_argument("slug"); ap.add_argument("--texto", default=""); ap.add_argument("--texto-b", default=""); ap.add_argument("--texto-c", default="")
     a = ap.parse_args()
     out = os.path.join(ROOT, "salida", a.slug)
     files = [("A", os.path.join(out, "miniatura.jpg"), a.texto)]
     if os.path.exists(os.path.join(out, "miniatura_b.jpg")):
         files.append(("B", os.path.join(out, "miniatura_b.jpg"), a.texto_b))
+    if os.path.exists(os.path.join(out, "miniatura_c.jpg")):   # 3.ª versión para "Probar y comparar" (YouTube admite 3)
+        files.append(("C", os.path.join(out, "miniatura_c.jpg"), a.texto_c))
     title, dur = titulo(a.slug) or a.slug, duracion(a.slug)
     vecinos = [p for p in sorted(glob.glob(os.path.join(ROOT, "salida", "*", "miniatura.jpg")), key=os.path.getmtime, reverse=True)
                if f"/{a.slug}/" not in p][:2]

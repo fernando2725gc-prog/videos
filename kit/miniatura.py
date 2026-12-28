@@ -283,3 +283,37 @@ def silueta(c, x, y, h, col=(0.03, 0.03, 0.06), rim=(1.0, 0.75, 0.35), rim_a=0.8
     shape(); c.set_line_width(26 * s); rgb(c, rim, rim_a * 0.35); c.stroke()
     shape(); c.set_line_width(10 * s); rgb(c, rim, rim_a); c.stroke()
     shape(); rgb(c, col); c.fill()
+
+# ------------------------------------------------------------------ v7 (desde el 2026-12-28): piezas 3D (kit/estilo3d.py)
+def hero3d(c, name, x, y, size, rot=0.0, border=0, border_col=(1, 1, 1), glow_col=None, glow_r=None, glow_a=0.7, shadow=True):
+    """objeto o cara 3D grande y nítido (Fluent Emoji, MIT) con borde de pegatina opcional, halo de color y sombra."""
+    import os
+    from PIL import ImageFilter
+    import estilo3d as E
+    im = Image.open(os.path.join(E.DIR, name + ".png")).convert("RGBA").resize((int(size), int(size)), Image.LANCZOS)
+    im = im.filter(ImageFilter.UnsharpMask(radius=max(1, size / 260), percent=80, threshold=2))
+    pad = int(border + size * 0.12)
+    big = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    if border:
+        a = Image.new("L", big.size, 0); a.paste(im.split()[3], (pad, pad))
+        a = a.point(lambda v: 255 if v > 40 else 0).filter(ImageFilter.MaxFilter(int(border) * 2 + 1)).filter(ImageFilter.GaussianBlur(1.2))
+        col = tuple(int(v * 255) for v in border_col)
+        big = Image.merge("RGBA", [Image.new("L", big.size, col[0]), Image.new("L", big.size, col[1]), Image.new("L", big.size, col[2]), a])
+    big.alpha_composite(im, (pad, pad))
+    if glow_col: glow(c, x, y, glow_r or size * 0.85, glow_col, glow_a)
+    s2 = E._to_surface(big); w = s2.get_width()
+    c.save(); c.translate(x, y); c.rotate(rot)
+    if shadow:
+        sh = Image.merge("RGBA", [Image.new("L", big.size, 0)] * 3 + [big.split()[3].filter(ImageFilter.GaussianBlur(size * 0.035))])
+        ss = E._to_surface(sh); c.set_source_surface(ss, -w / 2 + size * 0.03, -w / 2 + size * 0.06); c.paint_with_alpha(0.55)
+    c.set_source_surface(s2, -w / 2, -w / 2); c.paint(); c.restore()
+
+def face3d(c, mood, x, y, size, rot=0.0, border=16, **k):
+    """cara 3D enorme con emoción clara (mood de estilo3d.MOODS: scared, shock, surprised, think, doubt, cry…)"""
+    import estilo3d as E
+    hero3d(c, E.MOODS.get(mood, mood), x, y, size, rot=rot, border=border, **k)
+
+def bloom_img(s, thr=0.70, strength=0.6):
+    """brillo de las luces en la miniatura terminada"""
+    import estilo3d as E
+    E.bloom(cairo.Context(s), thr=thr, strength=strength, down=4, sigma=8)
