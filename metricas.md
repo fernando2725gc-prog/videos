@@ -166,3 +166,12 @@ La cueva de Tailandia (miniatura v2, 11/12), Internet bajo el mar (12/12) y Ada 
 3. El puente Short → largo no funciona: 4.564 vistas de Shorts dejaron solo 2 vistas en los largos. El enlace de la descripción del Short casi no se ve.
 
 **Cambio de esta semana (uno)**: conectar cada Short con su largo con la función **"Video relacionado"** de YouTube Studio (el enlace aparece encima del título del Short y se puede tocar). vidIQ no puede ponerlo: lo hace el usuario al publicarse cada Short (lista en `relacionados.md`). Además, la última frase de cada Short dice el tema del largo ("el caso completo del Zodiaco está en mi canal"). Medir el lunes 2027-01-04: vistas desde SHORTS_CONTENT_LINKS (hoy 2) y vistas de los largos BTK y Zodiaco.
+
+## Diagnóstico pedido por el usuario (2026-12-28): por qué tenemos muchos videos y pocas vistas
+Con los datos del 11/12 al 27/12 (sin gastar créditos: queda 1).
+1. **YouTube no sabe de qué es el canal.** Empezó con Biblia y estoicismo, luego supervivencia, luego "cómo funciona" y ahora casos reales; el nombre "Mente en sistema" no lo aclara. Cada cambio de tema reinicia el público al que YouTube prueba los videos. Pendiente del usuario desde el 13/12: `canal_youtube.md` (ocultar Biblia y estoicismo, descripción y palabras clave).
+2. **Los largos no reciben impresiones**: página principal 0 vistas en todas las revisiones. Sin CTR no sabemos si es la miniatura o que casi no hay impresiones (falta la pestaña "Alcance" de Studio o la extensión de vidIQ).
+3. **Los Shorts no llevan a nada**: 4.564 vistas de Shorts → 2 vistas de largos y ~1 suscriptor por cada 750 vistas. Muchos Shorts eran de temas sueltos sin un largo del mismo público.
+4. **Cuando alguien entra, se queda** (sugeridos: 5:17 de media, 42 %). El contenido retiene; el fallo está antes del clic.
+5. **Cambiamos demasiado y demasiado seguido** (estilo de dibujo, nicho, fórmula de miniatura cada semana): ningún cambio llega a medirse.
+Decisión propuesta: casos reales como nicho principal durante 4 semanas sin cambiar el formato (salvo miniaturas por Probar y comparar), el canal limpio y enfocado en ese tema, cada Short enlazado a su largo, y medir con el CTR de Studio.
