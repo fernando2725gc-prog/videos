@@ -11,6 +11,8 @@ VW, VH = 1080, 1920
 CTA = "La historia completa está en mi canal."
 TEMPO = 1.05
 SLUG = None
+SUBDIR = "shorts"                                   # tools/facebook.py usa "facebook"
+CTA_TXT = ("historia completa", "en mi canal")     # pegatinas del cierre (7.º campo opcional por video)
 async def tts_words(text, out, rate):
     """voz + tiempos de cada palabra (edge-tts WordBoundary) -> out.mp3 y out.json"""
     import edge_tts, edge_tts.communicate as ec, json
@@ -76,7 +78,7 @@ async def tts(text, out):
             print("reintento tts", e); await asyncio.sleep(4)
 
 def make_audio(name, hook, ids, aud, hookvis, cta=CTA):
-    OUT = out_dir(SLUG) + "/shorts"; d = f"{OUT}/build/{name}"; os.makedirs(d, exist_ok=True)
+    OUT = out_dir(SLUG) + "/" + SUBDIR; d = f"{OUT}/build/{name}"; os.makedirs(d, exist_ok=True)
     if not os.path.exists(f"{d}/hook.mp3"): asyncio.run(tts(hook, f"{d}/hook.mp3"))
     if not os.path.exists(f"{OUT}/build/cta.mp3"): asyncio.run(tts(CTA, f"{OUT}/build/cta.mp3"))
     # voz con tiempos por palabra para los subtítulos (misma voz y velocidad que la narración)
@@ -122,8 +124,9 @@ def render_short(spec):
     global SLUG
     slug, sh = spec
     name, title, hook, ids, hookvis = sh[:5]
+    ctas = sh[6] if len(sh) > 6 else CTA_TXT
     cta = sh[5] if len(sh) > 5 else CTA   # 6.º campo opcional: cierre propio (p. ej. en bucle con el gancho, 2026-12-23)
-    SLUG = slug; OUT = out_dir(SLUG) + "/shorts"; aud = audio_dir(SLUG)
+    SLUG = slug; OUT = out_dir(SLUG) + "/" + SUBDIR; aud = audio_dir(SLUG)
     M = load(SLUG, "escenas")
     import tico as A
     segs = make_audio(name, hook, ids, aud, hookvis, cta)
@@ -175,8 +178,8 @@ def render_short(spec):
             v.restore()
             P.sound_bars(v, 280, 1705, gt, n=11, talking=True)
             if key == "cta":
-                P.sticker(v, "historia completa", 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
-                P.sticker(v, "en mi canal", 690, 1735, t, 0.4, size=66, rot=0.02)
+                P.sticker(v, ctas[0], 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
+                P.sticker(v, ctas[1], 690, 1735, t, 0.4, size=66, rot=0.02)
             else:
                 P.tag(v, LABEL, 720, 1690, gt, 0.5, size=40, rot=0.03)
             # subtítulos palabra por palabra (mejora 2026-12-20: la mayoría ve los Shorts sin sonido al principio)
