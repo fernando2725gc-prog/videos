@@ -43,6 +43,7 @@ víctimas con respeto (sin detalles morbosos, sin nombres de menores); nunca la 
 no glorificar al criminal (el protagonista es la investigación); casos con proceso judicial abierto: "presunto" y presunción de inocencia.
 Título (cuenta): "Cómo atraparon a BTK después de 31 años | Caso real". Miniatura (muestra, sin repetir palabras del título): silueta oscura + la pista clave brillando + 2 líneas Anton ("UN" / "DISQUETE"); fórmula v6 de `.claude/skills/miniaturas/SKILL.md`, prototipo en `historias/btk/miniatura.py`.
 Shorts con `LABEL = "caso real"`.
+Asesinatos (pedido del usuario el 2026-12-28): sí, pero solo casos documentados por tribunales o fuentes oficiales, centrados en la investigación; nada de detalles del crimen, de fotos de la escena ni de morbo; casos de menores, con máxima sobriedad y sin nombrar a la víctima si no es imprescindible.
 
 | # | Caso | La ciencia que lo explica | Estado | Gancho (fecha y lugar) |
 |---|---|---|---|---|
@@ -50,7 +51,7 @@ Shorts con `LABEL = "caso real"`.
 | K02 | El asesino del Zodiaco | Criptografía: cifrados de sustitución | pendiente | Diciembre de 2020: tres aficionados (Oranchak, Blake, Van Eycke) descifran el mensaje "340" enviado en 1969; el Zodiaco sigue sin identificarse |
 | K03 | Golden State Killer | Genealogía genética (bases de ADN públicas) | pendiente | 24 de abril de 2018: detienen a Joseph James DeAngelo, 40 años después, gracias al ADN de parientes lejanos en GEDmatch |
 | K04 | Colin Pitchfork (Leicestershire) | La huella genética de ADN | pendiente | 1984: Alec Jeffreys descubre la huella genética; 1988: primera condena del mundo con ADN |
-| K05 | Jack el Destripador | Por qué no lo atraparon: sin huellas ni forense | pendiente | Otoño de 1888, Whitechapel (Londres); Scotland Yard no tuvo oficina de huellas dactilares hasta 1901 |
+| K05 | Jack el Destripador | Por qué no lo atraparon: sin huellas ni forense | pendiente | Otoño de 1888, Whitechapel (Londres); Scotland Yard no tuvo oficina de huellas dactilares hasta 1901; final: el estudio de ADN de 2019 sobre un chal, muy discutido (contarlo como debate, no como solución) |
 | K06 | Unabomber | Lingüística forense | pendiente | Septiembre de 1995: se publica su manifiesto; su hermano reconoce frases; 3 de abril de 1996: detenido en una cabaña de Montana |
 | K07 | D. B. Cooper | Paracaídas, rescate y números de serie | pendiente | 24 de noviembre de 1971: secuestra un avión con 200.000 dólares y salta; en 1980 un niño encuentra 5.800 dólares en el río Columbia (sin víctimas) |
 | K08 | Fuga de Alcatraz | Cómo escaparon (cabezas de papel maché, balsa de impermeables) | pendiente | Noche del 11 de junio de 1962: Frank Morris y los hermanos Anglin desaparecen (sin víctimas) |
@@ -58,6 +59,11 @@ Shorts con `LABEL = "caso real"`.
 | K10 | El gran robo del tren | Huellas dactilares (el tablero de Monopoly) | pendiente | 8 de agosto de 1963, Buckinghamshire (Inglaterra): unos 2,6 millones de libras; los delató su escondite en Leatherslade Farm |
 | K11 | Robo de las joyas del Louvre | Seguridad, ADN y cámaras | pendiente | 19 de octubre de 2025: robo de joyas de la corona en la galería de Apolo en unos 7 minutos (proceso abierto: "presuntos", verificar estado judicial) |
 | K12 | La fuga de "El Chapo" del Altiplano | Cómo se cava un túnel de 1,5 km | pendiente | 11 de julio de 2015, Almoloya (Edomex); recapturado en Los Mochis en enero de 2016 (sobriedad, sin glorificar) |
+| K13 | Ötzi, el asesinato más antiguo resuelto | Rayos X y forense de 5.300 años | pendiente | 19 de septiembre de 1991, Alpes de Ötztal: dos excursionistas lo encuentran en el hielo; en 2001 una radiografía revela una punta de flecha en su hombro (sin víctimas actuales: tema muy seguro) |
+| K14 | El caso del doctor Crippen | El telégrafo sin hilos (Marconi) | pendiente | Julio de 1910: el capitán del barco Montrose avisa por radio a Scotland Yard; el inspector Dew lo alcanza en un barco más rápido y lo detiene en Canadá, el primer criminal atrapado gracias a la radio |
+| K15 | El secuestro del bebé Lindbergh | Billetes marcados y análisis de la madera | pendiente | 1 de marzo de 1932, Hopewell (Nueva Jersey); en 1934 lo delatan un certificado de oro y la madera de la escalera, rastreada por el experto Arthur Koehler (víctima un bebé: máxima sobriedad) |
+| K16 | El juicio de O. J. Simpson | ADN en un juicio: por qué no bastó | pendiente | Junio de 1994, Los Ángeles; absuelto el 3 de octubre de 1995 y declarado responsable en un juicio civil en 1997 (decir siempre "absuelto en lo penal") |
+| K17 | El asesinato de John F. Kennedy | Balística y la película de Zapruder | pendiente | 22 de noviembre de 1963, Dallas; Comisión Warren (1964) y comité de la Cámara (1979); solo hechos oficiales, las teorías se mencionan como teorías |
 
 ## Cómo funcionan las cosas (formato explicativo, `kit/explicar.py`)
 

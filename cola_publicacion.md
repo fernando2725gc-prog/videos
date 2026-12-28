@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| 9c5642d4-76b6-4bc4-afec-aaa20db6a477 | Tarjeta: ¿se puede copiar el chip? | cinemático + cierre en bucle |
-| affe03ed-4faa-4037-a0af-c392bfe4d835 | Tarjeta: la plancha de IBM | cinemático + cierre en bucle |
 | edb72865-a160-4aff-916c-edb41fb5f3dc | Inodoro: ¿empuja o jala? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 420018c7-e5f4-4eac-993e-1e144dbcec2b | Inodoro: ¿por qué bajar la tapa? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 597eb0ca-9901-42f4-aa4f-701874c51fae | Submarino: ¿cómo baja sin motor? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
@@ -61,4 +59,4 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-25 | Tom Neale: ftzdAHy_W3k (08:00, subtítulos palabra a palabra en el largo) | Hachiko último deseo: 84IjQD36bqg (13:00) | Vacunas 22 niños: 0MbsJs5MwXk (19:00) |
 | 2026-12-26 | Inodoro: zX77d3DxXrA (08:00, voz Jorge + miniatura "NO EMPUJA / JALA") | Vacunas gripe: 1pljNPxAcWs (13:00) | Callahan 43 días: hmN__Cw2cUg (19:00) |
 | 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
-| 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 "SE LLENA / DE AGUA") | (pendiente: aviso 08:15Z programa 9c5642d4) | (pendiente: affe03ed) |
+| 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip (9c5642d4, 13:00) | Tarjeta plancha IBM (affe03ed, 19:00) |
