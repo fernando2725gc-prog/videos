@@ -43,3 +43,17 @@ marrow(c, [(420, 640), (440, 840), (620, 900), (810, 820)], (0.95, 0.12, 0.12), 
 vignette(c, 0.4)
 save_v2(s, os.path.join(out, "miniatura.jpg"))
 print("ok")
+
+# ---------- B (Probar y comparar): misma composición, cambia SOLO el texto: "ARCHIVO / BORRADO"
+s = cairo.ImageSurface(cairo.FORMAT_ARGB32, 1920, 1080); c = cairo.Context(s)
+fondo(c, 1500, 380)
+silueta(c, 1560, 1120, 1020)
+mglow(c, 1070, 660, 420, (0.35, 0.90, 1.0), 0.55)
+disquete(c, 1070, 660, 450)
+mglow(c, 380, 330, 560, (0, 0, 0), 0.5)
+big_text(c, "ARCHIVO", 420, 220, 210, PAPER, rot=-0.03, font=A, ow=26)
+big_text(c, "BORRADO", 430, 470, 220, YELLOW, rot=-0.03, font=A, ow=28)
+marrow(c, [(420, 640), (440, 840), (620, 900), (810, 820)], (0.95, 0.12, 0.12), 34)
+vignette(c, 0.4)
+save_v2(s, os.path.join(out, "miniatura_b.jpg"))
+print("ok b")

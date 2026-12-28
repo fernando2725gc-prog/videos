@@ -89,3 +89,4 @@ Cuando salgan, enlazarlos así:
 5. **Remezclas de Shorts permitidas** (Configuración → Permisos/Remezclas): más alcance gratis.
 6. **Tarjetas** a mitad de cada video largo hacia otro video del mismo tipo.
 
+- Shorts de BTK (btk_1_disquete, btk_2_trampa, btk_3_tus_fotos, btk_4_adn) → https://youtu.be/NpC1STvFOGg
