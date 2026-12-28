@@ -12,7 +12,45 @@ En 2020, tres aficionados con una computadora lo logran. ¿Qué decía? ¿Y por 
 Este es el caso real del asesino del Zodiaco contado desde la criptografía y la investigación, sin detalles de los ataques y con respeto a las víctimas: las cartas a los periódicos, qué es un cifrado de sustitución y por qué la letra E delata un código, cómo Donald y Bettye Harden descifraron el código de 408 con una sola palabra, el Z340 de noviembre de 1969, la transposición que lo hizo casi imposible, los códigos que siguen sin resolver, el único sospechoso que nombró la policía (nunca acusado), el ADN de los sellos y la genealogía genética, y cómo David Oranchak, Sam Blake y Jarl Van Eycke resolvieron el Z340 en diciembre de 2020 con 650.000 combinaciones y el programa AZdecrypt.
 
 ⏱️ Capítulos
-CAPITULOS
+0:00 1 de agosto de 1969: tres sobres
+0:45 El truco y el final abierto
+1:11 Con respeto a las víctimas
+1:31 Lago Herman, 1968
+1:52 Vallejo, julio de 1969
+2:07 La llamada
+2:22 Las tres cartas
+3:00 Qué es un cifrado de sustitución
+3:20 La pista de la letra E
+3:41 Varios símbolos por letra
+4:01 El matrimonio Harden
+4:19 La palabra clave
+4:53 Qué decía el código de 408
+5:11 Nace el nombre: el Zodiaco
+5:33 Lago Berryessa
+5:52 San Francisco: Paul Stine
+6:12 Cuatro policías, un caso
+6:29 8 de noviembre de 1969: el Z340
+7:11 Por qué era tan difícil
+7:48 Mi nombre es…: los códigos sin resolver
+8:25 El reportero Paul Avery
+8:40 La investigación
+8:57 El único sospechoso nombrado
+9:16 Por qué no lo atraparon
+9:37 Libros y cine
+9:58 El ADN de los sellos
+10:16 2018: genealogía genética
+10:38 Diciembre de 2020: tres aficionados
+10:58 AZdecrypt
+11:14 650.000 combinaciones
+11:31 3 de diciembre de 2020: aparece una frase
+11:50 El truco: lectura en diagonal
+12:08 El FBI lo confirma
+12:26 Qué decía el Z340
+12:45 Acertijo resuelto, caso abierto
+13:06 La paradoja
+13:24 El caso hoy
+14:04 ¿Los periódicos hicieron bien?
+14:19 Despedida
 
 ▶️ Mira también:
 Cómo atraparon a BTK: https://youtu.be/NpC1STvFOGg

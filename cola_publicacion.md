@@ -22,6 +22,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | f2f97ede-388d-4216-aa92-8587eda6d768 | BTK: la policía le mintió | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
 | fda64299-f192-4a94-9baa-dd406b7635a8 | BTK: ¿tus fotos dicen dónde estabas? | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
 | 92d4f9d5-c4fe-4a31-9a16-e8eaa5a829df | BTK: el ADN de tu familia | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
+| 2d184d54-a1b6-4b03-a7e5-bfe238817578 | Zodiaco: 51 años sin leerse | caso real + gancho de pregunta (poner enlace al largo cuando tenga ID) |
+| a4d16d35-096b-4de2-b88b-2d168521313f | Zodiaco: la pareja que lo descifró | caso real + gancho de pregunta (poner enlace al largo cuando tenga ID) |
 
 ### Reserva: Shorts de historias (plan del 2026-12-26: solo se usan si la cola de arriba queda vacía)
 Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA, no aquí.
@@ -65,3 +67,4 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
 | 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip: pi41qAU-fnU (13:00) | Tarjeta plancha IBM: rfc3eq_c2l8 (19:00) |
 | 2026-12-28 (extra) | BTK (caso real, pedido del usuario): NpC1STvFOGg (publicado ya a las 11:32 por pedido del usuario; estaba a las 18:00) | | |
+| 2026-12-29 | Zodiaco: borrador 528fa8b2-e1f4-4319-ae4b-86f20caadc99 (08:00; se publica a las 08:06 UTC con el aviso trig_01Qk5aKVXDFgCUKPzUUZegRW, cupo de hoy gastado) | edb72865 (13:00, pendiente) | 420018c7 (19:00, pendiente) |

@@ -48,7 +48,7 @@ Asesinatos (pedido del usuario el 2026-12-28): sí, pero solo casos documentados
 | # | Caso | La ciencia que lo explica | Estado | Gancho (fecha y lugar) |
 |---|---|---|---|---|
 | K01 | BTK (Wichita, Kansas) | Metadatos de un archivo de Word | hecha (2026-12-28, publicado el lunes por pedido del usuario) | 25 de febrero de 2005: lo detienen tras mandar un disquete a la televisora KSAT; dentro, el archivo decía "Christ Lutheran Church" y "Dennis" |
-| K02 | El asesino del Zodiaco | Criptografía: cifrados de sustitución | en producción (2026-12-28, para el 29/12 08:00) | Diciembre de 2020: tres aficionados (Oranchak, Blake, Van Eycke) descifran el mensaje "340" enviado en 1969; el Zodiaco sigue sin identificarse |
+| K02 | El asesino del Zodiaco | Criptografía: cifrados de sustitución | hecha (2026-12-28, sale el 29/12 08:00) | Diciembre de 2020: tres aficionados (Oranchak, Blake, Van Eycke) descifran el mensaje "340" enviado en 1969; el Zodiaco sigue sin identificarse |
 | K03 | Golden State Killer | Genealogía genética (bases de ADN públicas) | pendiente | 24 de abril de 2018: detienen a Joseph James DeAngelo, 40 años después, gracias al ADN de parientes lejanos en GEDmatch |
 | K04 | Colin Pitchfork (Leicestershire) | La huella genética de ADN | pendiente | 1984: Alec Jeffreys descubre la huella genética; 1988: primera condena del mundo con ADN |
 | K05 | Jack el Destripador | Por qué no lo atraparon: sin huellas ni forense | pendiente | Otoño de 1888, Whitechapel (Londres); Scotland Yard no tuvo oficina de huellas dactilares hasta 1901; final: el estudio de ADN de 2019 sobre un chal, muy discutido (contarlo como debate, no como solución) |
