@@ -46,5 +46,5 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
   Borradores en Facebook: Parte 1 d39d8aab (28/12), Parte 2 062f590b (29/12), Parte 3 6a22d10b (30/12), 19:00 México, pendientes de aprobación.
   Los borradores con los Shorts de 44 s (99dd1cf3, c6738d49) no se usan.
 - 2026-12-29: partes rehechas con el detective 3D (Tico quitado por pedido del usuario) y **publicadas/programadas** (aprobado: "súbelo a Facebook"):
-  Parte 1 d39d8aab 28/12 20:00 · Parte 2 062f590b 29/12 20:00 · Parte 3 6a22d10b 30/12 20:00 (hora de México).
+  Parte 1 d39d8aab publicada ya el 28/12 18:40 (https://www.facebook.com/reel/1064967633318516, texto con pregunta al inicio) · Parte 2 062f590b 29/12 20:00 · Parte 3 6a22d10b 30/12 20:00 (hora de México).
   Desde el 31/12: 3 partes por caso el mismo día del largo (12:00, 16:00, 20:00). Ver CLAUDE.md paso 11b.
