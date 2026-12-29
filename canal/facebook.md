@@ -48,3 +48,13 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 - 2026-12-29: partes rehechas con el detective 3D (Tico quitado por pedido del usuario) y **publicadas/programadas** (aprobado: "súbelo a Facebook"):
   Parte 1 d39d8aab publicada ya el 28/12 18:40 (https://www.facebook.com/reel/1064967633318516, texto con pregunta al inicio) · Parte 2 062f590b 29/12 20:00 · Parte 3 6a22d10b 30/12 20:00 (hora de México).
   Desde el 31/12: 3 partes por caso el mismo día del largo (12:00, 16:00, 20:00). Ver CLAUDE.md paso 11b.
+
+## Estrategia para crecer (2026-12-29, el usuario: "publica cosas más interesantes en Facebook, dejo todo en tus manos para generar audiencia")
+1. **Títulos de las partes con intriga**, no el nombre del caso: "¿QUIÉN ERA Z?", "51 AÑOS OCULTO", "LO DESCIFRARON" (máx. ~14 caracteres por línea).
+2. **Texto**: 1.ª línea = pregunta o dato imposible (es lo único que se ve en el feed); al final, una pregunta abierta de opinión.
+   Nada de cebos que Facebook castiga ("comenta SÍ", "comparte si…", "etiqueta a…").
+3. **Escena completa** en la tarjeta vertical (sin recortes) y detective 3D en la esquina.
+4. **Ritmo** 08:00 · 13:00 · 19:00 (México) a la par de YouTube, cola en `cola_publicacion.md`.
+5. **Próximas pruebas** (una por semana, medir el lunes): a) publicación de imagen diaria "La pista del día" (un dato real del caso + pregunta) para comentarios;
+   b) parte 1 más corta (60-90 s) para enganchar y partes 2-3 más largas; c) casos con más búsquedas en Latinoamérica (México, Colombia, Argentina, Ecuador).
+6. **Métricas cada lunes**: vistas de 3 s y de 1 min, seguidores nuevos y comentarios por publicación (`vidiq_facebook_my_post_analytics` si no gasta créditos; si no, Meta Business Suite → Estadísticas).
