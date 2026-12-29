@@ -58,3 +58,4 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 5. **Próximas pruebas** (una por semana, medir el lunes): a) publicación de imagen diaria "La pista del día" (un dato real del caso + pregunta) para comentarios;
    b) parte 1 más corta (60-90 s) para enganchar y partes 2-3 más largas; c) casos con más búsquedas en Latinoamérica (México, Colombia, Argentina, Ecuador).
 6. **Métricas cada lunes**: vistas de 3 s y de 1 min, seguidores nuevos y comentarios por publicación (`vidiq_facebook_my_post_analytics` si no gasta créditos; si no, Meta Business Suite → Estadísticas).
+- 2026-12-29: serie del Zodiaco subida (4c37f640, a767a1c2, a6b09b12) y programada: 7318a3f4 (29/12 08:00), e852885c (29/12 13:00), 53ba780c (30/12 08:00). BTK 2 y 3 movidas a las 19:00.

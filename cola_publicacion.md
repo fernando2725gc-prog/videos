@@ -73,6 +73,6 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | Fecha | 08:00 | 13:00 | 19:00 |
 |---|---|---|---|
 | 2026-12-28 | — | — | BTK Parte 1 (publicada ya a las 18:40: https://www.facebook.com/reel/1064967633318516) |
-| 2026-12-29 | Zodiaco Parte 1 | Zodiaco Parte 2 | BTK Parte 2 (062f590b, programada) |
-| 2026-12-30 | Zodiaco Parte 3 | Golden State Parte 1 (por producir) | BTK Parte 3 (6a22d10b, programada) |
+| 2026-12-29 | Zodiaco Parte 1 (7318a3f4, programada) | Zodiaco Parte 2 (e852885c, programada) | BTK Parte 2 (062f590b, programada) |
+| 2026-12-30 | Zodiaco Parte 3 (53ba780c, programada) | Golden State Parte 1 (por producir) | BTK Parte 3 (6a22d10b, programada) |
 Pendientes en cola: Golden State Partes 2-3 → 31/12 08:00 y 13:00; luego el caso siguiente.
