@@ -175,3 +175,19 @@ Con los datos del 11/12 al 27/12 (sin gastar créditos: queda 1).
 4. **Cuando alguien entra, se queda** (sugeridos: 5:17 de media, 42 %). El contenido retiene; el fallo está antes del clic.
 5. **Cambiamos demasiado y demasiado seguido** (estilo de dibujo, nicho, fórmula de miniatura cada semana): ningún cambio llega a medirse.
 Decisión propuesta: casos reales como nicho principal durante 4 semanas sin cambiar el formato (salvo miniaturas por Probar y comparar), el canal limpio y enfocado en ese tema, cada Short enlazado a su largo, y medir con el CTR de Studio.
+
+## Análisis de audiencia de ambos canales (martes 2026-12-29, pedido del usuario, 15 créditos: quedan 6)
+
+**YouTube, edad y género (15-28/12)**: hombres 65 %, mujeres 35 %. 25-34 años 32 %, 35-44 años 28 %, 45-54 años 17 %, 55-64 años 12 %, 65+ 8 %, menores de 25 solo 3 %. **El 37 % tiene 45 años o más.** Países (última medición, 14-20/12): México, Argentina, EE. UU. (hispanos), España, Perú, Chile, Colombia.
+
+**Facebook (La Pista Clave, 1 día)**: 1 seguidor. Reels: BTK parte 1, 283 vistas y 254 personas alcanzadas en ~15 h (1 reacción); **central nuclear, 228 vistas y 214 personas en ~4 h** (2 reacciones); Zodiaco parte 1, 92 vistas en ~2 h. Sin comentarios ni compartidos todavía.
+
+**Conclusiones**
+1. El público real son **hombres latinos de 25 a 54 años, sobre todo de México**: les interesan los robos y fugas famosos, la tecnología que hay detrás (motores, aviones, energía) y los casos de su propio país, más que las historias lejanas de supervivencia en el mar (Alvarenga, Poon Lim: ~100 vistas por Short).
+2. Lo que mejor funciona en las dos plataformas es la **curiosidad con un suceso real** (Oklo, los cables de 1929, el chocolate en el microondas, la gasolina premium). En Facebook, el explicativo de la central nuclear sacó unas 3 veces más vistas por hora que el caso BTK.
+3. Facebook ya reparte los Reels a gente que no sigue la página (200-250 personas por Reel el primer día): el problema no es el alcance inicial sino convertirlo en seguidores (1).
+
+**Cambios (uno por canal)**
+- YouTube: los casos de **México y Latinoamérica** pasan al frente de la cola (Museo de Antropología 1985, fuga del Chapo 2015, robo del Banco Río 2006) y los lunes de "cómo funciona" pasan a ser **la ciencia que atrapa criminales** (huellas dactilares con el caso de Vucetich en Argentina, el polígrafo, la caja negra), para que los dos formatos hablen del mismo tema y YouTube entienda el canal.
+- Facebook: 3 pilares por horario (08:00 cómo funciona con suceso real, 13:00 historia real, 19:00 caso real) y el inodoro el 30/12 a las 13:00.
+- Medir el lunes 2027-01-04: vistas por hora de cada Reel según el pilar; seguidores nuevos de la página.
