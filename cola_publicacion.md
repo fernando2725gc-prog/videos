@@ -68,9 +68,12 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-29 | Zodiaco: https://youtu.be/Dk7Ipc4tCn8 (08:00) | Inodoro ¿empuja o jala?: https://youtu.be/kaMFfsmRaiQ (13:00) | Inodoro ¿por qué bajar la tapa?: https://youtu.be/5qml8maqrjY (19:00) |
 
 ## Cola de Facebook (página La Pista Clave, 08:00 · 13:00 · 19:00 México, a la par de YouTube)
+Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:00, éxitos de YouTube consolidados en un solo video vertical.
 | Fecha | 08:00 | 13:00 | 19:00 |
 |---|---|---|---|
-| 2026-12-28 | — | — | BTK Parte 1 (publicada ya a las 18:40: https://www.facebook.com/reel/1064967633318516) |
-| 2026-12-29 | Zodiaco Parte 1 (7318a3f4, programada) | Zodiaco Parte 2 (e852885c, programada) | BTK Parte 2 (062f590b, programada) |
-| 2026-12-30 | Zodiaco Parte 3 (53ba780c, programada) | Golden State Parte 1 (por producir) | BTK Parte 3 (6a22d10b, programada) |
-Pendientes en cola: Golden State Partes 2-3 → 31/12 08:00 y 13:00; luego el caso siguiente.
+| 2026-12-28 | — | — | BTK Parte 1 (publicada 18:40: https://www.facebook.com/reel/1064967633318516) |
+| 2026-12-29 | Zodiaco Parte 1 (7318a3f4) · extra 06:00 Central nuclear publicada ya: https://www.facebook.com/reel/1056070657572664 | Zodiaco Parte 2 (e852885c) | BTK Parte 2 (062f590b) |
+| 2026-12-30 | Zodiaco Parte 3 (53ba780c) | Ada Blackjack (d9e30cf1) | BTK Parte 3 (6a22d10b) |
+| 2026-12-31 | Microondas (6c385781) | Internet bajo el mar (ff802e93) | Golden State (por producir hoy) |
+| 2027-01-01 | Poon Lim (render) | Hachiko (render) | caso del 1/1 |
+| 2027-01-02 | Motor premium (render) | siguiente éxito | caso del 2/1 |
