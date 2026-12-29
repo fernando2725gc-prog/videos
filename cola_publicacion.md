@@ -68,3 +68,11 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip: pi41qAU-fnU (13:00) | Tarjeta plancha IBM: rfc3eq_c2l8 (19:00) |
 | 2026-12-28 (extra) | BTK (caso real, pedido del usuario): NpC1STvFOGg (publicado ya a las 11:32 por pedido del usuario; estaba a las 18:00) | | |
 | 2026-12-29 | Zodiaco: borrador 528fa8b2-e1f4-4319-ae4b-86f20caadc99 (08:00; se publica a las 08:06 UTC con el aviso trig_01Qk5aKVXDFgCUKPzUUZegRW, cupo de hoy gastado) | edb72865 (13:00, pendiente) | 420018c7 (19:00, pendiente) |
+
+## Cola de Facebook (página La Pista Clave, 08:00 · 13:00 · 19:00 México, a la par de YouTube)
+| Fecha | 08:00 | 13:00 | 19:00 |
+|---|---|---|---|
+| 2026-12-28 | — | — | BTK Parte 1 (publicada ya a las 18:40: https://www.facebook.com/reel/1064967633318516) |
+| 2026-12-29 | Zodiaco Parte 1 | Zodiaco Parte 2 | BTK Parte 2 (062f590b, programada) |
+| 2026-12-30 | Zodiaco Parte 3 | Golden State Parte 1 (por producir) | BTK Parte 3 (6a22d10b, programada) |
+Pendientes en cola: Golden State Partes 2-3 → 31/12 08:00 y 13:00; luego el caso siguiente.

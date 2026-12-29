@@ -138,10 +138,10 @@ def render_short(spec):
     vid = f"{OUT}/build/{name}/video.mp4"
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{VW}x{VH}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
-    CW, CH = 1200, 1080            # ventana recortada de la escena
-    sc = (VW - 60) / CW            # escala de la tarjeta
+    CW, CH = 1920, 1080            # escena completa (desde 2026-12-29: los recortes de 1200/1440 cortaban cifras y textos de los bordes)
+    sc = (VW - 40) / CW            # escala de la tarjeta
     cardw, cardh = CW * sc, CH * sc
-    cx0, cy0 = 30, 450
+    cx0, cy0 = 20, 900 - CH * sc / 2   # centrada entre el título y los subtítulos
     gt = 0.0
     clip = gancho_clip(SLUG, name)
     for si, (key, f, vis, T, groups) in enumerate(segs):
