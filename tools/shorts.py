@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _base import *
 import cairo
 import papel as P
+import estilo3d as E
 LABEL = "historia real"   # cada historia puede cambiarlo con LABEL en su shorts.py
 
 VW, VH = 1080, 1920
@@ -12,7 +13,8 @@ CTA = "La historia completa está en mi canal."
 TEMPO = 1.05
 SLUG = None
 SUBDIR = "shorts"                                   # tools/facebook.py usa "facebook"
-CTA_TXT = ("historia completa", "en mi canal")     # pegatinas del cierre (7.º campo opcional por video)
+CTA_TXT = ("historia completa", "en mi canal")
+GUIA3D = "detective"                               # objeto 3D de la esquina (kit/estilo3d.py)     # pegatinas del cierre (7.º campo opcional por video)
 async def tts_words(text, out, rate):
     """voz + tiempos de cada palabra (edge-tts WordBoundary) -> out.mp3 y out.json"""
     import edge_tts, edge_tts.communicate as ec, json
@@ -173,9 +175,8 @@ def render_short(spec):
             P.sticker(v, title[0], VW / 2, 170, gt, 0.0, style="paper", size=118, rot=-0.03)
             P.sticker(v, title[1], VW / 2, 330, gt, 0.25, style="orange", size=108, rot=0.02)
             # guia abajo
-            v.save(); v.translate(160, 1660); v.scale(0.72, 0.72)
-            A.mascot(v, 0, 0, 1.0, gt, mood="smile", look=(1, -0.4), pose="wave" if key == "cta" else "idle")
-            v.restore()
+            # guía abajo: detective 3D (desde 2026-12-29 sustituye a la mascota Tico, que al usuario no le gustaba)
+            E.float_icon(v, GUIA3D, 165, 1690, 210, gt, amp=8, speed=1.2)
             P.sound_bars(v, 280, 1705, gt, n=11, talking=True)
             if key == "cta":
                 P.sticker(v, ctas[0], 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
