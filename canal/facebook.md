@@ -61,3 +61,9 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 - 2026-12-29: serie del Zodiaco subida (4c37f640, a767a1c2, a6b09b12) y programada: 7318a3f4 (29/12 08:00), e852885c (29/12 13:00), 53ba780c (30/12 08:00). BTK 2 y 3 movidas a las 19:00.
 - 2026-12-29: disposición "fb" en tools/shorts.py (título en y 375-505, escena completa, subtítulos en y 1290): se ve entera con el recorte 4:5 del feed y con los botones de los Reels.
   Re-subidas y cambiadas en las publicaciones programadas: Zodiaco 1-3 (5fa8d108, a70dae9f, ee113335) y BTK 2-3 (0232dc62, 47ae345d). La BTK Parte 1 ya publicada se queda con el diseño viejo.
+
+## Un solo video por historia (2026-12-29, el usuario: "publica en Facebook videos de YouTube que hayan pegado… en un solo video todo, consolidemos lo que se pueda")
+- Cada caso nuevo: 1 video vertical de 3-4 min (ya no 3 partes). BTK y Zodiaco se quedan en partes porque ya estaban programados.
+- Éxitos de YouTube consolidados (1 video cada uno, disposición "fb"): Poon Lim (Short 899 vistas), Hachiko (857), motor premium (756, 74 % visto),
+  Oklo / central nuclear (1.154), cables de 1929 / Internet bajo el mar (978), microondas chocolate (871, 91 %), Ada Blackjack (843, 84-111 %).
+- Siguientes candidatos: pantalla táctil (661), Violet Jessop (1.092), avión (177 en largo), aire acondicionado (138), Tom Neale (329 min), Callahan (220 min).
