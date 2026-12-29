@@ -2,7 +2,7 @@
 
 Plan (pedido por el usuario el 2026-12-28, desde el 2026-12-29): **1 video largo TODOS los días + 2 Shorts todos los días**, en público y programados.
 - Video largo: **08:00** hora de México (America/Mexico_City) del día siguiente a su producción. Lunes "cómo funciona"; martes a domingo "casos reales". Cada largo deja 2 Shorts en la cola.
-- Shorts: **13:00** y **19:00** del mismo día.
+- Shorts: **13:00** y **19:00** del mismo día, y desde el 2026-12-30 son **los 2 Shorts del largo de ese día** (plan de rescate). La tabla de espera de abajo queda de reserva.
 - Se programan con `privacyStatus` "public" + `publishAt`: el video sube privado y YouTube lo hace público a esa hora.
 - Límite: 3 subidas a YouTube al día (vidIQ gratis y canal sin verificar). Una corrida diaria = 3 subidas, nada más.
 

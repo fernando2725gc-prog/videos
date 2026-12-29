@@ -170,3 +170,26 @@ def ia_bg(ctx, path, t, T, z0=1.0, z1=1.07, pan=(0.0, 0.0), dark=0.0, mark=True)
     g = cairo.LinearGradient(0, 0, 0, 1080); g.add_color_stop_rgba(0, 0, 0, 0, 0.25 + dark); g.add_color_stop_rgba(0.35, 0, 0, 0, dark)
     g.add_color_stop_rgba(0.75, 0, 0, 0, dark); g.add_color_stop_rgba(1, 0, 0, 0, 0.30 + dark); ctx.set_source(g); ctx.rectangle(0, 0, 1920, 1080); ctx.fill()
     if mark: draw_text(ctx, "ilustración generada con IA", 1820, 1030, 20, (1, 1, 1), RUBIK, align="r")
+
+
+# Pantalla final (desde 2026-12-29, plan de rescate): los últimos ~20 s de cada largo dejan dos huecos 16:9
+# y un círculo para los elementos de la pantalla final de YouTube Studio (video + "mejor para el espectador"
+# + suscribirse). El usuario la copia en Studio con "Importar desde video". Lo que se lee queda por encima
+# de y≈880 (abajo van los subtítulos).
+END_SLOTS = ((150, 360, 720, 405), (1050, 360, 720, 405))   # x, y, w, h de cada hueco (16:9)
+END_SUB = (960, 145, 90)                                    # centro y radio del botón de suscribirse
+
+def pantalla_final(ctx, t, T, titulo="SIGUIENTE CASO", izq="caso anterior", der="elegido para ti", col=GOLD):
+    """Fondo azul tinta con foco, dos marcos que respiran y el círculo de suscripción. Los videos reales los pone Studio."""
+    vgrad(ctx, (0.06, 0.09, 0.18), (0.02, 0.03, 0.07))
+    glow(ctx, 960, 520, 820, (0.25, 0.35, 0.65), 0.35)
+    label(ctx, titulo, 960, 315, 60, col, font="Anton")
+    for i, ((x, y, w, h), sub) in enumerate(zip(END_SLOTS, (izq, der))):
+        p = clamp((t - 0.3 - i * 0.25) / 0.5); br = 0.5 + 0.5 * math.sin(t * 2.4 + i)
+        ctx.save(); ctx.set_source_rgba(0, 0, 0, 0.45 * p); rrect(ctx, x, y, w, h, 18); ctx.fill(); ctx.restore()
+        neon_rect(ctx, x, y, w, h, col=col if i == 0 else CYAN, lw=5, p=p, fill=None)
+        ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.10 + 0.08 * br); rrect(ctx, x + 10, y + 10, w - 20, h - 20, 12); ctx.fill(); ctx.restore()
+        label(ctx, sub.upper(), x + w / 2, y + h + 55, 38, WHITE)
+    cx, cy, r = END_SUB
+    ctx.save(); ctx.set_source_rgba(1, 1, 1, 0.12 + 0.10 * math.sin(t * 3)); ctx.arc(cx, cy, r + 14, 0, 2 * math.pi); ctx.fill(); ctx.restore()
+    ctx.save(); ctx.set_line_width(5); ctx.set_source_rgba(*WARN, 0.95); ctx.arc(cx, cy, r, 0, 2 * math.pi); ctx.stroke(); ctx.restore()

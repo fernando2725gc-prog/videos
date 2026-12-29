@@ -25,3 +25,10 @@ Una mejora concreta por corrida. Se mide los lunes en `metricas.md`.
 | 2026-12-28 (d) | **Kit gráfico 3D** (pedido del usuario: personajes poco agradables): guía nuevo `Guia` con cabeza 3D y expresiones reales, ~300 objetos 3D Fluent Emoji (MIT) en `kit/estilo3d.py`, brillo `bloom` en el acabado cine, y miniaturas v7 con piezas 3D + **3 versiones** para Probar y comparar (BTK: "UN DISQUETE", "¿QUIÉN ES DENNIS?", "LE MINTIERON"). | BTK (miniaturas); escenas desde el próximo video | Resultado de Probar y comparar de BTK (cuál gana) y retención del primer video con el kit 3D frente a los anteriores. |
 | 2026-12-28 (e) | **Plan diario** (pedido del usuario): 1 largo cada día a las 08:00 (lunes cómo funciona, martes a domingo casos reales de 15-30 min), 2 Shorts por largo con el gancho más fuerte, kit 3D y 3 miniaturas en todo. | Desde el 29/12 (K02 Zodiaco) | Vistas por largo a 7 días, retención a 30 s y suscriptores por semana frente a la semana del 21/12. |
 | 2026-12-28 (f) | Revisión de métricas: el puente Short → largo dio 2 vistas de 4.564. Desde hoy cada Short se conecta a su largo con "Video relacionado" en Studio (lo pone el usuario; lista en relacionados.md). | Shorts de BTK y Zodiaco | Vistas desde SHORTS_CONTENT_LINKS el 4/1 (hoy 2). |
+
+## 2026-12-29 — Plan de rescate (pedido del usuario: "usa todo el arsenal")
+- Shorts = tráilers del largo del mismo día (13:00 y 19:00), sin revelar el desenlace; nuevo cierre por defecto "Cómo termina, te lo cuento en el video completo. Toca el enlace de aquí abajo."
+- Largos: escena final de 18-22 s con `pantalla_final` (kit/cine.py) para la pantalla final de Studio y un caso relacionado nombrado en la voz.
+- Facebook: solo casos reales + historias reales; los 3 "cómo funciona" programados (microondas, internet, motor) se cambian por Violet Jessop, Tom Neale y Callahan.
+- Tareas del usuario en `canal/tareas_usuario.md`.
+- Medir el lunes 2027-01-04: vistas de los largos desde SHORTS_CONTENT_LINKS y desde sugeridos (hoy 2 y 120); reproducciones de los Reels de Facebook por tema.

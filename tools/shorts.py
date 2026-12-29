@@ -9,11 +9,11 @@ import estilo3d as E
 LABEL = "historia real"   # cada historia puede cambiarlo con LABEL en su shorts.py
 
 VW, VH = 1080, 1920
-CTA = "La historia completa está en mi canal."
+CTA = "Cómo termina, te lo cuento en el video completo. Toca el enlace de aquí abajo."   # 2026-12-29: bucle abierto hacia el largo
 TEMPO = 1.05
 SLUG = None
 SUBDIR = "shorts"                                   # tools/facebook.py usa "facebook"
-CTA_TXT = ("historia completa", "en mi canal")
+CTA_TXT = ("el final", "en el video completo")
 GUIA3D = "detective"                               # objeto 3D de la esquina (kit/estilo3d.py)     # pegatinas del cierre (7.º campo opcional por video)
 # Disposición vertical. "short" = YouTube Shorts. "fb" (desde 2026-12-29) = Facebook: el feed recorta a 4:5 (y 285-1635)
 # y los Reels tapan arriba, abajo (texto de la publicación) y la columna derecha de botones; todo lo que se lee va en y 300-1400.
