@@ -67,3 +67,15 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 - Éxitos de YouTube consolidados (1 video cada uno, disposición "fb"): Poon Lim (Short 899 vistas), Hachiko (857), motor premium (756, 74 % visto),
   Oklo / central nuclear (1.154), cables de 1929 / Internet bajo el mar (978), microondas chocolate (871, 91 %), Ada Blackjack (843, 84-111 %).
 - Siguientes candidatos: pantalla táctil (661), Violet Jessop (1.092), avión (177 en largo), aire acondicionado (138), Tom Neale (329 min), Callahan (220 min).
+
+### Éxitos de YouTube consolidados (29/12, un solo video de 3-4 min, LAYOUT "fb")
+| Video | Media vidIQ | postId | Cuándo (México) |
+|---|---|---|---|
+| Central nuclear | d644562f | fb240aef | publicado 29/12: https://www.facebook.com/reel/1056070657572664 |
+| Ada Blackjack | 745754b7 | d9e30cf1 | 30/12 13:00 |
+| Microondas | 0826436b | 6c385781 | 31/12 08:00 |
+| Internet bajo el mar | a46c5d95 | ff802e93 | 31/12 13:00 |
+| Poon Lim | d27543db | 32ee29d6 | 01/01 08:00 |
+| Hachiko | 1adb93a2 | 46a2e72b | 01/01 13:00 |
+| Motor (gasolina premium) | a0c51fa2 | f8fbf05a | 02/01 08:00 |
+Pendientes para 02/01 13:00 en adelante: pantalla táctil, Violet Jessop, avión, aire acondicionado, Tom Neale, Callahan.
