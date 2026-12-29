@@ -12,8 +12,6 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 
 | postId | Short | Nota |
 |---|---|---|
-| edb72865-a160-4aff-916c-edb41fb5f3dc | Inodoro: ¿empuja o jala? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
-| 420018c7-e5f4-4eac-993e-1e144dbcec2b | Inodoro: ¿por qué bajar la tapa? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 597eb0ca-9901-42f4-aa4f-701874c51fae | Submarino: ¿cómo baja sin motor? | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 17afb642-7e18-480b-bbdb-c516ee88366c | Submarino: ¡crac! a 9.000 m (Trieste) | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
 | 3663aa18-9f3b-46d0-a380-1719eda51842 | Submarino: un submarino en una botella | cinemático + gancho de pregunta + cierre en bucle (con enlace al largo) |
@@ -22,8 +20,8 @@ SIN publicar (`vidiq_social_post_draft_create`) y su postId se añade AL FINAL d
 | f2f97ede-388d-4216-aa92-8587eda6d768 | BTK: la policía le mintió | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
 | fda64299-f192-4a94-9baa-dd406b7635a8 | BTK: ¿tus fotos dicen dónde estabas? | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
 | 92d4f9d5-c4fe-4a31-9a16-e8eaa5a829df | BTK: el ADN de tu familia | caso real + gancho de pregunta (con enlace al largo NpC1STvFOGg) |
-| 2d184d54-a1b6-4b03-a7e5-bfe238817578 | Zodiaco: 51 años sin leerse | caso real + gancho de pregunta (poner enlace al largo cuando tenga ID) |
-| a4d16d35-096b-4de2-b88b-2d168521313f | Zodiaco: la pareja que lo descifró | caso real + gancho de pregunta (poner enlace al largo cuando tenga ID) |
+| 2d184d54-a1b6-4b03-a7e5-bfe238817578 | Zodiaco: 51 años sin leerse | caso real + gancho de pregunta (con enlace al largo Dk7Ipc4tCn8) |
+| a4d16d35-096b-4de2-b88b-2d168521313f | Zodiaco: la pareja que lo descifró | caso real + gancho de pregunta (con enlace al largo Dk7Ipc4tCn8) |
 
 ### Reserva: Shorts de historias (plan del 2026-12-26: solo se usan si la cola de arriba queda vacía)
 Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA, no aquí.
@@ -67,7 +65,7 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-27 | (domingo: sin largo, plan nuevo) | Rascacielos Citicorp: yWWuMFjjN0s (13:00) | Rascacielos Taipei 101: prwALlO7RWg (19:00) |
 | 2026-12-28 | Submarino: ptUSIZkXBks (08:00, gancho Trieste 1960 + miniatura v5 rediseñada "SE LLENA / DE AGUA") | Tarjeta chip: pi41qAU-fnU (13:00) | Tarjeta plancha IBM: rfc3eq_c2l8 (19:00) |
 | 2026-12-28 (extra) | BTK (caso real, pedido del usuario): NpC1STvFOGg (publicado ya a las 11:32 por pedido del usuario; estaba a las 18:00) | | |
-| 2026-12-29 | Zodiaco: borrador 528fa8b2-e1f4-4319-ae4b-86f20caadc99 (08:00; se publica a las 08:06 UTC con el aviso trig_01Qk5aKVXDFgCUKPzUUZegRW, cupo de hoy gastado) | edb72865 (13:00, pendiente) | 420018c7 (19:00, pendiente) |
+| 2026-12-29 | Zodiaco: https://youtu.be/Dk7Ipc4tCn8 (08:00) | Inodoro ¿empuja o jala?: https://youtu.be/kaMFfsmRaiQ (13:00) | Inodoro ¿por qué bajar la tapa?: https://youtu.be/5qml8maqrjY (19:00) |
 
 ## Cola de Facebook (página La Pista Clave, 08:00 · 13:00 · 19:00 México, a la par de YouTube)
 | Fecha | 08:00 | 13:00 | 19:00 |

@@ -110,4 +110,5 @@ Cuando salgan, enlazarlos así:
 6. **Tarjetas** a mitad de cada video largo hacia otro video del mismo tipo.
 
 - Shorts de BTK (btk_1_disquete, btk_2_trampa, btk_3_tus_fotos, btk_4_adn) → https://youtu.be/NpC1STvFOGg
-- Zodiaco (Shorts 2d184d54, a4d16d35) → largo del Zodiaco (ID pendiente: se pone el 29/12 al publicarse)
+- Zodiaco (Shorts 2d184d54, a4d16d35) → largo del Zodiaco Dk7Ipc4tCn8 (enlace ya en sus descripciones)
+- Inodoro (Shorts kaMFfsmRaiQ, 5qml8maqrjY, publicados el 29/12) → largo del inodoro zX77d3DxXrA
