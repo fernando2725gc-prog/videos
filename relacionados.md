@@ -112,3 +112,4 @@ Cuando salgan, enlazarlos así:
 - Shorts de BTK (btk_1_disquete, btk_2_trampa, btk_3_tus_fotos, btk_4_adn) → https://youtu.be/NpC1STvFOGg
 - Zodiaco (Shorts 2d184d54, a4d16d35) → largo del Zodiaco Dk7Ipc4tCn8 (enlace ya en sus descripciones)
 - Inodoro (Shorts kaMFfsmRaiQ, 5qml8maqrjY, publicados el 29/12) → largo del inodoro zX77d3DxXrA
+- Golden State (Shorts f854a22e y f89d821d) → largo del 30/12 (poner el ID cuando esté publicado)

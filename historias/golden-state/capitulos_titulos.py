@@ -1,0 +1,21 @@
+# Títulos de capítulo por escena (solo las que abren capítulo); los usa la descripción.
+CAP = {
+ "s01": "18 de abril de 2018: un hisopo en una manija", "s03": "La técnica y el error que casi arruina el caso",
+ "s05": "Con respeto a las víctimas", "s06": "18 de junio de 1976: Rancho Cordova",
+ "s09": "Febrero de 1978: los primeros homicidios", "s10": "1979: los ataques paran de golpe",
+ "s11": "600 km al sur: otra serie", "s13": "1986: el rastro se enfría",
+ "s14": "2001: el ADN une los dos casos", "s17": "Qué es CODIS y por qué no sirvió",
+ "s20": "El nombre: Golden State Killer", "s22": "2016: 50.000 dólares de recompensa",
+ "s24": "Marzo de 2017: Barbara Rae-Venter", "s25": "La idea: no buscar al culpable, buscar a sus primos",
+ "s26": "Cuánto ADN compartes con un primo", "s28": "El truco estadístico",
+ "s30": "GEDmatch: subir el ADN de la escena", "s32": "Construir el árbol hasta los tatarabuelos",
+ "s34": "Podar el árbol: edad, sexo y lugar", "s35": "El hombre equivocado en Oregón",
+ "s38": "Un solo nombre: Citrus Heights", "s39": "El detalle que lo explicaba todo: era policía",
+ "s41": "1979: un martillo y un repelente para perros", "s42": "Un árbol no es una prueba",
+ "s43": "La manija de la puerta", "s44": "El pañuelo en la basura",
+ "s45": "24 de abril de 2018: la detención", "s46": "\"Una aguja en un pajar\"",
+ "s47": "2020: se declara culpable", "s48": "Por qué no hubo pena de muerte",
+ "s49": "21 de agosto de 2020: cadena perpetua", "s50": "Cientos de casos fríos después",
+ "s51": "Tu ADN es también el de tu familia", "s52": "El debate hoy",
+ "s53": "Vuelta al estacionamiento", "s54": "¿Tú qué opinas?", "s55": "Siguiente caso",
+}

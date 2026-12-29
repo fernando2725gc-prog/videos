@@ -32,3 +32,5 @@ Una mejora concreta por corrida. Se mide los lunes en `metricas.md`.
 - Facebook: solo casos reales + historias reales; los 3 "cómo funciona" programados (microondas, internet, motor) se cambian por Violet Jessop, Tom Neale y Callahan.
 - Tareas del usuario en `canal/tareas_usuario.md`.
 - Medir el lunes 2027-01-04: vistas de los largos desde SHORTS_CONTENT_LINKS y desde sugeridos (hoy 2 y 120); reproducciones de los Reels de Facebook por tema.
+
+| 2026-12-29 (b) | **Explicador dentro del caso real**: el bloque central del largo (10 escenas) enseña CÓMO funciona la genealogía genética con gráficos de "cómo funciona" (hélice de ADN animada, barras de ADN compartido 50 % / 12,5 % / < 1 %, segmentos de cromosoma, árbol genealógico que crece nivel a nivel y rejilla de base de datos). Hasta ahora los casos solo narraban; esta es la primera vez que el caso se explica con el kit de gráficos didácticos, que es lo que mejor retiene en el canal (los "cómo funciona" sacan ~3× más vistas por hora en Facebook). | Golden State Killer (largo del 30/12) | Retención media y % visto entre el minuto 5 y el 9 (el bloque explicativo) frente a BTK y Zodiaco, el lunes 4/1 |
