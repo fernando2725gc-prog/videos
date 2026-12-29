@@ -73,9 +73,9 @@ Monetización: Meta Business Suite → Monetización (dice si la página ya es e
 |---|---|---|---|
 | Central nuclear | d644562f | fb240aef | publicado 29/12: https://www.facebook.com/reel/1056070657572664 |
 | Ada Blackjack | 745754b7 | d9e30cf1 | 30/12 13:00 |
-| Microondas | 0826436b | 6c385781 | 31/12 08:00 |
-| Internet bajo el mar | a46c5d95 | ff802e93 | 31/12 13:00 |
+| ~~Microondas~~ → Violet Jessop | 21a6465d | 6c385781 | 31/12 08:00 |
+| ~~Internet bajo el mar~~ → Steven Callahan | acad32c8 | ff802e93 | 31/12 13:00 |
 | Poon Lim | d27543db | 32ee29d6 | 01/01 08:00 |
 | Hachiko | 1adb93a2 | 46a2e72b | 01/01 13:00 |
-| Motor (gasolina premium) | a0c51fa2 | f8fbf05a | 02/01 08:00 |
-Pendientes para 02/01 13:00 en adelante: pantalla táctil, Violet Jessop, avión, aire acondicionado, Tom Neale, Callahan.
+| ~~Motor~~ → Tom Neale | 0488b0af | f8fbf05a | 02/01 08:00 |
+Plan de rescate (29/12): la página solo publica casos reales e historias reales; los "cómo funciona" se cambiaron. Siguientes historias para 08:00/13:00: Selkirk, Onoda, Shackleton, Juliane Koepcke, Alvarenga, mineros de Atacama, cueva de Tailandia.

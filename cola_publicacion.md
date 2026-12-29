@@ -74,6 +74,6 @@ Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:0
 | 2026-12-28 | — | — | BTK Parte 1 (publicada 18:40: https://www.facebook.com/reel/1064967633318516) |
 | 2026-12-29 | Zodiaco Parte 1 (7318a3f4) · extra: Central nuclear publicada al momento (https://www.facebook.com/reel/1056070657572664) | Zodiaco Parte 2 (e852885c) | BTK Parte 2 (062f590b) |
 | 2026-12-30 | Zodiaco Parte 3 (53ba780c) | Ada Blackjack (d9e30cf1) | BTK Parte 3 (6a22d10b) |
-| 2026-12-31 | Microondas (6c385781) | Internet bajo el mar (ff802e93) | Golden State (por producir hoy) |
+| 2026-12-31 | Violet Jessop (6c385781) | Steven Callahan (ff802e93) | Golden State (por producir hoy) |
 | 2027-01-01 | Poon Lim (32ee29d6) | Hachiko (46a2e72b) | caso del 1/1 |
-| 2027-01-02 | Motor premium (f8fbf05a) | siguiente éxito (pantalla táctil, Violet Jessop, avión…) | caso del 2/1 |
+| 2027-01-02 | Tom Neale (f8fbf05a) | siguiente historia real (Selkirk, Onoda, Shackleton…) | caso del 2/1 |
