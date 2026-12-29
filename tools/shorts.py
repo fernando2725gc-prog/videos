@@ -15,6 +15,15 @@ SLUG = None
 SUBDIR = "shorts"                                   # tools/facebook.py usa "facebook"
 CTA_TXT = ("historia completa", "en mi canal")
 GUIA3D = "detective"                               # objeto 3D de la esquina (kit/estilo3d.py)     # pegatinas del cierre (7.º campo opcional por video)
+# Disposición vertical. "short" = YouTube Shorts. "fb" (desde 2026-12-29) = Facebook: el feed recorta a 4:5 (y 285-1635)
+# y los Reels tapan arriba, abajo (texto de la publicación) y la columna derecha de botones; todo lo que se lee va en y 300-1400.
+LAYOUTS = {
+    "short": dict(t1=170, t2=330, ts1=118, ts2=108, card_w=1040, card_cy=900, cap_y=1470, cap_size=74,
+                  cta=((690, 1600), (690, 1735)), label=(720, 1690), guia=(165, 1690), bars=(280, 1705)),
+    "fb":    dict(t1=375, t2=505, ts1=96, ts2=84, card_w=1040, card_cy=880, cap_y=1290, cap_size=82,
+                  cta=((470, 1400), (470, 1515)), label=(720, 1700), guia=(165, 1700), bars=(280, 1715)),
+}
+LAYOUT = "short"
 async def tts_words(text, out, rate):
     """voz + tiempos de cada palabra (edge-tts WordBoundary) -> out.mp3 y out.json"""
     import edge_tts, edge_tts.communicate as ec, json
@@ -55,7 +64,7 @@ def draw_caption(v, groups, ts):
         nxt = groups[k + 1][0][0] if k + 1 < len(groups) else gr[-1][1] + 0.6
         if gr[0][0] - 0.05 <= ts < nxt: g = gr; break
     if not g: return
-    size = 74; y = 1470
+    L = LAYOUTS[LAYOUT]; size = L["cap_size"]; y = L["cap_y"]
     ws = [w.upper() for _, _, w in g]
     widths = [P.text_extent(v, w, size, P.LILITA).x_advance for w in ws]
     sp = 22; tot = sum(widths) + sp * (len(ws) - 1)
@@ -139,9 +148,10 @@ def render_short(spec):
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{VW}x{VH}", "-r", str(FPS), "-i", "-",
                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
     CW, CH = 1920, 1080            # escena completa (desde 2026-12-29: los recortes de 1200/1440 cortaban cifras y textos de los bordes)
-    sc = (VW - 40) / CW            # escala de la tarjeta
+    L = LAYOUTS[LAYOUT]
+    sc = L["card_w"] / CW          # escala de la tarjeta
     cardw, cardh = CW * sc, CH * sc
-    cx0, cy0 = 20, 900 - CH * sc / 2   # centrada entre el título y los subtítulos
+    cx0, cy0 = (VW - cardw) / 2, L["card_cy"] - CH * sc / 2   # centrada entre el título y los subtítulos
     gt = 0.0
     clip = gancho_clip(SLUG, name)
     for si, (key, f, vis, T, groups) in enumerate(segs):
@@ -172,17 +182,17 @@ def render_short(spec):
             v.scale(sc, sc); v.set_source_surface(hsurf, -CW / 2 - (1920 - CW) / 2, -CH / 2); v.paint()
             v.restore()
             # titulo fijo arriba
-            P.sticker(v, title[0], VW / 2, 170, gt, 0.0, style="paper", size=118, rot=-0.03)
-            P.sticker(v, title[1], VW / 2, 330, gt, 0.25, style="orange", size=108, rot=0.02)
+            P.sticker(v, title[0], VW / 2, L["t1"], gt, 0.0, style="paper", size=L["ts1"], rot=-0.03)
+            P.sticker(v, title[1], VW / 2, L["t2"], gt, 0.25, style="orange", size=L["ts2"], rot=0.02)
             # guia abajo
             # guía abajo: detective 3D (desde 2026-12-29 sustituye a la mascota Tico, que al usuario no le gustaba)
-            E.float_icon(v, GUIA3D, 165, 1690, 210, gt, amp=8, speed=1.2)
-            P.sound_bars(v, 280, 1705, gt, n=11, talking=True)
+            E.float_icon(v, GUIA3D, *L["guia"], 210, gt, amp=8, speed=1.2)
+            P.sound_bars(v, *L["bars"], gt, n=11, talking=True)
             if key == "cta":
-                P.sticker(v, ctas[0], 690, 1600, t, 0.1, style="orange", size=66, rot=-0.02)
-                P.sticker(v, ctas[1], 690, 1735, t, 0.4, size=66, rot=0.02)
+                P.sticker(v, ctas[0], *L["cta"][0], t, 0.1, style="orange", size=66, rot=-0.02)
+                P.sticker(v, ctas[1], *L["cta"][1], t, 0.4, size=66, rot=0.02)
             else:
-                P.tag(v, LABEL, 720, 1690, gt, 0.5, size=40, rot=0.03)
+                P.tag(v, LABEL, *L["label"], gt, 0.5, size=40, rot=0.03)
             # subtítulos palabra por palabra (mejora 2026-12-20: la mayoría ve los Shorts sin sonido al principio)
             draw_caption(v, groups, (t - 0.1) * TEMPO)
             # barra de progreso

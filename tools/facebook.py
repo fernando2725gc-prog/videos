@@ -12,7 +12,7 @@ if __name__ == "__main__":
     from multiprocessing import Pool
     slug = sys.argv[1]; solo = set(sys.argv[2:])
     mod = load(slug, "facebook")
-    SH.SLUG = slug; SH.SUBDIR = "facebook"; SH.LABEL = getattr(mod, "LABEL", "caso real")
+    SH.SLUG = slug; SH.SUBDIR = "facebook"; SH.LAYOUT = "fb"; SH.LABEL = getattr(mod, "LABEL", "caso real")
     SH.CTA = getattr(mod, "CTA", "Sigue la página para ver la siguiente parte.")
     os.makedirs(out_dir(slug) + "/facebook/build", exist_ok=True)
     specs = [(slug, p) for p in mod.PARTES if not solo or p[0] in solo]
