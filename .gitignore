@@ -1,3 +1,6 @@
 salida/
 __pycache__/
 *.pyc
+
+# caché de rasterizado de los iconos Lucide (se regenera solo)
+kit/assets/.cache_lucide/
