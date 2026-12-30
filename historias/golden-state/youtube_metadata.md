@@ -62,7 +62,7 @@ Cómo descifraron el código del Zodiaco: https://youtu.be/Dk7Ipc4tCn8
 
 Fuentes: NPR, CBS Sacramento, NBC News y AP (abril de 2018); órdenes judiciales desselladas publicadas por CNN, San Francisco Chronicle y BuzzFeed News (2 de junio de 2018); boletín oficial de la ciudad de Auburn; STAT News y ABA Journal sobre Barbara Rae-Venter; PBS NewsHour, NBC News y ABC7 sobre la declaración de culpabilidad y la sentencia (agosto de 2020).
 
-Narración con voz sintética (IA). Iconos 3D: Microsoft Fluent Emoji (MIT).
+Narración con voz sintética (IA). Iconos 3D: Microsoft Fluent Emoji (MIT). Iconos: Lucide (ISC). Mapas: Natural Earth (dominio público).
 
 #casosreales #adn #historiareal
 

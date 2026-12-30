@@ -8,6 +8,9 @@ from explicar import *
 from cine import *
 from miniatura import silueta
 from estilo3d import icon, pop_icon, float_icon, rol, Guia
+import mapas as M                      # mapas reales (Natural Earth + condados del censo, dominio público)
+import iconos as IC                    # iconos vectoriales Lucide (ISC)
+import tipo as TP                      # tipografía de documental (Archivo Black, Bebas Neue, Oswald, Special Elite)
 
 _sticker, _tag = sticker, tag
 def sticker(ctx, s, x, y, *a, **k): return _sticker(ctx, s, x, min(y, 850), *a, **k)
@@ -201,6 +204,19 @@ def persona_misterio(ctx, x, y, s, t, a=1.0):
     silueta(ctx, x, y, s)
     if a > 0: label(ctx, "?", x, y - 150 * s / 300, 150 * s / 300, (1, 1, 1, ), font=LILITA)
 
+def mapa_ca(ctx, t, x=90, y=40, w=900, h=1000, zoom=1.0):
+    """California de verdad, con sus condados, costa y lagos (sustituye al dibujo a mano)"""
+    ctx.save(); rrect(ctx, x - 10, y - 10, w + 20, h + 20, 18)
+    ctx.set_source_rgba(0.35, 0.55, 0.85, 0.22); ctx.set_line_width(3); ctx.stroke()
+    proj = M.mapa_estado(ctx, x, y, w, h, zoom=zoom, t=t)
+    ctx.restore(); return proj
+
+def mapa_eeuu(ctx, t, x, y, w, h, destacar=("United States of America",)):
+    return M.mapa_mundo(ctx, x, y, w, h, centro=(-98, 38), zoom=4.2, destacar=destacar)
+
+def chip(ctx, nombre, texto, x, y, t, t0, col=CYAN, w=680, size=42):
+    IC.chip(ctx, nombre, texto, x, y, w=w, h=132, color=col, p=pop(t, t0), size=size)
+
 # ------------------------------------------------------------------ escenas
 def s01(ctx, t, T):
     calle(ctx, t, (1150, 420)); cam(ctx, t, T, 1.0, 1.07)
@@ -208,14 +224,17 @@ def s01(ctx, t, T):
     icon(ctx, "office_building", 420, 480, 190, alpha=ease(prog(t, 0.4, 1.0)))
     label(ctx, "TIENDA", 420, 640, 40, (0.85, 0.87, 0.95), font=LILITA)
     if t > T * 0.42: swab(ctx, hx, hy, t, T * 0.42)
-    tag(ctx, "18 ABR 2018 · ROSEVILLE, CALIFORNIA", 520, 140, t, 0.3, size=34)
+    TP.rotulo(ctx, "18 DE ABRIL DE 2018 · ROSEVILLE, CALIFORNIA", 960, 130, 38, (0.92, 0.94, 1.0))
     letterbox(ctx, 60)
 
 def s02(ctx, t, T):
     lab(ctx, t); cam(ctx, t, T, 1.0, 1.06)
     helix(ctx, 560, 540, 660, t, p=ease(prog(t, 0.2, 1.4)))
-    big_number(ctx, "42", 1380, 420, t, 0.9, size=240, col=GOLD, sub="años de búsqueda", sub_size=44)
-    if t > T * 0.55: sticker(ctx, "DESDE 1976", 1380, 740, t, T * 0.55, style="orange", size=66)
+    if t > 0.9:
+        q = ease(prog(t, 0.9, 1.5))
+        TP.cifra(ctx, "42", 1380, 470, 300 * (0.7 + 0.3 * q), GOLD)
+        TP.rotulo(ctx, "AÑOS BUSCÁNDOLO", 1380, 560, 44, (0.92, 0.94, 1.0))
+    if t > T * 0.55: sticker(ctx, "DESDE 1976", 1380, 760, t, T * 0.55, style="orange", size=66)
 
 def s03(ctx, t, T):
     archivo(ctx, t)
@@ -226,7 +245,10 @@ def s03(ctx, t, T):
 
 def s04(ctx, t, T):
     lab(ctx, t)
-    title(ctx, "GOLDEN STATE KILLER", t, 0.1, y=170, size=92, col=GOLD)
+    p0 = ease(prog(t, 0.1, 0.7))
+    if p0 > 0:
+        TP.titulo(ctx, "GOLDEN STATE KILLER", 960, 175, 96, GOLD, ow=12)
+        TP.rotulo(ctx, "CASO REAL · CALIFORNIA · 1976-1986", 960, 240, 36, (0.85, 0.88, 0.96))
     helix(ctx, 960, 620, 400, t, w=90, n=18, p=pop(t, 0.5))
     caja(ctx, 420, 620, 460, 130, t, 1.3, "GENEALOGÍA", CYAN, 48)
     caja(ctx, 1500, 620, 460, 130, t, 2.0, "GENÉTICA", VIOLET, 48)
@@ -241,10 +263,11 @@ def s05(ctx, t, T):
     sticker(ctx, "VÍCTIMAS REALES", 960, 230, t, T * 0.5, style="paper", size=58)
 
 def s06(ctx, t, T):
-    noche(ctx, t, seed=4)
-    ca_map(ctx, 180, 90, 0.78, t, pins=("RANCHO CORDOVA",), lab_dx=120)
+    vgrad(ctx, (0.05, 0.06, 0.10), (0.01, 0.02, 0.04))
+    proj = mapa_ca(ctx, t, 80, 40, 880, 1000)
+    M.pin(ctx, proj, "Rancho Cordova", t, 0.6, label="RANCHO CORDOVA", dy=-30, size=30, glow_f=glow)
     calendar_card(ctx, 1480, 470, t, 0.7, "18", "JUNIO", "1976")
-    tag(ctx, "RANCHO CORDOVA · SACRAMENTO", 520, 140, t, 0.3, size=34)
+    TP.rotulo(ctx, "CONDADO DE SACRAMENTO", 1480, 790, 38, (0.88, 0.91, 0.98))
 
 def s07(ctx, t, T):
     archivo(ctx, t)
@@ -290,11 +313,17 @@ def s10(ctx, t, T):
         sticker(ctx, "SE DETIENEN", 1570, 720, t, T * 0.62, style="orange", size=62)
 
 def s11(ctx, t, T):
-    noche(ctx, t, seed=21)
-    ca_map(ctx, 200, 70, 0.8, t, pins=("SACRAMENTO", "SANTA BÁRBARA", "CONDADO DE ORANGE"), lab_dx=150)
-    if t > T * 0.55:
-        caja(ctx, 1480, 700, 760, 130, t, T * 0.55, "\"ACOSADOR NOCTURNO\"", VIOLET, 48)
-    big_number(ctx, "600 km", 1480, 380, t, 1.6, size=130, col=GOLD, sub="al sur", sub_size=40)
+    vgrad(ctx, (0.05, 0.06, 0.10), (0.01, 0.02, 0.04))
+    proj = mapa_ca(ctx, t, 80, 40, 880, 1000)
+    M.pin(ctx, proj, "Sacramento", t, 0.4, label="SACRAMENTO", dy=-30, size=28, glow_f=glow)
+    M.hilo(ctx, proj, ["Sacramento", "Santa Bárbara", "Irvine"], p=ease(prog(t, 1.2, 3.2)))
+    M.pin(ctx, proj, "Santa Bárbara", t, 2.0, label="SANTA BÁRBARA", dx=-120, dy=-34, size=28, glow_f=glow)
+    M.pin(ctx, proj, "Irvine", t, 2.8, label="CONDADO DE ORANGE", dx=110, dy=48, size=28, glow_f=glow)
+    if t > 1.6:
+        TP.cifra(ctx, "600 km", 1470, 420, 170, GOLD)
+        TP.rotulo(ctx, "MÁS AL SUR", 1470, 490, 40, (0.9, 0.92, 0.98))
+    if t > T * 0.58:
+        caja(ctx, 1470, 700, 780, 130, t, T * 0.58, "\"ACOSADOR NOCTURNO\"", VIOLET, 48)
 
 def s12(ctx, t, T):
     archivo(ctx, t)
@@ -311,15 +340,16 @@ def s12(ctx, t, T):
 
 def s13(ctx, t, T):
     vgrad(ctx, (0.05, 0.08, 0.14), (0.01, 0.02, 0.05)); cold_flakes(ctx, 960, 400, t, n=40, spread=900, alpha=0.5)
-    big_number(ctx, "1986", 960, 400, t, 0.4, size=230, col=(0.75, 0.88, 1.0), sub="el rastro se enfría", sub_size=48)
+    if t > 0.4:
+        TP.cifra(ctx, "1986", 960, 440, 280, (0.78, 0.89, 1.0))
+        TP.rotulo(ctx, "EL RASTRO SE ENFRÍA", 960, 530, 48, (0.88, 0.93, 1.0))
     if t > T * 0.55: label(ctx, "15 AÑOS SIN NADA", 960, 760, 58, WHITE, font=LILITA)
 
 def s14(ctx, t, T):
     lab(ctx, t)
     tag(ctx, "2001", 360, 140, t, 0.2, size=36)
-    pop_icon(ctx, "microscope", 480, 500, 300, t, 0.3, glow=CYAN)
-    label(ctx, "PAUL HOLES", 480, 730, 44, WHITE, font=LILITA)
-    label(ctx, "criminalista", 480, 776, 30, (0.8, 0.82, 0.9))
+    pop_icon(ctx, "microscope", 480, 460, 300, t, 0.3, glow=CYAN)
+    TP.chyron(ctx, "PAUL HOLES", "criminalista del condado de Contra Costa", x=150, y=700, t=t, t0=0.8)
     helix(ctx, 1280, 500, 460, t, w=80, n=18, p=ease(prog(t, 0.8, 1.8)), col_a=CYAN)
     helix(ctx, 1620, 500, 460, t, w=80, n=18, p=ease(prog(t, 1.2, 2.2)), col_a=VIOLET, col_b=VIOLET, speed=1.6)
 
@@ -345,12 +375,11 @@ def s16(ctx, t, T):
 
 def s17(ctx, t, T):
     archivo(ctx, t)
-    title(ctx, "CODIS", t, 0.1, y=170, size=110, col=CYAN)
+    TP.titulo(ctx, "CODIS", 960, 180, 120, CYAN, ow=12)
+    TP.rotulo(ctx, "LA BASE DE ADN DEL FBI", 960, 245, 36, (0.85, 0.9, 1.0))
     db_grid(ctx, 300, 300, 14, 7, 72, t, t0=0.4)
-    for i, (ic, s) in enumerate((("police_officer", "DETENIDOS"), ("balance_scale", "CONDENADOS"))):
-        p = pop(t, 1.4 + i * 0.6); ctx.save(); ctx.translate(1520, 380 + i * 200); ctx.scale(p, p)
-        card_box(ctx, -250, -65, 500, 130, CYAN, 0.14); icon(ctx, ic, -175, 0, 95)
-        label(ctx, s, -100, 18, 42, WHITE, font=LILITA, align="l"); ctx.restore()
+    for i, (ic, s) in enumerate((("handcuffs", "DETENIDOS"), ("gavel", "CONDENADOS"))):
+        chip(ctx, ic if IC.existe(ic) else "user", s, 1520, 390 + i * 190, t, 1.4 + i * 0.6, w=560)
     if t > T * 0.75: sticker(ctx, "SI NO ESTÁS, NO APARECES", 960, 830, t, T * 0.75, style="orange", size=56)
 
 def s18(ctx, t, T):
@@ -361,20 +390,22 @@ def s18(ctx, t, T):
         if p < 0.03: continue
         x = 1050 + (i % 5) * 180; y = 330 + (i // 5) * 150
         ctx.arc(x, y, 26 * p, 0, 2 * math.pi); ctx.set_source_rgba(*GOLD, 0.9); ctx.fill()
-    big_number(ctx, "20", 1340, 900, t, 1.6, size=120, col=GOLD, sub="marcadores, no tu genoma", sub_size=38)
+    if t > 1.6:
+        TP.cifra(ctx, "20 MARCADORES", 1340, 840, 120, GOLD)
+        TP.rotulo(ctx, "NO TU GENOMA ENTERO", 1340, 900, 38, (0.9, 0.92, 0.98))
 
 def s19(ctx, t, T):
     archivo(ctx, t)
     pop_icon(ctx, "locked", 960, 430, 330, t, 0.3, glow=GOLD)
     for i, (s, col) in enumerate((("O ESTÁ DENTRO", GREEN), ("O NO TIENES NADA", RED))):
         caja(ctx, 500 + i * 920, 760, 700, 120, t, 1.0 + i * 0.6, s, col, 48)
-    big_number(ctx, "17", 960, 180, t, 1.8, size=110, col=GOLD, sub="años esperando", sub_size=36)
+    if t > 1.8:
+        TP.cifra(ctx, "17 AÑOS ESPERANDO", 960, 190, 100, GOLD)
 
 def s20(ctx, t, T):
     calido(ctx, t)
-    pop_icon(ctx, "writing_hand", 480, 470, 300, t, 0.3, glow=WARM)
-    label(ctx, "MICHELLE McNAMARA", 480, 700, 44, WHITE, font=LILITA)
-    label(ctx, "escritora", 480, 746, 30, (0.85, 0.85, 0.9))
+    pop_icon(ctx, "writing_hand", 480, 430, 300, t, 0.3, glow=WARM)
+    TP.chyron(ctx, "MICHELLE McNAMARA", "escritora · le puso el nombre al caso", x=140, y=680, t=t, t0=0.7)
     if t > T * 0.4:
         p = pop(t, T * 0.4)
         ctx.save(); ctx.translate(1380, 470); ctx.scale(p, p)
@@ -396,7 +427,9 @@ def s21(ctx, t, T):
 def s22(ctx, t, T):
     archivo(ctx, t)
     pop_icon(ctx, "shield", 540, 450, 300, t, 0.3, glow=CYAN); label(ctx, "FBI", 540, 470, 72, WHITE, font=LILITA)
-    big_number(ctx, "$50.000", 1340, 420, t, 1.0, size=150, col=GOLD, sub="de recompensa · 2016", sub_size=42)
+    if t > 1.0:
+        TP.cifra(ctx, "50.000 US$", 1340, 450, 180, GOLD)
+        TP.rotulo(ctx, "DE RECOMPENSA · 2016", 1340, 525, 40, (0.9, 0.92, 0.98))
     if t > T * 0.62: stamp(ctx, "NADIE LA COBRÓ", 1340, 760, t, T * 0.62, size=64)
 
 def s23(ctx, t, T):
@@ -413,10 +446,8 @@ def s24(ctx, t, T):
     tag(ctx, "MARZO DE 2017", 400, 140, t, 0.2, size=34)
     pop_icon(ctx, "telephone_receiver", 450, 460, 220, t, 0.3, glow=CYAN)
     neon_arrow(ctx, 630, 460, 1000, 460, GOLD, lw=8, p=ease(prog(t, 0.8, 1.6)))
-    pop_icon(ctx, "old_woman", 1250, 440, 300, t, 1.4, glow=GOLD)
-    if t > T * 0.5:
-        label(ctx, "BARBARA RAE-VENTER", 1250, 690, 48, WHITE, font=LILITA)
-        label(ctx, "genealogista genética · abogada de patentes jubilada", 1250, 744, 30, (0.85, 0.85, 0.92))
+    pop_icon(ctx, "old_woman", 1280, 400, 300, t, 1.4, glow=GOLD)
+    TP.chyron(ctx, "BARBARA RAE-VENTER", "genealogista genética", x=980, y=660, t=t, t0=1.8)
 
 def s25(ctx, t, T):
     archivo(ctx, t)
@@ -460,7 +491,9 @@ def s28(ctx, t, T):
         if q < 0.03: continue
         x = 1020 + (i % 8) * 120; y = 320 + (i // 8) * 150
         icon(ctx, "bust_in_silhouette", x, y, 100 * min(1.2, q))
-    if t > T * 0.72: big_number(ctx, "CIENTOS", 1440, 820, t, T * 0.72, size=90, col=GOLD, sub="de primos lejanos", sub_size=36)
+    if t > T * 0.72:
+        TP.cifra(ctx, "CIENTOS", 1440, 820, 110, GOLD)
+        TP.rotulo(ctx, "DE PRIMOS LEJANOS", 1440, 880, 36, (0.9, 0.92, 0.98))
 
 def s29(ctx, t, T):
     calido(ctx, t)
@@ -554,8 +587,9 @@ def s37(ctx, t, T):
     sticker(ctx, "SE CAE UNA RAMA", 1560, 820, t, T * 0.6, style="orange", size=54)
 
 def s38(ctx, t, T):
-    noche(ctx, t, seed=8); cam(ctx, t, T, 1.0, 1.06)
-    ca_map(ctx, 170, 110, 0.7, t, pins=("CITRUS HEIGHTS",), lab_dx=170)
+    vgrad(ctx, (0.05, 0.06, 0.10), (0.01, 0.02, 0.04)); cam(ctx, t, T, 1.0, 1.05)
+    proj = mapa_ca(ctx, t, 70, 60, 820, 960, zoom=lerp(1.0, 1.12, ease(prog(t, 0.2, 2.4))))
+    M.pin(ctx, proj, "Citrus Heights", t, 0.6, label="CITRUS HEIGHTS", dy=-30, size=28, glow_f=glow)
     p = pop(t, 0.9)
     ctx.save(); ctx.translate(1380, 470); ctx.scale(p, p)
     card_box(ctx, -420, -170, 840, 340, GOLD, 0.12)
@@ -623,8 +657,7 @@ def s45(ctx, t, T):
 def s46(ctx, t, T):
     calido(ctx, t)
     pop_icon(ctx, "balance_scale", 460, 440, 280, t, 0.3, glow=GOLD)
-    label(ctx, "ANNE MARIE SCHUBERT", 460, 690, 40, WHITE, font=LILITA)
-    label(ctx, "fiscal del condado", 460, 736, 28, (0.85, 0.85, 0.92))
+    TP.chyron(ctx, "ANNE MARIE SCHUBERT", "fiscal del condado de Sacramento", x=130, y=660, t=t, t0=0.9)
     p = pop(t, 1.0)
     ctx.save(); ctx.translate(1320, 470); ctx.scale(p, p)
     card_box(ctx, -500, -190, 1000, 380, GOLD, 0.12)
@@ -635,8 +668,10 @@ def s46(ctx, t, T):
 def s47(ctx, t, T):
     archivo(ctx, t)
     tag(ctx, "JUNIO DE 2020", 420, 140, t, 0.2, size=34)
-    big_number(ctx, "13", 560, 420, t, 0.4, size=200, col=RED, sub="homicidios", sub_size=44)
-    big_number(ctx, "13", 1360, 420, t, 1.2, size=200, col=RED, sub="cargos por secuestro", sub_size=40)
+    if t > 0.4:
+        TP.cifra(ctx, "13", 560, 450, 240, RED); TP.rotulo(ctx, "HOMICIDIOS", 560, 540, 42, (0.92, 0.93, 0.98))
+    if t > 1.2:
+        TP.cifra(ctx, "13", 1360, 450, 240, RED); TP.rotulo(ctx, "CARGOS POR SECUESTRO", 1360, 540, 40, (0.92, 0.93, 0.98))
     if t > T * 0.6: caja(ctx, 960, 800, 1200, 120, t, T * 0.6, "+ DECENAS DE CASOS PRESCRITOS", (0.6, 0.6, 0.7), 44)
 
 def s48(ctx, t, T):
@@ -715,4 +750,4 @@ def s55(ctx, t, T):
 
 SCENES = {k: v for k, v in globals().items() if k.startswith("s") and len(k) == 3 and k[1:].isdigit()}
 ORDER = sorted(SCENES)
-wrap = make_wrap(SCENES, ORDER, look="cine")
+wrap = make_wrap(SCENES, ORDER, look="cine2")
