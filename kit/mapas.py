@@ -107,6 +107,14 @@ LUGARES = {
     "San Francisco": (-122.419, 37.775), "San Diego": (-117.161, 32.716),
     "Wichita": (-97.336, 37.692), "Vallejo": (-122.257, 38.104),
     "Ciudad de México": (-99.133, 19.433), "Bogotá": (-74.073, 4.711),
+    # México (añadidos el 2026-12-30 para el caso del Museo Nacional de Antropología)
+    "Museo de Antropología": (-99.186, 19.426), "Chapultepec": (-99.181, 19.420),
+    "Naucalpan": (-99.239, 19.478), "Ciudad Satélite": (-99.237, 19.510),
+    "Jardines de San Mateo": (-99.246, 19.517), "Acapulco": (-99.890, 16.853),
+    "Palenque": (-91.981, 17.484), "Monte Albán": (-96.768, 17.044),
+    "Chichén Itzá": (-88.569, 20.683), "Oaxaca": (-96.727, 17.062),
+    "Guadalajara": (-103.349, 20.659), "Veracruz": (-96.134, 19.174),
+    "Mérida": (-89.592, 20.967), "Tijuana": (-117.038, 32.522),
     "Buenos Aires": (-58.382, -34.604), "Madrid": (-3.703, 40.417),
 }
 
@@ -189,6 +197,35 @@ def mapa_estado(ctx, x, y, w, h, estado="California", pais="United States of Ame
         dibuja(ctx, vis, proj, borde=P["borde"] + (0.28,), lw=1.0)
     dibuja(ctx, lagos(), proj, relleno=P["mar"] + (0.9,))
     dibuja(ctx, foco, proj, borde=P["borde"] + (0.95,), lw=lw + 1.5)
+    ctx.restore()
+    return proj
+
+_MX = None
+def estados_mx(*nombres):
+    """Estados de México reales (Natural Earth 10m, dominio público). Sin nombres, todos."""
+    global _MX
+    if _MX is None:
+        _MX = _load("mx_estados.json")["features"]
+    if not nombres: return [f for f in _MX if f["properties"].get("name")]
+    n = {x.lower() for x in nombres}
+    return [f for f in _MX if (f["properties"].get("name") or "").lower() in n]
+
+def mapa_mexico(ctx, x, y, w, h, destacar=(), t=0.0, zoom=1.0, aparicion=1.0, pal=None, lw=2.0,
+                centro=None):
+    """México con sus 32 estados; `destacar` los pinta con el color de foco. Devuelve proj."""
+    P = dict(PAL); P.update(pal or {})
+    todos = estados_mx()
+    bb = bbox(todos, 0.04)
+    cx, cy = centro if centro else (None, None)
+    proj = proyeccion(bb, x, y, w, h, zoom, cx=cx, cy=cy)
+    ctx.save(); ctx.rectangle(x, y, w, h); ctx.clip()
+    ctx.set_source_rgba(*P["mar"]); ctx.paint()
+    dibuja(ctx, paises(), proj, relleno=P["tierra"], borde=P["linea"] + (0.30,), lw=1.0)
+    n = max(1, len(todos))
+    vis = todos if aparicion >= 1 else todos[:int(n * aparicion)]
+    dibuja(ctx, vis, proj, relleno=P["tierra2"], borde=P["borde"] + (0.30,), lw=1.0)
+    if destacar: dibuja(ctx, estados_mx(*destacar), proj, relleno=P["foco"], borde=P["borde"], lw=lw)
+    dibuja(ctx, paises("Mexico"), proj, borde=P["borde"] + (0.95,), lw=lw + 1.0)
     ctx.restore()
     return proj
 
