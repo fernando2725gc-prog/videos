@@ -75,6 +75,6 @@ Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:0
 | 2026-12-28 | — | — | BTK Parte 1 (publicada 18:40: https://www.facebook.com/reel/1064967633318516) |
 | 2026-12-29 | Zodiaco Parte 1 (7318a3f4) · extra: Central nuclear publicada al momento (https://www.facebook.com/reel/1056070657572664) | Zodiaco Parte 2 (e852885c) | BTK Parte 2 (062f590b) |
 | 2026-12-30 | Zodiaco Parte 3 (53ba780c) | Inodoro, cómo funciona (0b707a0e) | BTK Parte 3 (6a22d10b) |
-| 2026-12-31 | Violet Jessop (6c385781) | Steven Callahan (ff802e93) | Golden State (511045ae, programado) |
+| 2026-12-31 | Violet Jessop (6c385781) | Steven Callahan (ff802e93) | Golden State (511045ae, programado; video v2 con gráficos nuevos, publicationId e2bdf442) |
 | 2027-01-01 | Poon Lim (32ee29d6) | Hachiko (46a2e72b) | caso del 1/1 |
 | 2027-01-02 | Tom Neale (f8fbf05a) | Ada Blackjack (d9e30cf1) | caso del 2/1 |
