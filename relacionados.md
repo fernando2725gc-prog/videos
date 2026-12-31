@@ -114,3 +114,4 @@ Cuando salgan, enlazarlos así:
 - Inodoro (Shorts kaMFfsmRaiQ, 5qml8maqrjY, publicados el 29/12) → largo del inodoro zX77d3DxXrA
 - Golden State (Shorts nVYtdbT0ZXI y _U9Q4lpFAAg) → largo https://youtu.be/XnPbRV44Xhc (30/12 08:00). Pendiente: poner el "Video relacionado" en Studio para los 2 Shorts.
 - Museo de Antropología (Shorts e6DIgxBLoeE y vM_ct9jxJZY) → largo https://youtu.be/myqlZkdZdOI (31/12 08:00); el enlace ya va en sus descripciones. Pendiente: poner el "Video relacionado" en Studio para los 2 Shorts. Pantalla final del largo: a la izquierda **Cómo atraparon a BTK** (NpC1STvFOGg); a la derecha, el que elija YouTube.
+- Altiplano (Shorts 5b68ef4e y 485b3129, pendientes de publicar el 1/1) → largo pendiente de ID. Pantalla final del largo: a la izquierda **El robo del Museo Nacional de Antropología** (myqlZkdZdOI); a la derecha, el que elija YouTube.

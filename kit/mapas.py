@@ -96,6 +96,12 @@ def dibuja(ctx, features, proj, relleno=None, borde=None, lw=2.0, cerrar=True, a
 
 # ------------------------------------------------------------------ lugares reales (lon, lat)
 LUGARES = {
+    # Caso K12 (fuga del Altiplano y recaptura), coordenadas reales
+    "Almoloya de Juárez": (-99.787, 19.368), "Altiplano": (-99.787, 19.368),
+    "Puente Grande": (-103.199, 20.618), "Mazatlán": (-106.411, 23.249),
+    "Tamazula": (-106.961, 24.971), "Los Mochis": (-108.995, 25.793),
+    "Juan José Ríos": (-108.826, 25.757), "Culiacán": (-107.394, 24.809),
+    "Florence (Colorado)": (-105.108, 38.389),
     "Sacramento": (-121.494, 38.582), "Rancho Cordova": (-121.303, 38.589),
     "Citrus Heights": (-121.281, 38.707), "Roseville": (-121.288, 38.752),
     "Auburn": (-121.077, 38.897), "Exeter": (-119.142, 36.296),

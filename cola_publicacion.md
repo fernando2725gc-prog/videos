@@ -68,6 +68,7 @@ Los Shorts nuevos de "cómo funciona" se añaden al final de la tabla de ARRIBA,
 | 2026-12-29 | Zodiaco: https://youtu.be/Dk7Ipc4tCn8 (08:00) | Inodoro ¿empuja o jala?: https://youtu.be/kaMFfsmRaiQ (13:00) | Inodoro ¿por qué bajar la tapa?: https://youtu.be/5qml8maqrjY (19:00) |
 | 2026-12-30 | Golden State Killer (XnPbRV44Xhc, programado 08:00, v2 con gráficos nuevos) | Short "No estaba en ninguna base" (nVYtdbT0ZXI, 13:00) | Short "¿Un hisopo en una puerta?" (_U9Q4lpFAAg, 19:00) |
 | 2026-12-31 | Museo de Antropología: https://youtu.be/myqlZkdZdOI (08:00, miniatura A "ESTABAN EN / UN CLÓSET") | Short "Entraron por un ducto de aire": https://youtu.be/e6DIgxBLoeE (13:00) | Short "¿Por qué nadie las compró?": https://youtu.be/vM_ct9jxJZY (19:00) |
+| 2027-01-01 | La fuga del Altiplano: borrador 97e81785 LISTO, se publica a las 08:10 UTC con trig_01HSmMiSmaUZLWz6PqkAfHua (cupo agotado el 31/12) | Short "La celda tenía cámara 24 horas": upload 5b68ef4e (13:00) | Short "¿Una moto bajo la cárcel?": upload 485b3129 (19:00) |
 
 ## Cola de Facebook (página La Pista Clave, 08:00 · 13:00 · 19:00 México, a la par de YouTube)
 Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:00, éxitos de YouTube consolidados en un solo video vertical. Desde el 03/01, 3 pilares: 08:00 cómo funciona (en la biblioteca de vidIQ ya están microondas 0826436b, internet bajo el mar a46c5d95 y motor a0c51fa2), 13:00 historia real, 19:00 caso real.
@@ -78,4 +79,4 @@ Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:0
 | 2026-12-30 | Zodiaco Parte 3 (53ba780c) | Inodoro, cómo funciona (0b707a0e) | BTK Parte 3 (6a22d10b) |
 | 2026-12-31 | Violet Jessop (6c385781) | Steven Callahan (ff802e93) | Golden State (511045ae, programado; video v2 con gráficos nuevos, publicationId e2bdf442) |
 | 2027-01-01 | Poon Lim (32ee29d6) | Hachiko (46a2e72b) | Museo de Antropología: PROGRAMADO (postId b656ef5d-1f70-43f3-873e-1d0594f13c09, publicationId dcc27ea7) |
-| 2027-01-02 | Tom Neale (f8fbf05a) | Ada Blackjack (d9e30cf1) | caso del 2/1 |
+| 2027-01-02 | Tom Neale (f8fbf05a) | Ada Blackjack (d9e30cf1) | La fuga del Altiplano: borrador 91997465 RECHAZADO (la página perdió la conexión con vidIQ, `connectionActive: false`); video subido 477409c2 |
