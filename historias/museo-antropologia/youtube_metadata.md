@@ -72,12 +72,12 @@ Uno de los dos ladrones nunca fue detenido y se quedó con siete piezas. Si apar
 ## Shorts
 1) **Entraron por un ducto de aire** (#shorts)
    Nochebuena de 1985: dos estudiantes entran al museo más importante de México por el aire acondicionado. ¿Y los ocho vigilantes?
-   El caso completo: https://youtu.be/<ID del largo>
+   El caso completo: https://youtu.be/myqlZkdZdOI
    #shorts #casosreales #mexico
 
 2) **¿Por qué nadie las compró?** (#shorts)
    124 piezas robadas y, durante tres años y medio, ni una sola apareció en el mercado del arte. La razón no es la que crees.
-   El caso completo: https://youtu.be/<ID del largo>
+   El caso completo: https://youtu.be/myqlZkdZdOI
    #shorts #casosreales #mexico
 
 ## Facebook (La Pista Clave)
