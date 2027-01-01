@@ -122,6 +122,11 @@ LUGARES = {
     "Guadalajara": (-103.349, 20.659), "Veracruz": (-96.134, 19.174),
     "Mérida": (-89.592, 20.967), "Tijuana": (-117.038, 32.522),
     "Buenos Aires": (-58.382, -34.604), "Madrid": (-3.703, 40.417),
+    "Acassuso": (-58.499, -34.476),
+    "San Isidro": (-58.507, -34.472),
+    "Villa Gesell": (-57.041, -37.264),
+    "San Juan (Argentina)": (-68.536, -31.537),
+    "Montevideo": (-56.181, -34.901),
 }
 
 def pin(ctx, proj, lugar, t=0.0, t0=0.0, color=(0.95, 0.22, 0.18), r=13, label=None,

@@ -94,14 +94,14 @@ Educación (27)
 **Título:** La celda tenía cámara 24 horas y amaneció vacía #shorts
 **Descripción:**
 Una cámara grababa esa celda las veinticuatro horas. El 11 de julio de 2015 amaneció vacía.
-El caso completo, con el túnel, los diez metros de pozo y cómo lo atraparon: ENLACE_LARGO
+El caso completo, con el túnel, los diez metros de pozo y cómo lo atraparon: https://youtu.be/kVRr8UNAneE
 #shorts #casosreales #historiareal
 
 ## Short 2 — "¿Una moto bajo la cárcel?"
 **Título:** ¿Qué hacía una motocicleta 10 metros bajo una cárcel? #shorts
 **Descripción:**
 Diez metros bajo el penal del Altiplano había una moto montada sobre rieles. Servía para sacar la tierra.
-Cómo se cavó el túnel y cómo lo atraparon 181 días después: ENLACE_LARGO
+Cómo se cavó el túnel y cómo lo atraparon 181 días después: https://youtu.be/kVRr8UNAneE
 #shorts #casosreales #historiareal
 
 ---
