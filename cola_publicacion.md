@@ -82,3 +82,4 @@ Desde el 29/12: a las 19:00 el caso del día (un solo video); a las 08:00 y 13:0
 | 2026-12-31 | Violet Jessop (6c385781) | Steven Callahan (ff802e93) | Golden State (511045ae, programado; video v2 con gráficos nuevos, publicationId e2bdf442) |
 | 2027-01-01 | Poon Lim (32ee29d6) | Hachiko (46a2e72b) | Museo de Antropología: PROGRAMADO (postId b656ef5d-1f70-43f3-873e-1d0594f13c09, publicationId dcc27ea7) |
 | 2027-01-02 | Tom Neale (f8fbf05a) | Ada Blackjack (d9e30cf1) | La fuga del Altiplano: borrador 91997465 RECHAZADO (la página perdió la conexión con vidIQ, `connectionActive: false`); video subido 477409c2 |
+| 2027-01-03 | (pendiente) | (pendiente) | El robo al Banco Río: video subido 20bc3a2c-1e5c-44b3-b0f3-8ace4f0a60c8, SIN borrador (la página sigue con `connectionActive: false`; solo el usuario puede reconectarla) |
