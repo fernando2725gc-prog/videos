@@ -93,14 +93,14 @@ Ellos no hirieron a nadie, y por eso salieron antes. Pero tuvieron a 23 personas
 **Título:** 300 policías y adentro no había nadie #shorts
 **Descripción:**
 Seis horas de negociación con un banco que ya estaba vacío.
-Cómo salieron y quién los delató, en el video completo: ENLACE_LARGO
+Cómo salieron y quién los delató, en el video completo: https://youtu.be/ZBj3oDn-yOc
 #shorts #robodelsiglo #casosreales
 
 ## Short 2 — `bancorio_2_desague`
 **Título:** ¿Dos botes por debajo de la ciudad? #shorts
 **Descripción:**
 Mientras la policía negociaba en la puerta, ellos avanzaban por el desagüe.
-El caso completo, aquí: ENLACE_LARGO
+El caso completo, aquí: https://youtu.be/ZBj3oDn-yOc
 #shorts #robodelsiglo #casosreales
 
 ---

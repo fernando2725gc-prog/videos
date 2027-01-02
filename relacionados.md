@@ -115,5 +115,5 @@ Cuando salgan, enlazarlos así:
 - Golden State (Shorts nVYtdbT0ZXI y _U9Q4lpFAAg) → largo https://youtu.be/XnPbRV44Xhc (30/12 08:00). Pendiente: poner el "Video relacionado" en Studio para los 2 Shorts.
 - Museo de Antropología (Shorts e6DIgxBLoeE y vM_ct9jxJZY) → largo https://youtu.be/myqlZkdZdOI (31/12 08:00); el enlace ya va en sus descripciones. Pendiente: poner el "Video relacionado" en Studio para los 2 Shorts. Pantalla final del largo: a la izquierda **Cómo atraparon a BTK** (NpC1STvFOGg); a la derecha, el que elija YouTube.
 - Altiplano → largo **kVRr8UNAneE** (2027-01-02 08:00), Shorts isEjRoMa7sA (13:00) e iBZbnoD-d2E (19:00). Pantalla final del largo: a la izquierda **El robo del Museo Nacional de Antropología** (myqlZkdZdOI); a la derecha, el que elija YouTube.
-- Banco Río de Acassuso → largo del 2027-01-03. Pantalla final: a la izquierda **La fuga del Altiplano** (kVRr8UNAneE, mismo método: un túnel); a la derecha, el que elija YouTube.
+- Banco Río de Acassuso → largo **ZBj3oDn-yOc** (2027-01-03 08:00), Shorts P6HQMnmCeOk (13:00) y wykozKJu3JM (19:00). Pantalla final: a la izquierda **La fuga del Altiplano** (kVRr8UNAneE, mismo método: un túnel); a la derecha, el que elija YouTube.
   "Mira también": Altiplano (kVRr8UNAneE) y Museo Nacional de Antropología (myqlZkdZdOI).
